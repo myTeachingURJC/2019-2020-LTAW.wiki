@@ -1,0 +1,63 @@
+![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/Portada/Portada.png)
+
+# Información
+
+* **Grado**: [Ingeniería en Sistemas Audiovisuales y Multimedia](https://www.urjc.es/estudios/grado/637-ingenieria-en-sistemas-audiovisuales-y-multimedia)
+* **Curso**: 4
+* **Cuatrimestre**: 2Q
+* **Teoría**: Martes, de 11 a 13h 
+* **Laboratorio**: Lunes, de 11 a 13h (L3.208 Laboratorios III)
+* **Créditos**: 6
+* **Descripción**: Estudiar el campo de los servicios multimedia a través de Internet, centrándonos en las **tecnologías de servidor**: Node .js, django, electron...
+
+# Contenidos
+
+## Teoría
+* **Tema 1**: [Introducción a las tecnologías WEB](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/Teoria/ltaw-introduccion.pdf)
+* **Tema 2**: [Repaso de HTTP](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/Teoria/urjc--http.pdf)
+* **Tema 3**: [Documentos: JSON](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/Teoria/json.pdf)
+* **Tema 4**: [Documentos: XML](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/Teoria/xml.pdf)
+* **Tema 5**: [Tecnología servidor: NODE](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/Teoria/nodejs.pdf)
+* **Tema 6**: [Tecnología servidor: DJANGO](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/Teoria/django-bastida.pdf)
+* **Tema 7**: [Interacción: Cookies](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/Teoria/urjc--cookies.pdf)
+* **Tema 8**: [Interacción: AJAX](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/Teoria/ajax-ualicante.pdf)
+* **Tema 9**: [Interacción: Websockets](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/Teoria/websockets-kaazing.pdf)
+
+## Laboratorio
+* **Práctica 1**: Node.js
+* **Práctica 2**: Django
+* **Práctica 3**: Interacción Cliente-Servidor
+* **Práctica 4**: WebSockets
+* **Práctica 5**: Electron
+
+# Profesores
+
+* [Jose María Cañas](https://gsyc.urjc.es/jmplaza/)
+* [Juan González-Gómez](https://github.com/Obijuan)
+
+# Estudiantes
+
+* Enlaces a github (TODO)
+
+# Cursos anteriores
+
+* [Asignatura del curso 2018-2019](https://github.com/myTeachingURJC/2018-19-LTAW/wiki)
+
+# Autores
+
+* [Jose María Cañas](https://gsyc.urjc.es/jmplaza/)
+* [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
+
+![](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/raw/master/wiki/portada/logos-urjc-gsyc-peloto-jderobot.png)
+
+# Licencia
+
+![](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/raw/master/wiki/portada/attribution-share-alike-creative-commons-license.png)
+
+# Enlaces
+
+* [Universidad Rey Juan Carlos de Madrid](https://www.urjc.es/)
+* [Escuela Técnica Superior de Ingeniería de Telecomunicaciones (URJC)](https://www.urjc.es/universidad/facultades/escuela-tecnica-superior-de-ingenieria-de-las-telecomunicaciones/content/etsit-escuela-tecnica-superior-de-ingenieria-de-telecomunicacion)
+
+
+
