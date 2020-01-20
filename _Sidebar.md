@@ -31,4 +31,5 @@ L12: Práctica 5-2
 
 ## Examenes
 
-* **Ordinario**: 
+* **Ordinario**: Lunes, 11 de Mayo de 2020. Hora: 9h
+
