@@ -1,4 +1,4 @@
-[Página principal](https://github.com/myTeachingURJC/2019-2020-LTAW/wiki
+[Página principal](https://github.com/myTeachingURJC/2019-2020-LTAW/wiki)
 
 ---
 
