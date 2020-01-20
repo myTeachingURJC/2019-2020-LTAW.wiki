@@ -4,30 +4,30 @@
 
 ## Práctica 1: node.js
 
-L1: Práctica 1-1 
-L2: Práctica 1-2
-L3: Práctica 1-3 
+L1: Práctica 1-1  
+L2: Práctica 1-2  
+L3: Práctica 1-3   
 
 ## Práctica 2: Django
 
-L4: Práctica 2-1
-L5: Práctica 2-2
-L6: Práctica 2-3
+L4: Práctica 2-1  
+L5: Práctica 2-2  
+L6: Práctica 2-3  
 
 ## Práctica 3: Interacción Cliente-Servidor
 
-L7: Práctica 3-1
-L8: Práctica 3-2
+L7: Práctica 3-1  
+L8: Práctica 3-2  
 
 ## Práctica 4: Websockets
 
-L9: Práctica 4-1
-L10: Práctica 4-2
+L9: Práctica 4-1  
+L10: Práctica 4-2  
 
 ## Práctica 5: Electron
 
-L11: Práctica 5-1
-L12: Práctica 5-2
+L11: Práctica 5-1  
+L12: Práctica 5-2  
 
 ## Examenes
 
