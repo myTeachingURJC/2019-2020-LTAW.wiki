@@ -227,20 +227,16 @@ $
 
 En nuestro caso, **NO** nos instala nada porque no tenemos dependencias. Cualquier error de sintaxis en el fichero package.json se mostrará en la consola, bien como warning o bien como error
 
-TODO
-
-## Actividades guiadas
-
 ### npm start: Añadiedo script de arranque
 
 Los proyectos de **node.js** típicamente se usan mediante estos **dos comandos**:
 
-* **npm install** --> Comprueba el proyecto e instala todas las dependencias necesarias
-* **npm start** --> Ejecuta el proyecto
+* **npm install** --> Comprueba el proyecto e **instala** todas las **dependencias** necesarias
+* **npm start** --> **Ejecuta** el proyecto
 
-En el fichero **package.json**, podemos añadir la entrada "sripts" donde definir cómo arranca nuestro programa, o cómo se realizan test. Añadiremos el objetivo "start" para ejecutar nuestro programa hola mundo, y el objetivo "test" que simplemente llama a node con la opción -v:
+En el fichero **package.json**, podemos añadir la **entrada scripts** donde definir cómo arranca nuestro programa, o cómo se realizan **test*s*. Añadiremos el objetivo *start* para ejecutar nuestro programa hola mundo, y el objetivo *test* que simplemente llama a node con la opción -v:
 
-```
+```json
 {
   "name": "hello",
   "description": "Proyecto hola mundo",
@@ -255,7 +251,7 @@ En el fichero **package.json**, podemos añadir la entrada "sripts" donde defini
   "license": "GPL-3.0",
   "repository": {
     "type": "git",
-    "url": "https://github.com/myTeachingURJC/2018-19-LTAW.git"
+    "url": "https://github.com/Obijuan/2019-2020-LTAW-Practicas.git"
   },
   "scripts": {
     "start": "node hello.js",
@@ -288,6 +284,11 @@ $ npm test
 v10.15.0
 $
 ```
+
+TODO
+
+## Actividades guiadas
+
 
 ### Mi primer servidor web en nodejs
 
