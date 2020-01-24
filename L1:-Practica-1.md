@@ -131,9 +131,9 @@ undefined
 >
 ```
 
-La función console.log() añade siempre al final un **retorno de línea**. También podemos imprimir información en la consola usando el método **process.stdout.write()**
+La función **console.log()** añade siempre al final un **retorno de línea**. También podemos imprimir información en la consola usando el método **process.stdout.write()**
 
-```
+```js
 > process.stdout.write("hola\n")
 hola
 true
