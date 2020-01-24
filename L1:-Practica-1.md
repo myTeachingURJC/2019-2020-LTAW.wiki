@@ -43,10 +43,17 @@ Las **herramientas** que usaremos serán el [editor Atom](https://atom.io/), el 
 
 * Deberás tener una cuenta en [Github](https://github.com/). Envía tu **nombre real** y tu **usuario de github** en la respuesta al post del Foro en Aula Virtual titulado: "Tu cuenta de github"
 
-* **Prepara el respositorio de trabajo**. Este es el repositorio **plantilla**: [2019-2020-LTAW-Practicas](https://github.com/myTeachingURJC/2019-2020-LTAW-Practicas) 
+* **Prepara el respositorio de trabajo**. Este es el repositorio **plantilla**: [2019-2020-LTAW-Practicas](https://github.com/myTeachingURJC/2019-2020-LTAW-Practicas). Entra en su web y pincha en el botón verde que dice **Use this template**
 
 ![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L01/github-01.png)
 
+En unos segundos se te creará un repositorio en **tu cuenta de github** con la estructura del repositorio plantilla
+
+* Entra en **tu página principal de github** y localiza el repositorio recién creado: **2019-2020-LTAW-Practicas**
+
+### Clonando el repositorio
+
+TODO
 
 ## Actividades guiadas
 
