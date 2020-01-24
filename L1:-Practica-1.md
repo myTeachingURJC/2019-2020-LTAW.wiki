@@ -193,12 +193,6 @@ En nuestro **proyecto Hola mundo** debemos tener **dos ficheros** al menos:
 * **hello.js**
 * **package.json**
 
-TODO
-
-## Actividades guiadas
-
-
-
 Un ejemplo de **package.json** es este (está en [formato JSON](https://es.wikipedia.org/wiki/JSON))
 
 ```json
@@ -216,7 +210,7 @@ Un ejemplo de **package.json** es este (está en [formato JSON](https://es.wikip
   "license": "GPL-3.0",
   "repository": {
     "type": "git",
-    "url": "https://github.com/myTeachingURJC/2018-19-LTAW.git"
+    "url": "https://github.com/Obijuan/2019-2020-LTAW-Practicas.git"
   }
 }
 ```
@@ -225,12 +219,17 @@ La herramienta **npm** nos **instala las dependencias** necesarias, y nos **comp
 
 ```
 $ npm install
-up to date in 1.136s
+npm notice created a lockfile as package-lock.json. You should commit this file.
+up to date in 1.256s
 found 0 vulnerabilities
 $
 ```
 
 En nuestro caso, **NO** nos instala nada porque no tenemos dependencias. Cualquier error de sintaxis en el fichero package.json se mostrará en la consola, bien como warning o bien como error
+
+TODO
+
+## Actividades guiadas
 
 ### npm start: Añadiedo script de arranque
 
