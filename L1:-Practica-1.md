@@ -112,15 +112,6 @@ $ npm -v
 6.13.4
 ```
 
-TODO
-
-## Actividades guiadas
-
-Actividades **guiadas** por el profesor. Haremos lo siguiente:
-
-### Arrancando Node.js: Modo intérprete
-
-
 Node.js es un **intérprete** (igual que python). Podemos pasarle el fichero **javascript** que queremos que ejecute, o bien podemos hacer pruebas en **modo interactivo**
 
 * **Lanzamos node**. Nos aparecerá un prompt ">" donde podemos escribir directamente código en **javascript**
@@ -152,10 +143,21 @@ Para **salir del modo interactivo** escribirmos el **comando .exit** o bien le d
 
 ```
 > .exit
-obijuan@Dagobah:~/Practica-1$
+obijuan@Dagobah:~/develop/2019-2020-LTAW-Practicas/P1$
 ```
 
 ### Probando el "Hola mundo"
+
+TODO
+
+## Actividades guiadas
+
+Actividades **guiadas** por el profesor. Haremos lo siguiente:
+
+### Arrancando Node.js: Modo intérprete
+
+
+
 
 Escribimos el siguiente programa **hola mundo** en el fichero [hello.js](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L01-Practica-1/downloads/hello/hello.js):
 
