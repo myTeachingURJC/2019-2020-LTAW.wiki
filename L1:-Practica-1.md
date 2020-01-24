@@ -291,7 +291,9 @@ v13.6.0
 $
 ```
 
-TODO
+¡Ya tenemos nuestro primero proyecto "Hola mundo" funcionando en node! 🙂
+
+**Movemos** los ficheros **package.json** y **hello.js** al **directorio hola_mundo**, y lo **subimos** al repositorio
 
 ## Actividades guiadas
 
