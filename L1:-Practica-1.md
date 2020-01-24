@@ -97,8 +97,9 @@ Nuestro **servidor web** lo programaremos en **javascript**, usando [node.js](ht
 
 ### Arrancando Node.js: Modo intérprete
 
-* **Comprobación de la versión**. Vamos a comprobar que tenemos correctamente instalado node, y saber qué versión es  
-Abrir un terminal y ejecutar el comando:
+* **Comprobación de la versión**. Vamos a comprobar que tenemos correctamente instalado node, y saber qué versión es   
+
+**Abrir** un terminal y **ejecutar** el comando:
 
 ```
 $ node -v
