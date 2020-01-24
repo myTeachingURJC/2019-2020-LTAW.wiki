@@ -161,7 +161,7 @@ process.stdout.write(".......\n")
 
 Y lo **ejecutamos** así:
 
-```
+```js
 $ node hello.js 
 ¡Hola mundo!
 .......
@@ -170,7 +170,7 @@ $
 
 También lo podemos arrancar en **modo interactivo** con la orden **.load hello.js**
 
-```
+```js
 $ node
 > .load hello.js
 //-- Programa hola mundo en node.js
@@ -184,22 +184,20 @@ true
 >
 ```
 
-TODO
-
-## Actividades guiadas
-
-Actividades **guiadas** por el profesor. Haremos lo siguiente:
-
-
-
 ### Mi primer proyecto nodejs
 
 Todos los **proyectos en node** incluyen un fichero denominado **package.json** que contiene **información** sobre el proyecto. La información contenido en ese fichero la usa el gestor de paquetes **npm**
 
-En nuestro [proyecto Hola mundo](https://github.com/myTeachingURJC/2018-19-LTAW/tree/master/wiki/L01-Practica-1/downloads/hello) debemos tener **dos ficheros** al menos:
+En nuestro **proyecto Hola mundo** debemos tener **dos ficheros** al menos:
 
 * **hello.js**
 * **package.json**
+
+TODO
+
+## Actividades guiadas
+
+
 
 Un ejemplo de **package.json** es este (está en [formato JSON](https://es.wikipedia.org/wiki/JSON))
 
