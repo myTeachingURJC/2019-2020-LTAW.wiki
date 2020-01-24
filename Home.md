@@ -43,12 +43,11 @@
 * [Javier Benavente heras](https://github.com/jbenaventeheras)
 * [Isaac Merchan Blanco](https://github.com/im3r20)
 * [Marta Quintana Portales](https://github.com/martaquintana)
-* [](https://github.com/)
-* [](https://github.com/)
-* [](https://github.com/)
-* [](https://github.com/)
-* [](https://github.com/)
-* [](https://github.com/)
+* [Jorge Javier Rodríguez Monereo](https://github.com/jrodmo)
+* [Álvaro Jiménez Carrillo](https://github.com/acarrill)
+* [Alejandro Esteban Lopez](https://github.com/AlejandroEsLo)
+* [Felicidad Abad Quintanilla](https://github.com/felicidadaqm)
+* [Claudia Álvarez Bravo](https://github.com/claualbra)
 * [](https://github.com/)
 
 # Cursos anteriores
