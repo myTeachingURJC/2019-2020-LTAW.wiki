@@ -372,30 +372,47 @@ Lo arrancamos con **npm start**:
 ```
 $ npm start
 
-> web-server@0.0.1 start /home/obijuan/develop/myTeachingURJC/2018-19-LTAW/wiki/L01-Practica-1/downloads/server
-> node server.js
-Arrancando servidor...
-```
-
-Esto lanza el **servidor web**. Ahora desde el **navegador local** nos conectamos a la URL: [http://localhost:8080/](http://localhost:8080/). En el navegador veremos el texto "Hello world!". En la terminal veremos el mensaje **"Petición atendida"** cada vez que un **cliente** se conecta:
-
-```
-obijuan@Dagobah:~/develop/myTeachingURJC/2018-19-LTAW/wiki/L01-Practica-1/downloads/server$ npm start
-
-> web-server@0.0.1 start /home/obijuan/develop/myTeachingURJC/2018-19-LTAW/wiki/L01-Practica-1/downloads/server
+> web-server@0.0.1 start /home/obijuan/develop/2019-2020-LTAW-Practicas/P1
 > node server.js
 
 Arrancando servidor...
-Peticion atendida
-Peticion atendida
-Peticion atendida
-Peticion atendida
+Servidor LISTO!
+Escuchando en puerto: 8080
+```
+
+Esto lanza el **servidor web**. Ahora desde el **navegador local** nos conectamos a la URL: [http://localhost:8080/](http://localhost:8080/). En el navegador veremos el texto "Hello world!"
+
+(Imagen)
+
+
+
+
+En la terminal veremos el mensaje **"Petición recibida"** cada vez que un **cliente** se conecta:
+
+```
+$ npm start
+
+> web-server@0.0.1 start /home/obijuan/develop/2019-2020-LTAW-Practicas/P1
+> node server.js
+
+Arrancando servidor...
+Servidor LISTO!
+Escuchando en puerto: 8080
+Peticion recibida!
+Peticion recibida!
+Peticion recibida!
+Peticion recibida!
+Peticion recibida!
+Peticion recibida!
+Peticion recibida!
 
 ```
 
 Para **detener** el servidor, pulsamos **control-C** desde el terminal donde lo hemos lanzado
 
-Este ni rvidor web básico **responde siempre lo mismo** a cualquier petición. No distigue entre los objetos solicitados, ni genera mensajes de error
+Este ni servidor web básico **responde siempre lo mismo** a cualquier petición. No distigue entre los objetos solicitados, ni genera mensajes de error. Es un servidor happy 🙂
+
+
 
 ## Actividades NO guiadas
 
