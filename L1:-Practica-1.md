@@ -75,6 +75,12 @@ Pinchamos en el **botón** de la esquina inferior derecha, que dice **Git**, par
 
 ![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L01/github-04.png)
 
+Hacemos **doble click** en el fichero **README.md** (en el panel de la derecha) para indicar que aceptamos las modificaciones del fichero. Escribimos un comentario en la caja que pone **Commit message**
+
+![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L01/github-05.png)
+
+Pinchamos en **Commit to master** para introducir la modificación en el **respositorio local**.
+
 TODO
 
 ## Actividades guiadas
