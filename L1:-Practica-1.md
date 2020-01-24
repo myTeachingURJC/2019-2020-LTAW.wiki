@@ -38,6 +38,10 @@ Las **herramientas** que usaremos serán el [editor Atom](https://atom.io/), el 
 
 ![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L01/intro-01.png)
 
+## Preparando el entorno de Github
+
+
+
 ## Actividades guiadas
 
 Actividades **guiadas** por el profesor. Haremos lo siguiente:
