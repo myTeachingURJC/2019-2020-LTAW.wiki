@@ -124,7 +124,7 @@ $ node
 
 * **Nuestra primera instrucción**.  Probamos a **imprimir un mensaje** en la consola. Una forma de hacerlo es con el método **console.log()**
 
-```
+```js
 > console.log("hola")
 hola
 undefined
