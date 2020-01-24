@@ -303,18 +303,36 @@ Dentro de la **carpeta P1** creamos los siguientes ficheros:
 
 * **package.json**
 
+```json
+{
+  "name": "web-server",
+  "description": "Servidor web hola mundo",
+  "keywords": [
+    "ltaw",
+    "test"
+  ],
+  "version": "0.0.1",
+  "author": "Juan Gonzalez-Gómez (Obijuan)",
+  "main": "server.js",
+  "devDependencies": {},
+  "license": "GPL-3.0",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/myTeachingURJC/2018-19-LTAW.git"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node -v"
+  }
+}
+```
+
 * **server.js**
 
-* [server.js](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L01-Practica-1/downloads/server/server.js)
-* [package.json](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L01-Practica-1/downloads/server/package.json)
-
-Este es un servidor web "Hola mundo", que lo único que hace es generar una **respuesta en HTML** cada vez que recibe una **petición** en el **puerto 8080**
-
-```javascript
+```js
 var http = require('http');
 
 console.log("Arrancando servidor...")
-
 
 http.createServer(function (req, res) {
   res.writeHead(200, {'Content-Type': 'text/html'});
@@ -322,6 +340,8 @@ http.createServer(function (req, res) {
   console.log("Peticion atendida")
 }).listen(8080);
 ```
+
+Este es un servidor web "Hola mundo", que lo único que hace es generar una **respuesta en HTML** cada vez que recibe una **petición** en el **puerto 8080**
 
 Lo arrancamos con **npm start**:
 
