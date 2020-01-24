@@ -83,7 +83,7 @@ Pinchamos en **Commit to master** para introducir la modificación en el **respo
 
 ![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L01/github-06.png)
 
-Por último **subimos** los cambios al **repositorio remoto**, pinchando en **Push**. En la **web de github** de nuestro repositorio de trabajo veremos los cambios introducidos
+Por último **subimos** los cambios al **repositorio remoto**, pinchando en **Push**. Si es la primera vez, nos pedirá el usuario y clave de github. El resto de veces lo recordará. En la **web de github** de nuestro repositorio de trabajo veremos los cambios introducidos
 
 ![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L01/github-07.png)
 
@@ -92,38 +92,6 @@ Por último **subimos** los cambios al **repositorio remoto**, pinchando en **Pu
 ## Actividades guiadas
 
 Actividades **guiadas** por el profesor. Haremos lo siguiente:
-
-### Manejo de github desde la interfaz de Atom
-
-* **Abrir el README de la práctica 1**, y hacer alguna **modificación** para aprender a subirlo a github. Por ejemplo añadir el título de la práctica: "Práctica 1: Servidor web de una tienda" 
-
-* **Grabar el fichero**. Automáticamente veréis que su nombre (y los directorios donde está alojado) cambian a color naranja. Esto indica que es un archivo que tiene cambios con respecto a lo que está en el repositorio (versión anterior)
-
-*  **Añadir los cambios**. En la ventana de la derecha (Git) hacemos **doble click** sobre el fichero Practica-1/README, para añadirlo como cambio. Pasará a la ventana inferior
-
-*  **Hacer el commit**. Ahora escribirmos un comentario en la ventana "Commit message" (es obligatorio escribir siempre un mensaje en cada commit) y pulsamos el botón de **Commit to master**
-
-* **Hacer un push** para enviarlo a nuestro repositorio remoto. Pulsamos en la parte inferior, en el botón de **Push**
-
-* Nos pedirá nuestros datos para iniciar **sesión en github** y se subirán los cambios
-
-* **Abrir el navegador** y **comprobar** que efectivamente se han subido los cambios
-
-### Instalación de Node.js 10.15.0 LTS
-
-La versión que vamos a utilizar es la **10.15.0 LTS**. Es multiplataforma: Linux, Mac, Windows. [Se puede descargar desde aquí](https://nodejs.org/es/)
-
-#### Instalación en Ubuntu 8.04
-
-Se instala muy fácilmente en **Ubuntu 8.04** con los siguientes **comandos**:
-
-```
-sudo apt-get install curl
-
-curl -sL https://deb.nodesource.com/setup_10.x | sudo -E bash -
-
-sudo apt-get install nodejs
-```
 
 ### Arrancando Node.js: Modo intérprete
 
