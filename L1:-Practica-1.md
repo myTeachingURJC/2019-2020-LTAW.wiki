@@ -48,6 +48,8 @@ Las **herramientas** que usaremos serán el [editor Atom](https://atom.io/), el 
 
 ![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L01/github-01.png)
 
+Como nombre del repositorio usa el **mismo** de la plantilla: **2019-2020-LTAW-Practicas**. Añade opcionalmente una descripción y pincha en el botón verde: **Create Repository from Template**
+
 En unos segundos se te creará un repositorio en **tu cuenta de github** con la estructura del repositorio plantilla
 
 * Entra en **tu página principal de github** y localiza el repositorio recién creado: **2019-2020-LTAW-Practicas**
