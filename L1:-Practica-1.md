@@ -149,17 +149,6 @@ obijuan@Dagobah:~/develop/2019-2020-LTAW-Practicas/P1$
 
 ### Probando el "Hola mundo"
 
-TODO
-
-## Actividades guiadas
-
-Actividades **guiadas** por el profesor. Haremos lo siguiente:
-
-### Arrancando Node.js: Modo intérprete
-
-
-
-
 Escribimos el siguiente programa **hola mundo** en el fichero [hello.js](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L01-Practica-1/downloads/hello/hello.js):
 
 ```javascript
@@ -194,6 +183,14 @@ process.stdout.write(".......\n")
 true
 >
 ```
+
+TODO
+
+## Actividades guiadas
+
+Actividades **guiadas** por el profesor. Haremos lo siguiente:
+
+
 
 ### Mi primer proyecto nodejs
 
