@@ -149,7 +149,7 @@ obijuan@Dagobah:~/develop/2019-2020-LTAW-Practicas/P1$
 
 ### Probando el "Hola mundo"
 
-Escribimos el siguiente programa **hola mundo** en el fichero [hello.js](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L01-Practica-1/downloads/hello/hello.js):
+Escribimos el siguiente programa **hola mundo** en el fichero **hello.js**
 
 ```javascript
 //-- Programa hola mundo en node.js
