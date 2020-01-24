@@ -297,7 +297,7 @@ $
 
 **Movemos** los ficheros **package.json** y **hello.js** al **directorio hola_mundo**, y lo **subimos** al repositorio
 
-### Mi primer servidor web
+## Mi primer servidor web
 
 Dentro de la **carpeta P1** creamos los siguientes ficheros:
 
