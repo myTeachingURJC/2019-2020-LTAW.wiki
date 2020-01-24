@@ -382,10 +382,7 @@ Escuchando en puerto: 8080
 
 Esto lanza el **servidor web**. Ahora desde el **navegador local** nos conectamos a la URL: [http://localhost:8080/](http://localhost:8080/). En el navegador veremos el texto "Hello world!"
 
-(Imagen)
-
-
-
+![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L01/server-01.png)
 
 En la terminal veremos el mensaje **"Petición recibida"** cada vez que un **cliente** se conecta:
 
@@ -411,6 +408,8 @@ Peticion recibida!
 Para **detener** el servidor, pulsamos **control-C** desde el terminal donde lo hemos lanzado
 
 Este ni servidor web básico **responde siempre lo mismo** a cualquier petición. No distigue entre los objetos solicitados, ni genera mensajes de error. Es un servidor happy 🙂
+
+En este **animación** se resume el proceso completo
 
 
 
