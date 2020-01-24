@@ -4,7 +4,7 @@
 
 ## Práctica 1: node.js
 
-L1: Práctica 1-1  
+[L1: Prác 1-1: Github y node.js](https://github.com/myTeachingURJC/2019-2020-LTAW/wiki/L1:-Practica-1) 
 L2: Práctica 1-2  
 L3: Práctica 1-3   
 
