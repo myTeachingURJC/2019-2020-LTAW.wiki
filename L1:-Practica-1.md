@@ -45,6 +45,8 @@ Las **herramientas** que usaremos serán el [editor Atom](https://atom.io/), el 
 
 * **Prepara el respositorio de trabajo**. Este es el repositorio **plantilla**: [2019-2020-LTAW-Practicas](https://github.com/myTeachingURJC/2019-2020-LTAW-Practicas) 
 
+![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L01/github-01.png)
+
 
 ## Actividades guiadas
 
