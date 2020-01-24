@@ -14,6 +14,7 @@
 * [Enunciado Práctica 1-1](https://github.com/myTeachingURJC/2019-2020-LTAW/wiki/L1:-Practica-1#enunciado-pr%C3%A1ctica-1)   
   * [Componentes obligatorios](#componentes-obligatorios)  
 * [Herramientas](https://github.com/myTeachingURJC/2019-2020-LTAW/wiki/L1:-Practica-1#herramientas)  
+* [Preparando el entorno de Github](#preparando-el-entorno-de-github)  
 TODO
 * [Autores](#autores)
 * [Licencia](#licencia)
