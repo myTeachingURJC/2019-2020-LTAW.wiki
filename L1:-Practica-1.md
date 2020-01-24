@@ -65,9 +65,11 @@ Una vez **clonado** nuestro directorio de trabajo, el **Atom** abrirá el proyec
 
 ![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L01/github-02.png)
 
-Desplegamos la **carpeta P1** y pinchamos en el fichero **README.md** para editarlo
+Desplegamos la **carpeta P1** y pinchamos en el fichero **README.md** para editarlo. Escribirmos una línea de texto y grabamos el fichero
 
-(imagen)
+![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L01/github-03.png)
+
+En el Atom nos aparecerá en **color Naranja**, indicando que está modificado con respecto al que tenemos en la última versión de nuestro repo
 
 TODO
 
