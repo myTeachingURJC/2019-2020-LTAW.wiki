@@ -238,7 +238,7 @@ Los proyectos de **node.js** típicamente se usan mediante estos **dos comandos*
 * **npm install** --> Comprueba el proyecto e **instala** todas las **dependencias** necesarias
 * **npm start** --> **Ejecuta** el proyecto
 
-En el fichero **package.json**, podemos añadir la **entrada scripts** donde definir cómo arranca nuestro programa, o cómo se realizan **test*s*. Añadiremos el objetivo *start* para ejecutar nuestro programa hola mundo, y el objetivo *test* que simplemente llama a node con la opción -v:
+En el fichero **package.json**, podemos añadir la **entrada scripts** donde definir cómo arranca nuestro programa, o cómo se realizan **tests**. Añadiremos el objetivo *start* para ejecutar nuestro programa hola mundo, y el objetivo *test* que simplemente llama a node con la opción -v:
 
 ```json
 {
