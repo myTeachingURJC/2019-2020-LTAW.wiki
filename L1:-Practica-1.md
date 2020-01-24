@@ -409,18 +409,11 @@ Para **detener** el servidor, pulsamos **control-C** desde el terminal donde lo 
 
 Este ni servidor web básico **responde siempre lo mismo** a cualquier petición. No distigue entre los objetos solicitados, ni genera mensajes de error. Es un servidor happy 🙂
 
-En este **animación** se resume el proceso completo
+En esta **animación** se resume el proceso completo
 
+![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L01/server-02.gif)
 
-
-## Actividades NO guiadas
-
-* En el **w3school** hay unos [tutoriales muy sencillos de node](https://www.w3schools.com/nodejs/nodejs_get_started.asp) para mejorar el servidor web
-* Modifica el servidor básico para detectar los documentos solicitados (xxxx/document1, xxxx/documento2....), y que la respuesta sea diferente según el documento pedido
-* Añade control de errores: Si el documento solicitado no existe, que lo indique dando un error
-* Aprende a manejar el sistema de ficheros local con node (módulo fs)
-* Haz un servidor que devuelve documentos que estén en el sistema de ficheros local
-* A partir de ahí ya puedes hacer las **páginas estáticas** de tu tienda, y que se sirvan a través de tu servidor
+Sube los ficheros a tu repositorio de trabajo
 
 # Autores
 
@@ -435,5 +428,6 @@ En este **animación** se resume el proceso completo
 
 # Enlaces
 
+* [Tutoriales de node en el w3school](https://www.w3schools.com/nodejs/nodejs_get_started.asp)
 * [Universidad Rey Juan Carlos de Madrid](https://www.urjc.es/)
 * [Escuela Técnica Superior de Ingeniería de Telecomunicaciones (URJC)](https://www.urjc.es/universidad/facultades/escuela-tecnica-superior-de-ingenieria-de-las-telecomunicaciones/content/etsit-escuela-tecnica-superior-de-ingenieria-de-telecomunicacion)
