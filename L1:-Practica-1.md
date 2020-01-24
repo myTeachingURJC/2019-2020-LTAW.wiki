@@ -12,7 +12,7 @@
 ## Contenido 
 
 * [Enunciado Práctica 1-1](https://github.com/myTeachingURJC/2019-2020-LTAW/wiki/L1:-Practica-1#enunciado-pr%C3%A1ctica-1)   
-** [Componentes obligatorios](#componentes-obligatorios)  
+  * [Componentes obligatorios](#componentes-obligatorios)  
 TODO
 * [Autores](#autores)
 * [Licencia](#licencia)
