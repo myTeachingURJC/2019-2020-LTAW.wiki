@@ -229,6 +229,8 @@ $
 
 En nuestro caso, **NO** nos instala nada porque no tenemos dependencias. Cualquier error de sintaxis en el fichero package.json se mostrará en la consola, bien como warning o bien como error
 
+También es posible crear un proyecto desde cero llamando al comando **npm init**. Nos hace preguntas y nos **genera automáticamente** el fichero **packages.json**
+
 ### npm start: Añadiedo script de arranque
 
 Los proyectos de **node.js** típicamente se usan mediante estos **dos comandos**:
