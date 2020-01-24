@@ -21,16 +21,14 @@ TODO
 
 Construir un **servidor web** usando **Node.js**, que sirva las páginas de la **web de una tienda**. Las páginas serán **estáticas** (en HTML), y consistirán en textos e imágenes, compartiendo una **hoja de estilo**. La tienda debe tener al menos **3 productos**
 
+![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L01/intro-02.png)
+
+El servidor es un **programa**, escrito en node.js (javascript). **Recibe peticiones** de los clientes, que tiene que atender. Debe detectar qué es lo que pide el cliente, acceder al **sistema de ficheros** local, **localizar** el recurso pedido y **devolverlo**. Si se accede a un recursos no existente deberá generar una **respuesta de error**
+
 ### Componentes obligatorios
 
 * Usar el **módulo http** de Node.js
 * Documentos HTML, horas de estilo (.css) e imágenes
-
-![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L01/intro-02.png)
-
-### Estructura
-
-El servidor es un **programa**, escrito en node.js (javascript). **Recibe peticiones** de los clientes, que tiene que atender. Debe detectar qué es lo que pide el cliente, acceder al **sistema de ficheros** local, **localizar** el recurso pedido y **devolverlo**. Si se accede a un recursos no existente deberá generar una **respuesta de error**
 
 ## Herramientas
 
