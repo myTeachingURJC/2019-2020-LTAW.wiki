@@ -318,7 +318,7 @@ Dentro de la **carpeta P1** creamos los siguientes ficheros:
   "license": "GPL-3.0",
   "repository": {
     "type": "git",
-    "url": "https://github.com/myTeachingURJC/2018-19-LTAW.git"
+    "url": "https://github.com/Obijuan/2019-2020-LTAW-Practicas.git"
   },
   "scripts": {
     "start": "node server.js",
