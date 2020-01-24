@@ -97,6 +97,20 @@ Nuestro **servidor web** lo programaremos en **javascript**, usando [node.js](ht
 
 ### Arrancando Node.js: Modo intérprete
 
+* **Comprobación de la versión**. Vamos a comprobar que tenemos correctamente instalado node, y saber qué versión es
+  Abrir un terminal y ejecutar el comando:
+
+```
+$ node -v
+v13.6.0
+```
+  También comprobaremos si la **herramienta npm** (gestor de paquetes) está instalada, y qué versión es:
+
+```
+$ npm -v
+6.13.4
+```
+
 TODO
 
 ## Actividades guiadas
@@ -105,19 +119,6 @@ Actividades **guiadas** por el profesor. Haremos lo siguiente:
 
 ### Arrancando Node.js: Modo intérprete
 
-* **Comprobación de la versión**. Vamos a comprobar que tenemos correctamente instalado node, y saber qué versión es
-  Abrir un terminal y ejecutar el comando:
-
-```
-$ node -v
-v10.15.0
-```
-  También comprobaremos si la **herramienta npm** (gestor de paquetes) está instalada, y qué versión es:
-
-```
-$ npm -v
-6.4.1
-```
 
 Node.js es un **intérprete** (igual que python). Podemos pasarle el fichero **javascript** que queremos que ejecute, o bien podemos hacer pruebas en **modo interactivo**
 
