@@ -1,29 +1,18 @@
+![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L01/Portada/Portada.png)
+
 # Sesión Laboratorio 1: Práctica 1-1
 
 * **Tiempo**: 2h
 * **Objetivos de la sesión**: 
+  * Puesta en marcha del repositorio de Github
   * Toma de contacto con node
-  * Aprender a manejar github desde Atom
-  * Saber hacer programas simples con node
   * Poner en marcha un servidor web muy básico
 
 
 ## Contenido 
 
-* [Enunciado Práctica 1-1](https://github.com/myTeachingURJC/2018-19-LTAW/wiki/Pr%C3%A1ctica-1_1#enunciado-pr%C3%A1ctica-1)
-  * [Componentes obligatorios](#componentes-obligatorios)
-* [Herramientas](#herramientas)
-* [Actividades guiadas](#actividades-guiadas)
-  * [Preparar el entorno en Github](#preparar-el-entorno-en-github)
-  * [Manejo de github desde la interfaz de Atom](#manejo-de-github-desde-la-interfaz-de-atom)
-  * [Instalación de node.js 10.15.0 LTS](#instalaci%C3%B3n-de-nodejs-10150-lts)
-    * [Instalación en Ubuntu 8.04](#instalaci%C3%B3n-en-ubuntu-804)
-  * [Arrancando Node.js: Modo intérprete](#arrancando-nodejs-modo-int%C3%A9rprete)
-  * [Probando el "Hola mundo"](#probando-el-hola-mundo)
-  * [Mi primer proyecto nodejs](#mi-primer-proyecto-nodejs)
-  * [npm start: Añadiendo script de arranque](#npm-start-a%C3%B1adiedo-script-de-arranque)
-  * [Mi primer servidor web en node.js](#mi-primer-servidor-web-en-nodejs)
-* [Actividades NO guiadas](https://github.com/myTeachingURJC/2018-19-LTAW/wiki/Pr%C3%A1ctica-1_1#actividades-no-guiadas)
+* [Enunciado Práctica 1-1]()
+TODO
 * [Autores](#autores)
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)
