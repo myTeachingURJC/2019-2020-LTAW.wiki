@@ -17,7 +17,6 @@ TODO
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)
 
-
 ## Enunciado Práctica 1
 
 Construir un **servidor web** usando **Node.js**, que sirva las páginas de la **web de una tienda**. Las páginas serán **estáticas** (en HTML), y consistirán en textos e imágenes, compartiendo una **hoja de estilo**. La tienda debe tener al menos **3 productos**
@@ -30,6 +29,8 @@ Construir un **servidor web** usando **Node.js**, que sirva las páginas de la *
 ## Herramientas
 
 Las **herramientas** que usaremos serán el [editor Atom](https://atom.io/), el [navegador Firefox](https://www.mozilla.org/es-ES/firefox/), [Github](https://github.com) y [Node.js](https://nodejs.org/es/) (V13.6)
+
+![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L01/intro-01.png)
 
 ## Actividades guiadas
 
