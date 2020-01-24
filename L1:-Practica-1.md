@@ -15,6 +15,7 @@
   * [Componentes obligatorios](#componentes-obligatorios)  
 * [Herramientas](https://github.com/myTeachingURJC/2019-2020-LTAW/wiki/L1:-Practica-1#herramientas)  
 * [Preparando el entorno de Github](#preparando-el-entorno-de-github)  
+  * [Clonando el repositorio](#clonando-el-repositorio)  
 TODO
 * [Autores](#autores)
 * [Licencia](#licencia)
