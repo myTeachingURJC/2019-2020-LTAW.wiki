@@ -413,7 +413,18 @@ En esta **animación** se resume el proceso completo
 
 ![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L01/server-02.gif)
 
-Sube los ficheros a tu repositorio de trabajo
+**Sube** los ficheros a tu **repositorio de trabajo**
+
+## Actividades no guiadas
+
+Esta práctica ha sido de **toma de contacto**. El servidor que hemos puesto a funcionar recibe peticiones, pero **no procesa nada** todavía. **Estudia el código** de este mini-servidor. Alguna de las cosas que tendrá que hacer es:
+
+* Obtener la petición exacta (¿Qué recurso me está pidiendo el cliente?)
+* Acceder al sistema de ficheros para obtener el recurso pedido
+* Generar un mensaje de respuesta devolviendo el recurso pedido
+* Generar un mensaje de respuesta de error si no se ha encontrado el recurso solicitado
+
+Todavía no sabemos hacerlo, pero piénsalo. Intenta encontrar en qué parte del código habría que hacer cada cosa 
 
 # Autores
 
