@@ -60,7 +60,7 @@ Github lo podéis manejar como queráis. En esta **primera sesión** os haré en
 
 ### Haciendo una modificación
 
-Una vez **clonado** nuestro directorio de trabajo, el Atom abrirá el proyecto y se nos mostrará su estructura en la izquierda:
+Una vez **clonado** nuestro directorio de trabajo, el **Atom** abrirá el proyecto y se nos mostrará su estructura en la izquierda:
 
 ![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L01/github-02.png)
 
