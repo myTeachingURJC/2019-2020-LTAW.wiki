@@ -71,6 +71,10 @@ Desplegamos la **carpeta P1** y pinchamos en el fichero **README.md** para edita
 
 En el Atom nos aparecerá en **color Naranja**, indicando que está modificado con respecto al que tenemos en la última versión de nuestro repo
 
+Pinchamos en el **botón** de la esquina inferior derecha, que dice **Git**, para desplegar el panel de acceso a Github
+
+![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L01/github-04.png)
+
 TODO
 
 ## Actividades guiadas
