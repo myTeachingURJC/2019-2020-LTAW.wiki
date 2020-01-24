@@ -83,11 +83,11 @@ Pinchamos en **Commit to master** para introducir la modificación en el **respo
 
 ![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L01/github-06.png)
 
-Por último **subimos** los cambios al **repositorio remoto**, pinchando en **Push**. En la **web de github** de nuestro repositorio de trabajo veremos los cambios introducido:
+Por último **subimos** los cambios al **repositorio remoto**, pinchando en **Push**. En la **web de github** de nuestro repositorio de trabajo veremos los cambios introducidos
 
-(imagen)
+![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L01/github-07.png)
 
-TODO
+¡Ya tenemos el entorno listo para empezar! 🙂
 
 ## Actividades guiadas
 
