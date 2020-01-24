@@ -269,7 +269,9 @@ Ahora ejecutamos el hola mundo scribiendo el comando "npm start":
 ```
 $ npm start
 
-> hello@0.0.1 start /home/obijuan/develop/myTeachingURJC/2018-19-LTAW/wiki/L01-Practica-1/downloads/hello2
+$ npm start
+
+> hello@0.0.1 start /home/obijuan/develop/2019-2020-LTAW-Practicas/P1
 > node hello.js
 
 ¡Hola mundo!
@@ -282,10 +284,10 @@ y probamos también el **objetivo test**:
 ```
 $ npm test
 
-> hello@0.0.1 test /home/obijuan/develop/myTeachingURJC/2018-19-LTAW/wiki/L01-Practica-1/downloads/hello2
+> hello@0.0.1 test /home/obijuan/develop/2019-2020-LTAW-Practicas/P1
 > node -v
 
-v10.15.0
+v13.6.0
 $
 ```
 
