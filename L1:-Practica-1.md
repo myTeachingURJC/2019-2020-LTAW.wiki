@@ -295,10 +295,12 @@ $
 
 **Movemos** los ficheros **package.json** y **hello.js** al **directorio hola_mundo**, y lo **subimos** al repositorio
 
-## Actividades guiadas
+### Mi primer servidor web
 
+Dentro de la carpeta P1 creamos los siguientes ficheros:
 
-### Mi primer servidor web en nodejs
+* **server.js**
+* **package.json**
 
 En una carpeta nueva, creamos los ficheros:
 
