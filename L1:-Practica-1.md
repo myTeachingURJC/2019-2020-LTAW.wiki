@@ -62,6 +62,10 @@ Github lo podéis manejar como queráis. En esta **primera sesión** os haré en
 
 Una vez **clonado** nuestro directorio de trabajo, el Atom abrirá el proyecto y se nos mostrará su estructura en la izquierda:
 
+![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L01/github-02.png)
+
+Desplegamos la **carpeta P1** y pinchamos en el fichero **README.md** para editarlo
+
 (imagen)
 
 TODO
