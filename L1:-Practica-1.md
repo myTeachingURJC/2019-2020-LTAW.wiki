@@ -3,6 +3,7 @@
 # Sesión Laboratorio 1: Práctica 1-1
 
 * **Tiempo**: 2h
+* **Fecha**: Lunes, 27 de Enero de 2020
 * **Objetivos de la sesión**: 
   * Puesta en marcha del repositorio de Github
   * Toma de contacto con node
