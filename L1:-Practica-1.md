@@ -89,6 +89,14 @@ Por último **subimos** los cambios al **repositorio remoto**, pinchando en **Pu
 
 ¡Ya tenemos el entorno listo para empezar! 🙂
 
+## Toma de contacto con node.js
+
+Nuestro **servidor web** lo programaremos en **javascript**, usando [node.js](https://nodejs.org). Lo primero que haremos será familiarizarnos con esta herramienta
+
+### Arrancando Node.js: Modo intérprete
+
+TODO
+
 ## Actividades guiadas
 
 Actividades **guiadas** por el profesor. Haremos lo siguiente:
