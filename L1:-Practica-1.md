@@ -58,6 +58,12 @@ En unos segundos se te creará un repositorio en **tu cuenta de github** con la 
 
 Github lo podéis manejar como queráis. En esta **primera sesión** os haré en vivo un **mini-tutorial** de cómo manejar **Github desde el Atom**. Esto ya lo hicimos el año pasado en la asignatura de CSAAI, pero lo recordaremos. Podéis encontrar más información en este enlace: [CSAAI: Atom y Github](https://github.com/myTeachingURJC/2019-2020-CSAAI/wiki/L1:Practica-1#atom-y-github)  
 
+### Haciendo una modificación
+
+Una vez **clonado** nuestro directorio de trabajo, el Atom abrirá el proyecto y se nos mostrará su estructura en la izquierda:
+
+(imagen)
+
 TODO
 
 ## Actividades guiadas
@@ -65,16 +71,6 @@ TODO
 Actividades **guiadas** por el profesor. Haremos lo siguiente:
 
 ### Manejo de github desde la interfaz de Atom
-
-Github lo podéis manejar como queráis. En esta primera sesión vamos a ver un **mini-tutorial** de cómo manejar github desde la **interfaz gráfica de Atom**
-
-* **Clonar** el repositorio 2018-19-LTAW-practicas que tienes en **tu página de github**
-   * Abrir el Atom
-   * Ir a View/Toggle Command Palette y escribir "clone"
-   * Pulsar en la opción: **Github:Clone**
-   * En la entrada "Clone from" copiar la URL del repositorio a clonar
-   * En la entrada "To Directory", poner la ruta del directorio local donde clonar el repo
-   * Apretar el botón de **Clone**
 
 * **Abrir el README de la práctica 1**, y hacer alguna **modificación** para aprender a subirlo a github. Por ejemplo añadir el título de la práctica: "Práctica 1: Servidor web de una tienda" 
 
