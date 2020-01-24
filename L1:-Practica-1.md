@@ -79,7 +79,9 @@ Hacemos **doble click** en el fichero **README.md** (en el panel de la derecha) 
 
 ![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L01/github-05.png)
 
-Pinchamos en **Commit to master** para introducir la modificación en el **respositorio local**.
+Pinchamos en **Commit to master** para introducir la modificación en el **respositorio local**. Ahora el fichero README.md dejará de estar en Naranja, porque es la última versión
+
+![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L01/github-06.png)
 
 TODO
 
