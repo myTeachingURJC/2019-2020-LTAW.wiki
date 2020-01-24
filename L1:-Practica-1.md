@@ -299,12 +299,11 @@ $
 
 ### Mi primer servidor web
 
-Dentro de la carpeta P1 creamos los siguientes ficheros:
+Dentro de la **carpeta P1** creamos los siguientes ficheros:
 
-* **server.js**
 * **package.json**
 
-En una carpeta nueva, creamos los ficheros:
+* **server.js**
 
 * [server.js](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L01-Practica-1/downloads/server/server.js)
 * [package.json](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L01-Practica-1/downloads/server/package.json)
