@@ -269,8 +269,6 @@ Ahora ejecutamos el hola mundo scribiendo el comando "npm start":
 ```
 $ npm start
 
-$ npm start
-
 > hello@0.0.1 start /home/obijuan/develop/2019-2020-LTAW-Practicas/P1
 > node hello.js
 
