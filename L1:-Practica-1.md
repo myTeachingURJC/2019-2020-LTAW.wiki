@@ -422,6 +422,8 @@ Esta práctica ha sido de **toma de contacto**. El servidor que hemos puesto a f
 
 Todavía no sabemos hacerlo, pero piénsalo. Intenta encontrar en qué parte del código habría que hacer cada cosa 
 
+La **documentación** sobre el [modulo http de nodejs la puedes encontrar aquí](https://nodejs.org/api/http.html)
+
 # Autores
 
 * [Jose María Cañas](https://gsyc.urjc.es/jmplaza/)
