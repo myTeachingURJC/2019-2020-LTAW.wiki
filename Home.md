@@ -48,6 +48,9 @@
 * [Alejandro Esteban Lopez](https://github.com/AlejandroEsLo)
 * [Felicidad Abad Quintanilla](https://github.com/felicidadaqm)
 * [Claudia Álvarez Bravo](https://github.com/claualbra)
+* [María Guadaño Nieto](https://github.com/mariagn95)
+* [Beatriz Vicario Guerrero](https://github.com/beavicario)
+* [Álvaro Martín Menacho](https://github.com/Martinnello)
 * [](https://github.com/)
 
 # Cursos anteriores
