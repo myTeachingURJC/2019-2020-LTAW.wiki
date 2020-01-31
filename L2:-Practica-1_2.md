@@ -40,15 +40,27 @@ Los **ficheros** se leen desde los programas de node.js usando el [módulo fs](h
 * Ejecuta este programa en node ([fs_test1.js](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L02-Practica-1/download/fs_test1.js)). Simplemente abre el fichero e imprime en pantalla su contenido
 
 ```javascript
-var fs = require('fs');
+//-- Acceso al módulo fs, para lectura de ficheros
+const fs = require('fs');
 
 //-- Funcion llamada cuando se ha terminado de leer el fichero
 function show_file(err, data) {
+
+    //-- Si ha ocurrido un error lo indicamos
+    //-- y terminamos
+    if (err) {
+      console.log("--> " + err)
+      return
+    }
+
+    //-- Mostrar el contenido del fichero
     console.log(data)
 }
+
 //-- Leer el fichero. Al terminar se invoca a la función show_file
 fs.readFile('test.txt', 'utf8', show_file);
 ```
+
 Esta es la **salida** del programa:
 
 ```
