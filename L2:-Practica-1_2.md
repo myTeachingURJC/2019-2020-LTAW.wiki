@@ -380,7 +380,6 @@ Puerto: 8080
 
 ```
 
-
 ### Ejemplo 10: Accediendo a objetos en Javascript
 
 Los objetos en javascript se definen en el formato JSON. Un **objeto** consta de **propiedades**, que tienen un nombre y su valor. Los valores, a su vez, pueden ser objetos
@@ -398,10 +397,68 @@ let mi_objeto = {
 Para **acceder** a estas propiedades se puede hacer de dos formas: Usando un **punto** tras el objeto y especificando el nombre de la propiedad, o bien metiendo el nombre de la propiedad entre **corchetes**, en formato de cadena. En este **ejemplo** se declara el objeto *mi_objeto* y se imprimen sus propiedades usando las dos formas de acceso:
 
 ```js
+//-- Crear un objeto con varias propiedades
+let mi_objeto = {
+  nombre: "mi-elemento",
+  x : 10,
+  y : 20
+}
 
+//-- Acceder a las propiedades del objeto
+//-- usando formas equivalentes
+console.log("Nombre: " + mi_objeto.nombre)
+console.log("Nombre: " + mi_objeto['nombre'])
+console.log()
+
+console.log("X: " + mi_objeto.x)
+console.log("X: " + mi_objeto['x'])
+console.log()
+
+console.log("Y: " + mi_objeto.y)
+console.log("Y: " + mi_objeto['y'])
 ```
 
+Al ejecutar este programa obtenemos esto:
 
+```
+$ node obj-test1.js
+Nombre: mi-elemento
+Nombre: mi-elemento
+
+X: 10
+X: 10
+
+Y: 20
+Y: 20
+```
+
+### Ejemplo 11: Accediendo a TODAS las propiedades de un objeto
+
+También podemos **recorrer todas las propiedades** que tiene un objeto. En este ejemplo usando el mismo objeto anterior. Mediante un **bucle **recorremos todas sus propiedades e **imprimimos** sus valores
+
+```js
+//-- Crear un objeto con varias propiedades
+let mi_objeto = {
+  nombre: "mi-elemento",
+  x : 10,
+  y : 20
+}
+
+//-- Recorrer todas las propiedades
+//-- del objeto
+for (prop in mi_objeto) {
+  console.log("Propiedad: " + prop + " --> Valor: " + mi_objeto[prop])
+}
+```
+
+Al **ejecutarlo** obtenemos lo siguiente:
+
+```
+$ node obj-test2.js 
+Propiedad: nombre --> Valor: mi-elemento
+Propiedad: x --> Valor: 10
+Propiedad: y --> Valor: 20
+```
 
 
 ### Ejemplo 10: Accediendo a la cabecera
