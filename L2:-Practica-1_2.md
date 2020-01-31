@@ -345,39 +345,39 @@ Cada vez que se recibe una petición, llega un [mensaje de entrada](https://node
 Modificamos nuestro mini-servidor para **procesar el mensaje recibido**. Simplemente vamos a algunos campos del objeto req. Por ejemplo su **cabecera**:
 
 ```javascript
-var http = require('http');
+const http = require('http');
+const PUERTO = 8080
 
-console.log("Arrancando servidor...")
-
-//-- Configurar y lanzar el servidor. Por cada peticion recibida
-//-- se imprime un mensaje en la consola
-http.createServer((req, res) => {
+//-- Configurar el servidor
+http.createServer( (req, res) => {
   console.log("---> Peticion recibida")
-  console.log("--> Cabecera de la solicitud: ")
-  //-- Es un objeto. Esto imprimirá todas sus propiedades
+  console.log("---> Cabecera de la petición:")
   console.log(req.headers)
-}).listen(8080);
+}).listen(PUERTO);
+
+console.log("Servidor corriendo...")
+console.log("Puerto: " + PUERTO)
 
 ```
 
 Por cada **respuesta** que recibidos, imprimimos el atributo **headers**, que contiene información sobre la **cabecera**. Este es un ejemplo de lo recibido:
 
 ```
-$ node http-test4.js 
-Arrancando servidor...
+$ node http-test4.js
+Servidor corriendo...
+Puerto: 8080
 ---> Peticion recibida
---> Cabecera de la solicitud: 
-{ host: 'localhost:8080',
-  'user-agent':
-   'Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:65.0) Gecko/20100101 Firefox/65.0',
-  accept:
-   'text/html,application/xhtml+xml,application/xml;q=0.9,image/webp,*/*;q=0.8',
-  'accept-language': 'en-US,en;q=0.5',
+---> Cabecera de la petición:
+{
+  host: 'localhost:8080',
+  'user-agent': 'Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:72.0) Gecko/20100101 Firefox/72.0',
+  accept: 'text/html,application/xhtml+xml,application/xml;q=0.9,image/webp,*/*;q=0.8',
+  'accept-language': 'en-GB,en;q=0.5',
   'accept-encoding': 'gzip, deflate',
   connection: 'keep-alive',
-  cookie:
-   'username-localhost-8888="2|1:0|10:1548063057|23:username-localhost-8888|44:YjJlOWM0OTllN2U1NGU3MTk3MjVjNjUzOGFhMDRlZTU=|db5edc9e0f105df5afd0a3399fcf45d5baa03c08c99f25514d30b8731d3799ba"',
-  'upgrade-insecure-requests': '1' }
+  'upgrade-insecure-requests': '1'
+}
+
 ```
 
 ### Ejemplo 10: Accediendo a la cabecera
