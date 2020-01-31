@@ -25,7 +25,7 @@
   * [Ejemplo 10: Accediendo a objetos en Javascript](#ejemplo-10-accediendo-a-objetos-en-javascript)
   * [Ejemplo 11: Accediendo a TODAS las propiedades de un objeto](#ejemplo-11-accediendo-a-todas-las-propiedades-de-un-objeto)
   * [Ejemplo 12: Accediendo a la cabecera](#ejemplo-12-accediendo-a-la-cabecera)
-  * [Ejemplo 11: Accediendo al recurso solicitado (URL)](#ejemplo-11-accediendo-al-recurso-solicitado-url)
+  * [Ejemplo 13: Accediendo al recurso solicitado (URL)](#ejemplo-13-accediendo-al-recurso-solicitado-url)
 * [Autores](#autores)
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)
