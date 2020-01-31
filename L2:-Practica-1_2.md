@@ -70,8 +70,14 @@ En un laboratorio de la URJC, de cucyo nombre no quiero acordarme...
 
 $
 ```
+Si intentamos abrir un archivo que no existe, nos aparecerá un **mensaje de error**
 
-El fichero se lee con la **función readFile()**. Se le pasan como argumentos el nombre del fichero a leer y opcionalmente la codificación. Para ficheros de texto usamos **UTF8**. El último parámetro es la función que se llamará una vez que se ha terminado de leer el fichero
+```
+$ node fs_test1.js
+--> Error: ENOENT: no such file or directory, open 'test2.txt'
+```
+
+El fichero se lee con la **función readFile()**. Se le pasan como argumentos el nombre del fichero a leer y opcionalmente la codificación. Para ficheros de texto usamos **UTF8**. El último parámetro es la función que se llamará una vez que se ha **terminado** de leer el fichero
 
 **RECORDATORIO**: Javascript es un lenguaje **orientado a eventos**. El código de los programas javascript lo forman funciones de **retrollamda** (callbacks) que se invocan cuando ocurre determinado evento. En este ejemplo, el evento es el fin de la lectura del fichero, y la función de retrollamada es la que hemos llamado **show_file()**
 
