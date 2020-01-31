@@ -51,7 +51,10 @@
 * [María Guadaño Nieto](https://github.com/mariagn95)
 * [Beatriz Vicario Guerrero](https://github.com/beavicario)
 * [Álvaro Martín Menacho](https://github.com/Martinnello)
+* [Ignacio Rueda Rodriguez](https://github.com/iruedar)
+* [Juan Manuel Soriano García](https://github.com/juanmasoriano)
 * [](https://github.com/)
+
 
 # Cursos anteriores
 
