@@ -502,7 +502,7 @@ CONNECTION: keep-alive
 UPGRADE-INSECURE-REQUEST: 1
 ```
 
-### Ejemplo 11: Accediendo al recurso solicitado (URL)
+### Ejemplo 13: Accediendo al recurso solicitado (URL)
 
 Al introducir la URL se está indicando qué recurso del servidor se quiere. Si no se indica nada, por defecto la URL recibida será "/", indicando que se quiere el fichero raíz. El **recurso solicitado** se encuentra dentro del mensaje de solicitud, en el **atributo url**:
 
