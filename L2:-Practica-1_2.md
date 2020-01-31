@@ -251,10 +251,11 @@ Actividades **guiadas** por el profesor, para entender el [Módulo http](https:/
 
 ### Ejemplo 7: Creando un servidor "nulo"
 
-Vamos a entender mejor el funcionamiento del **módulo http**, y de los **servidores** que creamos con él. Emmpezaremos por un **servidor** todavía más **básico**: No responde a las peticiones, simplemente nos notifica por la consola cada vez que llega una
+Vamos a entender mejor el funcionamiento del **módulo http**, y de los **servidores** que creamos con él. Empezaremos por un **servidor** todavía más **básico**: No responde a las peticiones, simplemente nos notifica por la consola cada vez que llega una
 
 ```javascript
-var http = require('http');
+const http = require('http');
+const PUERTO = 8080
 
 console.log("Arrancando servidor...")
 
@@ -270,7 +271,9 @@ function server_req(req, res) {
 }
 
 //-- Queremos que el servidor escuche peticiones en puerto 8080
-server.listen(8080);
+server.listen(PUERTO);
+
+console.log("Puerto: " + PUERTO)
 ```
 
 * Al **ejecutarlo** obtenemos esta salida:
