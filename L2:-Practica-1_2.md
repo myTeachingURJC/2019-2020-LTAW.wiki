@@ -145,10 +145,10 @@ En un laboratorio de la URJC, de cucyo nombre no quiero acordarme...
 
 ### Ejemplo 3: Funciones como parámetros
 
-Como la invocación de funciones de retrollamda cuando ocurren eventos es parte central de javascript, la función que emite el evento y la función de retrollamada se agrupan. Así, el ejemplo anterior reescribe así:
+Como la **invocación de funciones de retrollamda** cuando ocurren eventos es **parte central** de javascript, la función que **emite el evento** y la función de **retrollamada** se puede agrupan. El ejemplo anterior se puede **reescribir** así. Y es equivalente:
 
 ```javascript
-var fs = require('fs');
+const fs = require('fs');
 
 console.log("Este mensaje está AL COMIENZO del código")
 
@@ -162,7 +162,7 @@ fs.readFile('test.txt', 'utf8', function (err, data) {
 console.log("Este mensaje está al FINAL del código")
 ```
 
-En el **tercer** parámetro de readFile() se ha incluido directamente la **función** de retrollamada completa. En javascript las funciones son objetos, y se pueden definir directamente en la zona de los prámetros. Tiene la ventaja de que no es necesario ponerle un nombre. La línea se lee así:
+En el **tercer** parámetro de readFile() se ha incluido directamente la **función** de retrollamada completa. En javascript las funciones son objetos, y se pueden definir directamente en la zona de los prámetros. Tiene la ventaja de que **no es necesario ponerle un nombre**. La línea se lee así:
 
 **Lanzar la lectura** del fichero test.txt y **seguir ejecutando instrucciones**. Cuando el fichero se haya leido, ejecutar las instrucciones que están entre llaves
 
