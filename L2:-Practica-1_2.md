@@ -46,13 +46,6 @@ const fs = require('fs');
 //-- Funcion llamada cuando se ha terminado de leer el fichero
 function show_file(err, data) {
 
-    //-- Si ha ocurrido un error lo indicamos
-    //-- y terminamos
-    if (err) {
-      console.log("--> " + err)
-      return
-    }
-
     //-- Mostrar el contenido del fichero
     console.log(data)
 }
@@ -69,12 +62,6 @@ En un laboratorio de la URJC, de cucyo nombre no quiero acordarme...
 (contenido del fichero de prueba)
 
 $
-```
-Si intentamos **abrir** un archivo que **no existe**, nos aparecerá un **mensaje de error**
-
-```
-$ node fs_test1.js
---> Error: ENOENT: no such file or directory, open 'test2.txt'
 ```
 
 El fichero se lee con la **función readFile()**. Se le pasan como argumentos el nombre del fichero a leer y opcionalmente la codificación. Para ficheros de texto usamos **UTF8**. El último parámetro es la función que se llamará una vez que se ha **terminado** de leer el fichero
