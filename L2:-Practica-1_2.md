@@ -380,6 +380,21 @@ Puerto: 8080
 
 ```
 
+
+### Ejemplo 10: Accediendo a objetos en Javascript
+
+Los objetos en javascript se definen en el formato JSON. Un **objeto** consta de **propiedades**, que tienen un nombre y su valor. Los valores, a su vez, pueden ser objetos
+
+Así definiriamos un objeto que tenga las siguientes tres propiedades: nombre, x,y:
+
+```json
+let mi_objeto = {
+  nombre: "mi-elemento",
+  x : 10,
+  y : 20
+}
+```
+
 ### Ejemplo 10: Accediendo a la cabecera
 
 En realidad, el atributo **headers** es un **objecto**, que está definido en el formado [JSON](https://es.wikipedia.org/wiki/JSON)
