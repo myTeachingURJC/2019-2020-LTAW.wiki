@@ -462,27 +462,46 @@ Propiedad: x --> Valor: 10
 Propiedad: y --> Valor: 20
 ```
 
+### Ejemplo 12: Accediendo a la cabecera
 
-### Ejemplo 10: Accediendo a la cabecera
-
-En realidad, el atributo **headers** es un **objecto**, que está definido en el formado [JSON](https://es.wikipedia.org/wiki/JSON)
-
-Los elementos que no están entre comillas son accesibles colocando un punto y a continuación su nombre. Así, por ejemplo para acceder a la propiedad **host**, podemos usar:  **req.headers.host**. Para acceder al atributo **'user-agent'** usamos: **req.headers['user-agent']**
+Como hemos visto antes, **req.headers** es es un **objecto**. Por tanto podemos **acceder** a sus atributos para obtener información sobre la **cabecera** del **mensaje de solicitud** que se recibe del cliente
 
 ```javascript
-var http = require('http');
+const http = require('http');
+const PUERTO = 8080
 
-console.log("Arrancando servidor...")
-
-//-- Configurar y lanzar el servidor. Por cada peticion recibida
-//-- se imprime un mensaje en la consola
-http.createServer((req, res) => {
+//-- Configurar el servidor
+http.createServer( (req, res) => {
   console.log("---> Peticion recibida")
+  console.log("---> Cabecera de la petición:")
   console.log("HOST: " + req.headers.host)
   console.log("USER AGENT: " + req.headers['user-agent'])
-}).listen(8080);
+  console.log("ACCEPT:" + req.headers['accept-language'])
+  console.log("ACCEPT-ENCODING:" + req.headers['accept-encoding'])
+  console.log("CONNECTION: " + req.headers.connection)
+  console.log("UPGRADE-INSECURE-REQUEST: " + req.headers['upgrade-insecure-requests'])
+}).listen(PUERTO);
+
+console.log("Servidor corriendo...")
+console.log("Puerto: " + PUERTO)
+```
+
+Al **ejecutarlo** obtendremos algo como esto:
 
 ```
+$ node http-test5.js 
+Servidor corriendo...
+Puerto: 8080
+---> Peticion recibida
+---> Cabecera de la petición:
+HOST: localhost:8080
+USER AGENT: Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:72.0) Gecko/20100101 Firefox/72.0
+ACCEPT:en-GB,en;q=0.5
+ACCEPT-ENCODING:gzip, deflate
+CONNECTION: keep-alive
+UPGRADE-INSECURE-REQUEST: 1
+```
+
 ### Ejemplo 11: Accediendo al recurso solicitado (URL)
 
 Al introducir la URL se está indicando qué recurso del servidor se quiere. Si no se indica nada, por defecto la URL recibida será "/", indicando que se quiere el fichero raíz. El **recurso solicitado** se encuentra dentro del mensaje de solicitud, en el **atributo url**:
