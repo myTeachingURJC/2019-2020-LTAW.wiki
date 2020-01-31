@@ -88,10 +88,10 @@ El módulo fs invoca a esta función y le pasa dos parámetros:
 
 ### Ejemplo 2: ¡Javascript es un lenguaje orientado a eventos!
 
-No hay que perder de vista que javascript es un lenguaje orientado a eventos. ¿Qué ocurre si modificamos el programa anterior de la siguiente manera? ¿En qué orden aparecerán los mensajes en la consola?
+No hay que perder de vista que javascript es un lenguaje **orientado a eventos**. ¿Qué ocurre si modificamos el programa anterior de la siguiente manera? ¿En qué orden aparecerán los mensajes en la consola?
 
 ```javascript
-var fs = require('fs');
+const fs = require('fs');
 
 console.log("Este mensaje está AL COMIENZO del código")
 
@@ -122,7 +122,7 @@ En un laboratorio de la URJC, de cucyo nombre no quiero acordarme...
 $
 ``` 
 
-¿¿¿COMO???. El funcionamiento cobra sentido si se tienen en cuenta los eventos. Al arrancar el programa se importa la biblioteca fs y se imprimer el primero mensaje. A continuación se invoca a la función readFile() para leer el fichero. Pero leer el fichero requiere algo de tiempo. El módulo fs no espera a que se lea el fichero, sino que se deja configurada la llamada a la función **show_file()**. Cuando se termine de leer el fichero se llamará a esta función.
+¿¿¿COMO???. El funcionamiento cobra sentido si se tienen en cuenta los eventos. Al arrancar el programa se importa la biblioteca fs y se imprimer el primer mensaje. A continuación se invoca a la función **readFile()** para leer el fichero. Pero leer el fichero requiere algo de tiempo. El módulo fs no espera a que se lea el fichero, sino que se deja configurada la llamada a la función **show_file()**. Cuando se termine de leer el fichero se llamará a esta función.
 
 Mientras tanto, nodejs sigue ejecutando el resto de instrucciones. La siguiente es la declaración de **show_file()**, que no se ejecuta. Y se llega a la última instrucción que imprime el mensaje de que se ha llegado al final del código. 
 
