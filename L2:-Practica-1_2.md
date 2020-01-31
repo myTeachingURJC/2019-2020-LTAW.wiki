@@ -37,7 +37,7 @@ Actividades **guiadas** por el profesor. Haremos lo siguiente:
 Los **ficheros** se leen desde los programas de node.js usando el [módulo fs](https://nodejs.org/api/fs.html)
 
 * Crea un fichero de texto: **test.txt** y guardalo
-* Ejecuta este programa en node ([fs_test1.js](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L02-Practica-1/download/fs_test1.js)). Simplemente abre el fichero e imprime en pantalla su contenido
+* Ejecuta este programa en node fs_test1.js. Simplemente abre el fichero e imprime en pantalla su contenido
 
 ```javascript
 //-- Acceso al módulo fs, para lectura de ficheros
