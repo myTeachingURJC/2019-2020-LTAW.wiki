@@ -70,7 +70,7 @@ En un laboratorio de la URJC, de cucyo nombre no quiero acordarme...
 
 $
 ```
-Si intentamos abrir un archivo que no existe, nos aparecerá un **mensaje de error**
+Si intentamos **abrir** un archivo que **no existe**, nos aparecerá un **mensaje de error**
 
 ```
 $ node fs_test1.js
