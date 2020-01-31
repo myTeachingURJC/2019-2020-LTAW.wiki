@@ -302,32 +302,37 @@ Arrancando servidor...
 Modificamos el ejemplo anterior para que tenga el mismo comportamiento, pero usando una **notación más compacta**: incorporamos la función de retrollama en el argumento de **createServer()**
 
 ```javascript
-var http = require('http');
+const http = require('http');
+const PUERTO = 8080
 
 console.log("Arrancando servidor...")
 
-//-- Configurar el servidor. Cada vez que llegue una peteicion se emite un
-//-- evento y se invoa a la funcion server_req
-server = http.createServer((req, res) => {
+//-- Configurar el servidor. Cada vez que llegue una peteicion
+//-- se notifica en la consola
+server = http.createServer( (req, res) => {
   console.log("---> Peticion recibida")
 });
 
 //-- Queremos que el servidor escuche peticiones en puerto 8080
-server.listen(8080);
+server.listen(PUERTO);
+
+console.log("Puerto: " + PUERTO)
 ```
 
 Y todavía se podría **compactar más** sabiendo que lo que devuelve la función createServer() es un servidor, al que se puede invocar directamente a su método listen()
 
 ```javascript
-var http = require('http');
+const http = require('http');
+const PUERTO = 8080
+
+//-- Configurar el servidor. Cada vez que llegue una peteicion
+//-- se notifica en la consola
+http.createServer( (req, res) => {
+  console.log("---> Peticion recibida")
+}).listen(PUERTO);
 
 console.log("Arrancando servidor...")
-
-//-- Configurar y lanzar el servidor. Por cada peticion recibida
-//-- se imprime un mensaje en la consola
-http.createServer((req, res) => {
-  console.log("---> Peticion recibida")
-}).listen(8080);
+console.log("Puerto: " + PUERTO)
 
 ```
 El **funcionamiento es exactamente el mismo** que en el ejemplo anterior
