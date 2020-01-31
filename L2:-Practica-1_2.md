@@ -385,15 +385,24 @@ Puerto: 8080
 
 Los objetos en javascript se definen en el formato JSON. Un **objeto** consta de **propiedades**, que tienen un nombre y su valor. Los valores, a su vez, pueden ser objetos
 
-Así definiriamos un objeto que tenga las siguientes tres propiedades: nombre, x,y:
+Así definiriamos un **objeto** que tenga las siguientes tres propiedades: nombre, x,y:
 
-```json
+```js
 let mi_objeto = {
   nombre: "mi-elemento",
   x : 10,
   y : 20
 }
 ```
+
+Para **acceder** a estas propiedades se puede hacer de dos formas: Usando un **punto** tras el objeto y especificando el nombre de la propiedad, o bien metiendo el nombre de la propiedad entre **corchetes**, en formato de cadena. En este **ejemplo** se declara el objeto *mi_objeto* y se imprimen sus propiedades usando las dos formas de acceso:
+
+```js
+
+```
+
+
+
 
 ### Ejemplo 10: Accediendo a la cabecera
 
