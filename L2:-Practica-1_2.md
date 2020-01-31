@@ -507,16 +507,17 @@ UPGRADE-INSECURE-REQUEST: 1
 Al introducir la **URL** se está indicando **qué recurso** del servidor se quiere. Si no se indica nada, por defecto la URL recibida será "/", indicando que se quiere el **fichero raíz**. El **recurso solicitado** se encuentra dentro del **mensaje de solicitud**, en el **atributo url**:
 
 ```javascript
-var http = require('http');
+const http = require('http');
+const PUERTO = 8080
 
-console.log("Arrancando servidor...")
-
-//-- Configurar y lanzar el servidor. Por cada peticion recibida
-//-- se imprime un mensaje en la consola
-http.createServer((req, res) => {
+//-- Configurar el servidor
+http.createServer( (req, res) => {
   console.log("---> Peticion recibida")
   console.log("Recurso solicitado (URL): " + req.url)
-}).listen(8080);
+}).listen(PUERTO);
+
+console.log("Servidor corriendo...")
+console.log("Puerto: " + PUERTO)
 ```
 
 Lo **ejecutamos** y solicitmos diferentes **recursos**. Podemos probar con estas URLs: [Raíz](http://localhost:8080/), [Hola](http://localhost:8080/hola), [tienda/producto1.html](http://localhost:8080/tienda/producto1.html). En la **consola** aparecerá lo siguiente:
