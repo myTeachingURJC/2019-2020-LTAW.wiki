@@ -209,6 +209,50 @@ Y si lo cambiamos por un **tipo mime desconocido**, el navegador no lo sabe inte
 
 ![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L03/test-03.png)
 
+## Probando tu servidor
+
+Tu servidor debe ser capaz de servir **HTML**, **CSS** e **imágenes**. Lo puedes probar como se indica a continuación:
+
+* Descárgate el fichero [test.zip](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L03-Practica-1/download/test.zip)
+* Descomprímelo
+* Mete tu servidor dentro
+* Arráncalo y comprueba que funciona
+
+![](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L03-Practica-1/server-01.gif)
+
+* Conéctate desde un navegador en **otro ordenador** del laboratorio. Debería funcionar igual
+
+El HTML de prueba es este:
+
+```html
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <title>Mi tienda</title>
+    <link rel="stylesheet" href="/css/micss.css">
+  </head>
+  <body>
+    <img src="logo_node.png" alt="logo de node.js">
+    <p>Esto es una prueba....</p>
+    <a href="test1.html">Artículo 1</a>
+  </body>
+</html>
+```
+
+El navegador, al procesarlo, realizará una **petición al servidor** de la **hoja de estilo**. La que se usa es esta:
+
+```css
+body {
+  background-color: lightblue;
+}
+
+p {
+  color: green;
+}
+
+```
+
 
 ## Actividades guiadas
 
