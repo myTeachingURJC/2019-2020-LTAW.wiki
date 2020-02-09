@@ -107,7 +107,7 @@ Color: blanco
 
 Cuando se recibe una **petición** a nuestro servidor web, nuestra función de **retrollamada** recibe **dos objetos**: uno contiene información sobre la **solicitud**. El otro es **mensaje de respuesta**, que tendremos que rellenar, siguiendo el **protocolo HTTP**
 
-Las respuestas HTTP tiene dos partes: **cabecera** y **cuerpo**. Dentro de la cabecera hay que indicar el tipo de contenido que se devuelve. Esta descripción está estandarizada: [Tipos mime](https://developer.mozilla.org/es/docs/Web/HTTP/Basics_of_HTTP/MIME_types)
+Las respuestas HTTP tiene dos partes: **cabecera** y **cuerpo**. Dentro de la cabecera hay que indicar **el tipo de contenido** que se devuelve. Esta descripción está estandarizada: [Tipos mime](https://developer.mozilla.org/es/docs/Web/HTTP/Basics_of_HTTP/MIME_types)
 
 Este es un ejemplo que devuelve contenido HTML generado al vuelo:
 
@@ -174,9 +174,40 @@ URL parseada:
 Host: null
 pathname:/test
 ```
+## Tipos mimes
+
+En general, tu servidor deberá devolver **3 tipos de ficheros**, que se corresponden con los siguientes tipos mime:
+
+* **Páginas HTML**: "text/html"
+* **Páginas de estilo: CSS**: "text/css"
+* **Imágenes**: "image/png", "image/jpg"
+
+Deberás deducir el **tipo de fichero** que te piden (puedes por ejemplo acceder a la extensión del fichero pedido) y generar la cabecera correspondiente con el [tipo mime](https://developer.mozilla.org/es/docs/Web/HTTP/Basics_of_HTTP/MIME_types) adecuado
+
+Vamos a **modificar** el ejemplo anterior, pero **cambiando el tipo mime**. En vez de decirle que es un documento HTML (text/html) vamos a decir que es un **texto plano**: text/plain
 
 
-* Probar a cambiar el tipo mime: por ejemplo poniendo una incorrecto y probarlo
+```js
+...
+  let mime = "text/plain"
+  res.writeHead(200, {'Content-Type': mime});
+...
+```
+Ahora en el navegdor **NO aparece** la página web renderizada, sino que se muestra como **texto**:
+
+![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L03/test-02.png)
+
+Y si lo cambiamos por un **tipo mime desconocido**, el navegador no lo sabe interpretar y nos da la opción de **descargar** el documento
+
+```
+...
+  let mime = "text/hola"
+  res.writeHead(200, {'Content-Type': mime});
+...
+```
+
+![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L03/test-03.png)
+
 
 ## Actividades guiadas
 
