@@ -212,14 +212,58 @@ Y si lo cambiamos por un **tipo mime desconocido**, el navegador no lo sabe inte
 
 Tu servidor debe ser capaz de servir **HTML**, **CSS** e **imágenes**. Lo puedes probar como se indica a continuación:
 
-* Descárgate el fichero [test.zip](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L03-Practica-1/download/test.zip)
-* Descomprímelo
-* Mete tu servidor dentro
-* Arráncalo y comprueba que funciona
+* Descárgate el fichero [server-template.zip](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L03/download/server-template.zip)
+* Descomprímelo en 2019-2020-LTAW/P1/test
 
-![](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L03-Practica-1/server-01.gif)
+Contiene un **sevidor incompleto**, un fichero **índice** en html, una **hoja de estilo**, otro **fichero html** y **dos imágenes**. Si tu servidor es capaz de servir imágenes, ficheros html y hojas de estilo, desde el navegador deberías ver esto:
 
-* Conéctate desde un navegador en **otro ordenador** del laboratorio. Debería funcionar igual
+![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L03/test-04.gif)
+
+El **servidor plantilla** sólo devuelve el fichero **index.html**, y muestra el recurso solicitado:
+
+```js
+const http = require('http');
+const url = require('url');
+const fs = require('fs');
+const PUERTO = 8080
+
+//-- Configurar y lanzar el servidor. Por cada peticion recibida
+//-- se imprime un mensaje en la consola
+http.createServer((req, res) => {
+  console.log("----------> Peticion recibida")
+  let q = url.parse(req.url, true);
+  console.log("Recurso:" + q.pathname)
+
+
+  let filename = ""
+
+  //-- Obtener fichero a devolver
+  if (q.pathname == "/")
+    filename += "index.html"
+
+  //-- Leer fichero
+  fs.readFile(filename, function(err, data) {
+
+    //-- Fichero no encontrado. Devolver mensaje de error
+    if (err) {
+      res.writeHead(404, {'Content-Type': 'text/html'});
+      return res.end("404 Not Found");
+    }
+
+    //-- Tipo mime por defecto: html
+    let mime = "text/html"
+
+    //-- Generar el mensaje de respuesta
+    res.writeHead(200, {'Content-Type': mime});
+    res.write(data);
+    res.end();
+  });
+
+}).listen(PUERTO);
+
+console.log("Servidor corriendo...")
+console.log("Puerto: " + PUERTO)
+```
 
 El HTML de prueba es este:
 
@@ -252,17 +296,31 @@ p {
 
 ```
 
+Al **lanzar este servidor** y conectarse con el navegador, vemos la **página principal incompleta**: tiene ni imágenes ni colores, ya que el servidor no ha atendido a ninguna de estas peticiones
 
-## Actividades guiadas
+![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L03/test-05.png)
 
-Actividades **guiadas** por el profesor. Haremos lo siguiente:
+En la consola vemos las **3 peticiones**:
 
-### Ejemplo 1: TODO
+```
+$ node server-image.js 
+Servidor corriendo...
+Puerto: 8080
+----------> Peticion recibida
+Recurso:/
+----------> Peticion recibida
+Recurso:/css/micss.css
+----------> Peticion recibida
+Recurso:/logo_node.png
+```
 
+
+Conéctate desde un navegador en **otro ordenador** del laboratorio. Debería funcionar igual
 
 ## Actividades NO guiadas
 
-* TODO
+* Ya tienes todos los ingredientes para **terminar** tu práctica del servidor de la tienda
+* La **prueba definitiva**, para saber que está funcionando correctamente es **acceder a la página de test** indicada en el apartado anterior, pero **desde otro ordenador**. De esta manera comprobarás si las imágenes y todos los documentos se envían correctamente (en local podría no funcionar, pero si las imágenes están cacheadas el navegador las muestra)
 
 # Autores
 
