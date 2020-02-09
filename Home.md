@@ -53,6 +53,8 @@
 * [Álvaro Martín Menacho](https://github.com/Martinnello)
 * [Ignacio Rueda Rodriguez](https://github.com/iruedar)
 * [Juan Manuel Soriano García](https://github.com/juanmasoriano)
+* [Pablo Arribas García-Maroto](https://github.com/pabloarribasgar)
+* [Pablo Esteban Martín](https://github.com/lanzarrocas)
 * [](https://github.com/)
 
 
