@@ -1,6 +1,6 @@
 ![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L01/Portada/Portada.png)
 
-# Sesión Laboratorio 1: Práctica 1-2
+# Sesión Laboratorio 2: Práctica 1-2
 
 * **Tiempo**: 2h
 * **Fecha**: Lunes, 3 de Febrero de 2020
