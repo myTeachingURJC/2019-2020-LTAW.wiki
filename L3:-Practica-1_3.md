@@ -265,7 +265,7 @@ console.log("Servidor corriendo...")
 console.log("Puerto: " + PUERTO)
 ```
 
-El HTML de prueba es este:
+El **HTML** de prueba (index.html) es este:
 
 ```html
 <!DOCTYPE html>
