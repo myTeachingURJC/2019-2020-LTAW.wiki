@@ -111,16 +111,14 @@ Las respuestas HTTP tiene dos partes: **cabecera** y **cuerpo**. Dentro de la ca
 
 Este es un ejemplo que devuelve contenido HTML generado al vuelo:
 
-```javascript
-var http = require('http');
-var url = require('url');
-var fs = require('fs');
+```js
+const http = require('http');
+const url = require('url');
+const fs = require('fs');
+const PUERTO = 8080
 
-console.log("Arrancando servidor...")
-
-//-- Configurar y lanzar el servidor. Por cada peticion recibida
-//-- se imprime un mensaje en la consola
-http.createServer((req, res) => {
+//-- Configurar el servidor
+http.createServer( (req, res) => {
   console.log("---> Peticion recibida")
   console.log("Recurso solicitado (URL): " + req.url)
   var q = url.parse(req.url, true);
@@ -132,12 +130,12 @@ http.createServer((req, res) => {
   //-- El código 200 se usa para indicar que todo está ok
   //-- En el campo Content-Type tenemos que introducir el tipo MIME
   //-- de lo que devolvemos
-  var mime = "text/html"
+  let mime = "text/html"
   res.writeHead(200, {'Content-Type': mime});
 
   //-- Ahora escribimos el cuerpo: los datos a enviar, en html
   //-- En este ejemplo se envia directamente el HTML
-  var msg = `
+  let msg = `
    <!DOCTYPE html>
   <html lang="es" dir="ltr">
     <head>
@@ -152,11 +150,31 @@ http.createServer((req, res) => {
   //-- Meter el mensaje en la respuesta
   res.write(msg);
 
-  //-- Ahora terminamos la respuesta, invocando el métido end
+  //-- Ahora terminamos la respuesta, invocando el método end
   res.end();
 
-}).listen(8080);
+}).listen(PUERTO);
+console.log("Servidor corriendo...")
+console.log("Puerto: " + PUERTO)
 ```
+
+**Lanzamos** el servidor y nos conectamos desde el **navegador** a la URL: **localhost:8080/test**. En el navegador vemos la **respuesta**:
+
+![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L03/test-01.png)
+
+En el servidor veremos las **peticiones** del cliente:
+
+```
+$ node resp-01.js 
+Servidor corriendo...
+Puerto: 8080
+---> Peticion recibida
+Recurso solicitado (URL): /test
+URL parseada: 
+Host: null
+pathname:/test
+```
+
 
 * Probar a cambiar el tipo mime: por ejemplo poniendo una incorrecto y probarlo
 
