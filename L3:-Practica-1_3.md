@@ -88,7 +88,7 @@ Si desde el navegador le pasamos la **URL** anterior:
 ```
 http://localhost:8080/mi_tienda/listados.html?articulo=pendrive&color=blanco
 ```
-, en la **consola del servidor** obtendremos lo siguiente:
+en la **consola del servidor** obtendremos lo siguiente:
 
 ```
 $ node url-02.js Servidor corriendo...
