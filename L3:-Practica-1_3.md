@@ -54,32 +54,34 @@ Consta de tres partes:
 
 El **módulo URL** nos permite analizar cualquier URL y obtener los **campos por separado**
 
-```javascript
-var http = require('http');
-var url = require('url');
+```js
+const http = require('http');
+const url = require('url');
+const PUERTO = 8080
 
-console.log("Arrancando servidor...")
-
-//-- Configurar y lanzar el servidor. Por cada peticion recibida
-//-- se imprime un mensaje en la consola
-http.createServer((req, res) => {
+//-- Configurar el servidor
+http.createServer( (req, res) => {
   console.log("---> Peticion recibida")
   console.log("Recurso solicitado (URL): " + req.url)
 
   //-- Analisis de la URL recibida:
-  var q = url.parse(req.url, true);
+  let q = url.parse(req.url, true);
 
   console.log("Pathname: " +  q.pathname)
   console.log("search: " + q.search)
   console.log("Búsqueda:")
-  var qdata = q.query
+  let qdata = q.query
   console.log(qdata)
 
   //-- Acceso al objeto
   console.log("Artículo: " + qdata.articulo)
   console.log("Color: " + qdata.color)
 
-}).listen(8080);
+}).listen(PUERTO);
+
+console.log("Servidor corriendo...")
+console.log("Puerto: " + PUERTO)
+
 ```
 Si desde el navegador le pasamos la **URL** anterior:
 
@@ -89,8 +91,8 @@ http://localhost:8080/mi_tienda/listados.html?articulo=pendrive&color=blanco
 , en la **consola del servidor** obtendremos lo siguiente:
 
 ```
-node url-02.js 
-Arrancando servidor...
+$ node url-02.js Servidor corriendo...
+Puerto: 8080
 ---> Peticion recibida
 Recurso solicitado (URL): /mi_tienda/listados.html?articulo=pendrive&color=blanco
 Pathname: /mi_tienda/listados.html
