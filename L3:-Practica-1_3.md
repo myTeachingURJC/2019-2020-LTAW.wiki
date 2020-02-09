@@ -5,7 +5,10 @@
 * **Tiempo**: 2h
 * **Fecha**: Lunes, 10 de Febrero de 2020
 * **Objetivos de la sesión**: 
-  * TODO
+  * Aprender a usar el módulo URL
+  * Practicar con la generación de respuestas
+  * Comprobando el funcionamiento con página de test
+  * El servidor debería terminarse durante esta semana
   
 ## Contenido 
 
