@@ -12,8 +12,7 @@
 * [Analizando la URL: Módulo URL](#analizando-la-url-m%C3%B3dulo-url)
 * [Generando el mensaje de respuesta](#generando-el-mensaje-de-respuesta)
 * [Tipos Mime](#tipos-mimes)
-* [Actividades guiadas](#actividades-guiadas)
-* TODO  
+* [Probando tu servidor](#probando-tu-servidor)
 * [Autores](#autores)
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)
