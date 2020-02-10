@@ -106,6 +106,47 @@ Búsqueda:
 Artículo: pendrive
 Color: blanco
 ```
+## Haciendo peticiones desde línea de comandos con curl
+
+Las peticiones las estamos haciendo con el navegador, pero se pueden hacer directamente desde la línea de comandos usando la herramienta **curl**. En la [web de Julia Evans](https://jvns.ca/blog/2019/08/27/curl-exercises/) se pueden encontrar ejemplos muy sencillos del uso de curl
+
+En el ejemplo del apartado anterior, si queremos hacer una **petición** del recurso **hola**, simplemente escribimos esto en la **línea de comandos**:
+
+```
+$ curl localhost:8080/hola
+```
+
+En el **servidor** veremos la solicitud. Como el servidor no nos da ninguan respuesta, terminamos curl pulsando  Control-C
+
+```
+---> Peticion recibida
+Recurso solicitado (URL): /hola
+Pathname: /hola
+search: null
+Búsqueda:
+[Object: null prototype] {}
+Artículo: undefined
+Color: undefined
+```
+
+Podemos solicitar una URL con varios elementos unidos por el operador &. En ese caso lo ponemos entre comillas:
+
+```
+$ curl "localhost:8080/busqueda?articulo=pen&color=rojo"
+```
+En el servidor veremos esto:
+
+```
+---> Peticion recibida
+Recurso solicitado (URL): /busqueda?articulo=pen&color=rojo
+Pathname: /busqueda
+search: ?articulo=pen&color=rojo
+Búsqueda:
+[Object: null prototype] { articulo: 'pen', color: 'rojo' }
+Artículo: pen
+Color: rojo
+```
+
 ## Generando el mensaje de respuesta
 
 Cuando se recibe una **petición** a nuestro servidor web, nuestra función de **retrollamada** recibe **dos objetos**: uno contiene información sobre la **solicitud**. El otro es **mensaje de respuesta**, que tendremos que rellenar, siguiendo el **protocolo HTTP**
