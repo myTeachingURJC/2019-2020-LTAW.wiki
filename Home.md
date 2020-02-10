@@ -55,6 +55,7 @@
 * [Juan Manuel Soriano García](https://github.com/juanmasoriano)
 * [Pablo Arribas García-Maroto](https://github.com/pabloarribasgar)
 * [Pablo Esteban Martín](https://github.com/lanzarrocas)
+* [David Aguado Diánez](https://github.com/daguadod)
 * [](https://github.com/)
 
 
