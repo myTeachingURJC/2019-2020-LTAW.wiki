@@ -117,7 +117,7 @@ En el ejemplo del apartado anterior, si queremos hacer una **petición** del rec
 $ curl localhost:8080/hola
 ```
 
-En el **servidor** veremos la solicitud. Como el servidor no nos da ninguan respuesta, terminamos curl pulsando  Control-C
+En el **servidor** veremos la solicitud. Como el servidor no nos da ninguan respuesta, terminamos curl pulsando  **Control-C**
 
 ```
 ---> Peticion recibida
