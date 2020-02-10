@@ -4,9 +4,9 @@
 
 ## Práctica 1: node.js
 
-[L1: Prác 1-1: Github y node.js](https://github.com/myTeachingURJC/2019-2020-LTAW/wiki/L1:-Practica-1)  
-[L2: Prác 1-2: módulos http y fs](https://github.com/myTeachingURJC/2019-2020-LTAW/wiki/L2:-Practica-1_2)
-[L3: Práctica 1-3](https://github.com/myTeachingURJC/2019-2020-LTAW/wiki/L3:-Practica-1_3) 
+[L1: Prac 1-1: Github y node.js](https://github.com/myTeachingURJC/2019-2020-LTAW/wiki/L1:-Practica-1)  
+[L2: Prac 1-2: módulos http y fs](https://github.com/myTeachingURJC/2019-2020-LTAW/wiki/L2:-Practica-1_2)
+[L3: Prac 1-3: módulo url](https://github.com/myTeachingURJC/2019-2020-LTAW/wiki/L3:-Practica-1_3) 
 
 ## Práctica 2: Django
 
