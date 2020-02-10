@@ -13,6 +13,7 @@
 ## Contenido 
 
 * [Analizando la URL: Módulo URL](#analizando-la-url-m%C3%B3dulo-url)
+* [Haciendo peticiones desde línea de comandos con curl](#haciendo-peticiones-desde-l%C3%ADnea-de-comandos-con-curl)  
 * [Generando el mensaje de respuesta](#generando-el-mensaje-de-respuesta)
 * [Tipos Mime](#tipos-mimes)
 * [Probando tu servidor](#probando-tu-servidor)
