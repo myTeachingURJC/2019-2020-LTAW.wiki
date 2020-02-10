@@ -111,6 +111,8 @@ Color: blanco
 
 Las peticiones las estamos haciendo con el navegador, pero se pueden hacer directamente desde la línea de comandos usando la herramienta **curl**. En la [web de Julia Evans](https://jvns.ca/blog/2019/08/27/curl-exercises/) se pueden encontrar ejemplos muy sencillos del uso de curl
 
+![](https://jvns.ca/images/curl.jpeg)
+
 En el ejemplo del apartado anterior, si queremos hacer una **petición** del recurso **hola**, simplemente escribimos esto en la **línea de comandos**:
 
 ```
