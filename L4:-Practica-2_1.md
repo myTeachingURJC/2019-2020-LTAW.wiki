@@ -40,6 +40,12 @@ La tienda al menos **debe incluir** los siguientes elementos:
 
 ## Introducción
 
+Para realizar **aplicaciones web profesionales** se utilizan *frameworks* de desarrollo que nos proporcionan una **API** que facilita mucho su programación. No nos programamos un servidor web desde cero, sino que usamos la API del framework. 
+
+![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L04/intro-01.png)
+
+El framework que vamos a usar en esta práctica es [Django](https://www.djangoproject.com/), que es **software libre** y podemos instalar en cualquier servidor para hacer aplicaciones web profesionales. El lenguaje en el que programaremos será **python** (python3)
+
 TODO
 
 ## Actividades guiadas
