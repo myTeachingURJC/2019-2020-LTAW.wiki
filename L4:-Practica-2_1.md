@@ -129,6 +129,7 @@ Desde el **navegador** nos conectamos a **localhost:8000** y comprobamos que est
 
 ### Creando una aplicación
 
+https://docs.djangoproject.com/en/2.2/intro/tutorial01/
 TODO
 
 ## Actividades guiadas
