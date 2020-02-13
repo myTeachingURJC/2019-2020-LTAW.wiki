@@ -37,6 +37,10 @@ La tienda al menos **debe incluir** los siguientes elementos:
 * Diseña los **modelos de datos** y la aplicaón de la tienda
 * Como base de datos usaremos **SQLite**
 
+## Introducción
+
+TODO
+
 ## Actividades guiadas
 
 Actividades **guiadas** por el profesor. Haremos lo siguiente:
