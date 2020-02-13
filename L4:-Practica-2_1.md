@@ -25,7 +25,7 @@
 
 ## Enunciado Práctica 2
 
-Crear una **tienda** usando [django](https://www.djangoproject.com/). La versión que utilizaremos será la **2.2.10**, que es la última **estable** (LTS), y funciona sobre **python3
+Crear una **tienda** usando [django](https://www.djangoproject.com/). La versión que utilizaremos será la **2.2.10**, que es la última **estable** (LTS), y funciona sobre **python3**
 
 La tienda al menos **debe incluir** los siguientes elementos:  
 
