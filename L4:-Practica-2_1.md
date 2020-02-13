@@ -83,7 +83,7 @@ Type "help", "copyright", "credits" or "license" for more information.
 
 Un **proyecto web** creado con Django en realidad es la **suma de muchas aplicaciones**. Podemos tener la tienda, un blog, una encuesta... de forma que sean modulares y las podamos integrar fácilmente en otros proyectos
 
-Vamos a crear un **proyecto nuevo**, desde cero, que llamaremos **mi_proyectoweb**. Nos vamos a la carpeta **2019-2020-LTAW/P2** y escribimos
+Vamos a crear un **proyecto nuevo**, desde cero, que llamaremos **mi_proyectoweb**. Nos vamos a la carpeta **2019-2020-LTAW-Practicas/P2** y escribimos
 
 ```
 django-admin startproject mi_proyectoweb
