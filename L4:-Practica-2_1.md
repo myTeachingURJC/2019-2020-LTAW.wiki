@@ -93,7 +93,13 @@ Se crea la carpeta **mi_proyectoweb**. Si nos metemos dentro vemos lo siguiente:
 
 ![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L04/intro-02.png)
 
-Hay otra carpeta que se llama igual: **mi_proyectoweb** y el fichero **manage.py**
+Hay otra carpeta que se llama igual: **mi_proyectoweb** y el fichero **manage.py**. 
+La **estructura de directorios** que tenemos hasta ahora es la mostrada en esta imagen:
+
+![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L04/intro-03.png)
+
+
+
 
 TODO
 
