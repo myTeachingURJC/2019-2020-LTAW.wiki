@@ -14,7 +14,7 @@
 * [Introducción](#introducci%C3%B3n)
 * [Puesta en marcha](#puesta-en-marcha)
   * [Comprobando la Instalación de django](#comprobando-la-instalaci%C3%B3n-de-django)
-  * [Proyecgto "hola mundo"](#proyecto-hola-mundo)
+  * [Proyecto "hola mundo"](#proyecto-hola-mundo)
 * [Actividades guiadas](#actividades-guiadas)
   * [Comprobando la instalación](#comprobando-la-instalaci%C3%B3n)
   * [Proyecto hola mundo](#proyecto-hola-mundo)
