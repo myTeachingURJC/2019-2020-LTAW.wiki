@@ -98,7 +98,30 @@ La **estructura de directorios** que tenemos hasta ahora es la mostrada en esta 
 
 ![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L04/intro-03.png)
 
+Abrimos un **terminal** en la carpeta donde está el fichero manage.py y ejecutamos este comando para lanzar el servidor:
 
+```
+python manage.py runserver
+```
+
+En la **consola** veremos que aparecen estos **mensajes**. De momento no hacemos caso del mensaje que sale en rojo
+
+$ python manage.py runserver
+Watching for file changes with StatReloader
+Performing system checks...
+
+System check identified no issues (0 silenced).
+
+You have 17 unapplied migration(s). Your project may not work properly until you apply the migrations for app(s): admin, auth, contenttypes, sessions.
+Run 'python manage.py migrate' to apply them.
+
+February 13, 2020 - 17:19:42
+Django version 2.2.10, using settings 'mi_proyectoweb.settings'
+Starting development server at http://127.0.0.1:8000/
+Quit the server with CONTROL-C
+```
+
+Desde el **navegador** nos conectamos a **localhost:8000** y comprobamos que está funcionando correctamente. Django nos está mostrando la **página de depuración** para ver que todo está correcto
 
 
 TODO
