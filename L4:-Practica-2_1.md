@@ -12,7 +12,7 @@
 
 * [Enunciado práctica 2](#enunciado-pr%C3%A1ctica-2)
 * [Introducción](#introducci%C3%B3n)
-* [Comprobando la Instalación de django][#comprobando-la-instalaci%C3%B3n-de-django]
+* [Comprobando la Instalación de django](#comprobando-la-instalaci%C3%B3n-de-django)
 * [Actividades guiadas](#actividades-guiadas)
   * [Comprobando la instalación](#comprobando-la-instalaci%C3%B3n)
   * [Proyecto hola mundo](#proyecto-hola-mundo)
