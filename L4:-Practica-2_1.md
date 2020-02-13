@@ -123,6 +123,7 @@ Quit the server with CONTROL-C
 
 Desde el **navegador** nos conectamos a **localhost:8000** y comprobamos que está funcionando correctamente. Django nos está mostrando la **página de depuración** para ver que todo está correcto
 
+![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L04/intro-04.png)
 
 TODO
 
