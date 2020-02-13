@@ -71,10 +71,12 @@ Python 3.6.9 (default, Nov  7 2019, 10:44:02)
 [GCC 8.3.0] on linux
 Type "help", "copyright", "credits" or "license" for more information.
 >>> import django
+>>> django.VERSION
+(2, 2, 10, 'final', 0)
 >>> 
 ```
 
-¡Ya lo tenemos todo listo para crear nuestro primero proyecto!
+¡Ya lo tenemos **todo listo** para crear nuestro primero proyecto!
 
 ### Proyecto Hola mundo 
 
