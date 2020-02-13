@@ -46,6 +46,8 @@ Para realizar **aplicaciones web profesionales** se utilizan *frameworks* de des
 
 El framework que vamos a usar en esta práctica es [Django](https://www.djangoproject.com/), que es **software libre** y podemos instalar en cualquier servidor para hacer aplicaciones web profesionales. El lenguaje en el que programaremos será **python** (python3)
 
+## Comprobando la instalación de Django
+
 TODO
 
 ## Actividades guiadas
