@@ -106,6 +106,7 @@ python manage.py runserver
 
 En la **consola** veremos que aparecen estos **mensajes**. De momento no hacemos caso del mensaje que sale en rojo
 
+```
 $ python manage.py runserver
 Watching for file changes with StatReloader
 Performing system checks...
