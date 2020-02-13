@@ -89,6 +89,12 @@ Vamos a crear un **proyecto nuevo**, desde cero, que llamaremos **mi_proyectoweb
 django-admin startproject mi_proyectoweb
 ```
 
+Se crea la carpeta **mi_proyectoweb**. Si nos metemos dentro vemos lo siguiente:
+
+![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L04/intro-02.png)
+
+Hay otra carpeta que se llama igual: **mi_proyectoweb** y el fichero **manage.py**
+
 TODO
 
 ## Actividades guiadas
