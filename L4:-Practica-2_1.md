@@ -52,9 +52,31 @@ El framework que vamos a usar en esta práctica es [Django](https://www.djangopr
 
 Comenzamos con la **puesta en marcha** django, comprobando que tenemos la versión correcta y creando nuestro primer **proyecto Hola mundo**
 
-## Comprobando la instalación de Django
+### Comprobando la instalación de Django
 
-## Proyecto Hola mundo 
+Una vez instalado django nos aseguramos de que está **correctamente instalado.** Abrimos un **terminal** y ejecutamos el siguiente **comando**:
+
+```
+$ django-admin --version
+2.2.10
+```
+
+Es importante fijarse en la **versión**. Los dos primeros números deben ser **2.2**
+
+También nos aseguramos que tenemos acceso a los **módulos de django** desde el intérprete de **python3**
+
+```
+$ python
+Python 3.6.9 (default, Nov  7 2019, 10:44:02) 
+[GCC 8.3.0] on linux
+Type "help", "copyright", "credits" or "license" for more information.
+>>> import django
+>>> 
+```
+
+¡Ya lo tenemos todo listo para crear nuestro primero proyecto!
+
+### Proyecto Hola mundo 
 
 TODO
 
