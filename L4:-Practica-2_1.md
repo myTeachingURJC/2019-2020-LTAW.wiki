@@ -126,6 +126,8 @@ Desde el **navegador** nos conectamos a **localhost:8000** y comprobamos que est
 
 ![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L04/intro-04.png)
 
+### Creando una aplicación
+
 TODO
 
 ## Actividades guiadas
