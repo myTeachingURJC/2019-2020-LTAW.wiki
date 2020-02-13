@@ -50,7 +50,7 @@ El framework que vamos a usar en esta práctica es [Django](https://www.djangopr
 
 ## Puesta en marcha
 
-
+Comenzamos con la **puesta en marcha** django, comprobando que tenemos la versión correcta y creando nuestro primer **proyecto Hola mundo**
 
 ## Comprobando la instalación de Django
 
