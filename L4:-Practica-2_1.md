@@ -117,7 +117,7 @@ En la carpeta **mi_proyectoweb** superior, vemos que ha aparecido un fichero nue
 
 ![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L04/intro-06.png)
 
-### Creando una aplicación
+### Creando una aplicación: mi_tienda
 
 Dentro de nuestro proyecto podemos tener **varias aplicaciones web**. Una de ellas será **la tienda**. La llamaremos **mi_tienda**. Para crearla, entramos en el directorio **mi_proyectoweb**, donde se encuentra el fichero **manage.py** y **ejecutamos** el siguiente comando:
 
