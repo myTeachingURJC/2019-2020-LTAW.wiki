@@ -119,6 +119,16 @@ En la carpeta **mi_proyectoweb** superior, vemos que ha aparecido un fichero nue
 
 ### Creando una aplicación
 
+Dentro de nuestro proyecto podemos tener **varias aplicaciones web**. Una de ellas será **la tienda**. La llamaremos **mi_tienda**. Para crearla, entramos en el directorio **mi_proyectoweb**, donde se encuentra el fichero **manage.py** y **ejecutamos** el siguiente comando:
+
+```
+python manage.py startapp mi_tienda
+```
+
+Nos aparecerá una **nueva carpeta**: mi_tienda
+
+(dibujo)
+
 https://docs.djangoproject.com/en/2.2/intro/tutorial01/
 TODO
 
