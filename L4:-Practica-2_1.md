@@ -131,46 +131,15 @@ Nos aparecerá una **nueva carpeta**: mi_tienda, al mismo nivel que **manage.py*
 
 Y esta es la nueva **estructura de los directorios**:
 
+![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L04/intro-08.png)
+
+
+## TODO
 https://docs.djangoproject.com/en/2.2/intro/tutorial01/
-TODO
 
 ## Actividades guiadas
 
 TODO
-
-### Proyecto hola mundo
-
-* **Creamos** la estructura de directorios y ficheros para nuestra tienda. **Ejecutamos** el comando:
-
-```
-django-admin startproject mi_tienda
-```
-
-* **Echar un vistazo** a la estructura creada: Muy pocos ficheros (eso es bueno!!)
-* **Arrancamos nuestro proyecto**:
-
-```
-$ python manage.py runserver
-```
-
-En la terminal aparecerá un mensaje similar a este, y se lanzará el servidor en la dirección: [http://127.0.0.1:8000/](http://127.0.0.1:8000/)
-
-```
-Performing system checks...
-
-System check identified no issues (0 silenced).
-
-You have 13 unapplied migration(s). Your project may not work properly until you apply the migrations for app(s): admin, auth, contenttypes, sessions.
-Run 'python manage.py migrate' to apply them.
-
-February 18, 2019 - 08:14:49
-Django version 1.11.11, using settings 'mi_tienda.settings'
-Starting development server at http://127.0.0.1:8000/
-Quit the server with CONTROL-C
-```
-En el **navegador** veremos nuestro proyecto hola mundo
-
-![](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L04-Practica-2/django-01.png)
 
 ### Entendiendo las URLs
 
