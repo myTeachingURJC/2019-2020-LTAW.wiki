@@ -138,6 +138,11 @@ La estructura inicial de nuestra tienda ya está creada. Lo siguiente es **edita
 
 ### Creando la vista índice
 
+Las **páginas** mostradas en Django se denominan **vistas**. Son **páginas dinámicas** generadas a partir de **plantillas**, la **base de datos** y **variables**
+
+Las vistas las implementamos mediante **funciones python**, que se **llaman automáticamente** según el recurso recibido en la **URL**
+ 
+
 ## TODO
 https://docs.djangoproject.com/en/2.2/intro/tutorial01/
 
