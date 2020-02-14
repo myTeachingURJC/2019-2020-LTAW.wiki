@@ -125,10 +125,11 @@ Dentro de nuestro proyecto podemos tener **varias aplicaciones web**. Una de ell
 python manage.py startapp mi_tienda
 ```
 
-Nos aparecerá una **nueva carpeta**: mi_tienda
+Nos aparecerá una **nueva carpeta**: mi_tienda, al mismo nivel que **manage.py**
 
 ![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L04/intro-07.png)
 
+Y esta es la nueva **estructura de los directorios**:
 
 https://docs.djangoproject.com/en/2.2/intro/tutorial01/
 TODO
