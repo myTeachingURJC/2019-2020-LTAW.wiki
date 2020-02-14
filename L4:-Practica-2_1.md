@@ -133,6 +133,9 @@ Y esta es la nueva **estructura de los directorios**:
 
 ![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L04/intro-08.png)
 
+La estructura inicial de nuestra tienda ya está creada. Lo siguiente es **editar los ficheros python** para crear las **vistas de** la tienda
+
+### Creando la vista índice
 
 ## TODO
 https://docs.djangoproject.com/en/2.2/intro/tutorial01/
