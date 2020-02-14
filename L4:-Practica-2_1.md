@@ -105,27 +105,17 @@ Abrimos un **terminal** en la carpeta donde está el fichero manage.py y ejecuta
 python manage.py runserver
 ```
 
-En la **consola** veremos que aparecen estos **mensajes**. De momento no hacemos caso del mensaje que sale en rojo
+En la **consola** veremos que aparecen estos **mensajes**. De momento **NO** hacemos caso del mensaje que sale en rojo
 
-```
-$ python manage.py runserver
-Watching for file changes with StatReloader
-Performing system checks...
-
-System check identified no issues (0 silenced).
-
-You have 17 unapplied migration(s). Your project may not work properly until you apply the migrations for app(s): admin, auth, contenttypes, sessions.
-Run 'python manage.py migrate' to apply them.
-
-February 13, 2020 - 17:19:42
-Django version 2.2.10, using settings 'mi_proyectoweb.settings'
-Starting development server at http://127.0.0.1:8000/
-Quit the server with CONTROL-C
-```
+https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L04/intro-05.png
 
 Desde el **navegador** nos conectamos a **localhost:8000** y comprobamos que está funcionando correctamente. Django nos está mostrando la **página de depuración** para ver que todo está correcto
 
 ![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L04/intro-04.png)
+
+En la carpeta **mi_proyectoweb** superior, vemos que ha aparecido un fichero nuevo: **db.sqlite3**. Ahí es donde se almacenará la **base de datos** con los productos de nuestra tienda
+
+![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L04/intro-06.png)
 
 ### Creando una aplicación
 
