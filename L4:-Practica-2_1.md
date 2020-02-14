@@ -127,7 +127,8 @@ python manage.py startapp mi_tienda
 
 Nos aparecerá una **nueva carpeta**: mi_tienda
 
-(dibujo)
+![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L04/intro-07.png)
+
 
 https://docs.djangoproject.com/en/2.2/intro/tutorial01/
 TODO
