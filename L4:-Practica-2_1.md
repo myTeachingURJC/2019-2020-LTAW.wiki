@@ -107,7 +107,7 @@ python manage.py runserver
 
 En la **consola** veremos que aparecen estos **mensajes**. De momento **NO** hacemos caso del mensaje que sale en rojo
 
-https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L04/intro-05.png
+![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L04/intro-05.png)
 
 Desde el **navegador** nos conectamos a **localhost:8000** y comprobamos que está funcionando correctamente. Django nos está mostrando la **página de depuración** para ver que todo está correcto
 
