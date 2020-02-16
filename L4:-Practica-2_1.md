@@ -212,9 +212,16 @@ Ahora **lanzamos el servidor**, ejecutando el siguiente **comando** desde el dir
 $ python manage.py runserver
 ```
 
-Y desde un **navegador** accedemos a la URL: [http://localhost:8000/mi_tienda/](http://localhost:8000/mi_tienda/)
+Si no hay ningún error sintáctico en los ficheros python creados o editados, en la consola aparecerá el mensaje anterior:
+
+![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L04/intro-10.png)
+
+
+Y si desde un **navegador** accedemos a la URL: [http://localhost:8000/mi_tienda/](http://localhost:8000/mi_tienda/) veremos la página índice de mi tienda
 
 ![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L04/intro-09.png)
+
+¡Enhorabuena! **¡Acabas de crear tu primera (cutre)web en django!**
 
 ## TODO
 https://docs.djangoproject.com/en/2.2/intro/tutorial01/
