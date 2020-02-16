@@ -223,6 +223,8 @@ Y si desde un **navegador** accedemos a la URL: [http://localhost:8000/mi_tienda
 
 ¡Enhorabuena! **¡Acabas de crear tu primera (cutre)web en django!**
 
+## Accediendo a recursos estáticos
+
 ## TODO
 https://docs.djangoproject.com/en/2.2/intro/tutorial01/
 
