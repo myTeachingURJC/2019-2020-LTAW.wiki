@@ -26,6 +26,7 @@
   * [Generación con plantilla en el código](#generaci%C3%B3n-con-plantilla-en-el-c%C3%B3digo)  
   * [Generación con plantilla desde fichero](#generaci%C3%B3n-con-plantilla-desde-fichero)  
   * [Función Render: Simplificando todo](#funci%C3%B3n-render-simplificando-todo)
+  * [Accediendo a los recursos estáticos desde la plantilla](#accediendo-a-los-recursos-est%C3%A1ticos-desde-la-plantilla)  
 * [Actividades NO guiadas](https://github.com/myTeachingURJC/2018-19-LTAW/wiki/Pr%C3%A1ctica-1_1#actividades-no-guiadas)
 * [Autores](#autores)
 * [Licencia](#licencia)
