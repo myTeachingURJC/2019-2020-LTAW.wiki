@@ -397,7 +397,7 @@ urlpatterns = [
 ]
 ```
 
-
+Nos conectamos desde el navegador a la url: **localhost:8000/mi_tienda/test1**
 
 TODO
 
@@ -408,93 +408,7 @@ https://docs.djangoproject.com/en/2.2/intro/tutorial01/
 
 TODO
 
-### Entendiendo las URLs
 
-
-Se define el objecto **urlpatterns** que contiene todas las URLs implementadas. Para la implementación de las URLs se utilizan [expresiones regulares de python](https://docs.python.org/2/library/re.html). Estas expresiones son cadenas que comienzan on la **letra r**:  **r'expresion regular'** y en su interior contiene una serie de **caracteres especiales** para indicar la estructura de la URL
-
-* '^' seguido de caracteres indica que es una palabra situada al comienzo de la cadena
-
-* Así, en el proyecto hola mundo se define la URL "admin/"
-* **Actividad 1**: Lanzar el proyecto y comprobar qué ocurre al acceder a esa URL:  [http://127.0.0.1:8000/admin](http://127.0.0.1:8000/admin)
-* **Actividad 2**: Modificar la URL para que la parte de administración se encuentre en **/test**
-
-### Nuestra primer URL
-
-* Vamos a crear nuestra **primera URL**, que se llamará **/hola**, y estará accesible desde [http://127.0.0.1:8000/hola/](http://127.0.0.1:8000/hola/)
-* Creamos un nuevo fichero, **views.py**, donde implementaremos qué hacer con esa URL:
-
-```python
-from django.http import HttpResponse
-
-def mi_funcion(request):
-	html = "Hola! Mi primera UrL!!"
-
-	return HttpResponse(html)
-```
-
-* Nuestra función **mi_funcion()** crear una mensaje de respuesta HTTP que sólo contiene una cadena
-* La nueva URL la creamos desde **urls.py**
-
-```python
-from django.conf.urls import url
-from django.contrib import admin
-from mi_tienda.views import mi_funcion 
-
-urlpatterns = [
-    url(r'^hola/', mi_funcion),
-    url(r'^test/', admin.site.urls),
-]
-```
-
-Sólo hemos añadido **2 líneas**. En la primera indicamos dónde está la función **mi_función()**, que realiza la implementación de la URL
-
-```python
-from mi_tienda.views import mi_funcion 
-```
-
-La segunda es una entrada en la lista **urlpatterns** donde definimos el **nobre de la uRL** y la función que se debe ejecutar
-
-```python
-url(r'^hola/', mi_funcion),
-```
-* **Lanzamos el servidor** y comprobamos que tenemos acceso a la nueva URL:
-
-![](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L04-Practica-2/django-02.png)
-
-### Pasando parámetros a través de la URL
-
-Una forma de leer parámetros es definiendo una URL con números. Fichero **urls.py**:
-
-```python
-from django.conf.urls import url
-from django.contrib import admin
-from mi_tienda.views import mi_funcion
-from mi_tienda.views import mi_producto
-
-urlpatterns = [
-    url(r'^hola/', mi_funcion),
-    url(r'^producto/(\d{1,2})/$',mi_producto),
-    url(r'^test/', admin.site.urls),
-]
-```
-
-* Se ha definido una UrL que empieza por **producto/** y luego debe contener un número decimal de 1 ó 2 dígitos. Las siguienets URLs serían correctas:  **producto/01**, **producto/3**, **producto/99**... Cuando se detecta una URL de ese tipo de invoca a la función mi_producto, a la que se le pasa como segundo parámetro este número. Este es el fichero **views.py**
-
-```python
-from django.http import HttpResponse
-
-def mi_funcion(request):
-	html = "Hola! Mi primera UrL!!"
-	return HttpResponse(html)
-
-def mi_producto(request, param):
-	numero = int(param)
-	html = "Acceso a producto: %i" % numero;
-	return HttpResponse(html)
-```
-
-El parámetro (param) recibido es de tipo cadena. Lo convertimos primero a número. Y lo usaríamos para lo que necesitásemos. En este ejemplo simplemente lo enviamos en el mensaje de respuests
 
 ### Mi primera plantilla
 
