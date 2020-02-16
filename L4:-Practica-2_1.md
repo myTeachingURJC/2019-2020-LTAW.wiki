@@ -21,6 +21,7 @@
   * [Añadiendo mi tienda en settings.py](#a%C3%B1adiendo-mi-tienda-en-settingspy)  
   * [Probando mi tienda por primera vez](#probando-mi-tienda-por-primera-vez)
 * [Accediendo a recursos estáticos](#accediendo-a-recursos-est%C3%A1ticos)  
+* [Páginas dinámicas](#p%C3%A1ginas-din%C3%A1micas)
 * [Actividades guiadas](#actividades-guiadas)
   * [Comprobando la instalación](#comprobando-la-instalaci%C3%B3n)
   * [Proyecto hola mundo](#proyecto-hola-mundo)
@@ -333,7 +334,7 @@ En esta **animación** se muestra su funcionamiento
 
 ![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L04/static-02.gif)
 
-## Páginas dinámicas: Plantillas
+## Páginas dinámicas
 
 TODO
 
