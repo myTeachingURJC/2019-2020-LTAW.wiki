@@ -141,6 +141,27 @@ La estructura inicial de nuestra tienda ya está creada. Lo siguiente es **edita
 Las **páginas** mostradas en Django se denominan **vistas**. Son **páginas dinámicas** generadas a partir de **plantillas**, la **base de datos** y **variables**
 
 Las vistas las implementamos mediante **funciones python**, que se **llaman automáticamente** según el recurso recibido en la **URL**
+
+Todas las **vistas** de **mi_tienda** las implementamos en el fichero **mi_tienda/views.py**
+
+Empezamos con la creación de la **vista INDICE**, que simplemente nos mostrará un mensaje
+
+```python3
+# -- Fichero mi_tienda/views.py
+from django.http import HttpResponse
+
+# -- Vista principal de mi tienda
+# -- El nombre de la vista puede ser cualquiera. Nosotros lo hemos
+# -- llamado index, pero se podría haber llamado pepito
+def index(request):
+    return HttpResponse("Hola! esta es la página principal de Mi tienda!")
+```
+
+Cada vez que alguien coloque la **URL de mi página índice** en el navegador, django **pasará el control** a esta función index (es mi función de retrollada). Como parámetro recibe el **mensaje HTTP de solicitud**. Devolvemos un **mensaje HTTP de respuesta** en cuyo cuerpo colocamos el texto que queremos mostrar
+
+Esto es similar a lo que ya habíamos hecho con node.js, pero ahora desde python
+
+### Ligando las URLS a las Vistas
  
 
 ## TODO
