@@ -245,6 +245,16 @@ Y si desde un **navegador** accedemos a la URL: [http://localhost:8000/mi_tienda
 
 ## Accediendo a recursos estáticos
 
+TODO:
+
+* Directorio mi_tienda/static --> se mapea en la URL host/static/
+* Ahí podemos poner los recursos que se sirven tal cual, sin cambiar. Se denominan estáticos: imágenes, css, javascript, html (páginas estáticas)...
+* Ejemplo: Páginas estáticas con css, javascript y links...
+
+## Páginas dinámicas: Plantillas
+
+TODO
+
 ## TODO
 https://docs.djangoproject.com/en/2.2/intro/tutorial01/
 
