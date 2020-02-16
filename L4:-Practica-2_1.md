@@ -204,6 +204,24 @@ Aquí estamos estableciendo cual es el nombre de la URL de acceso a mi tienda: e
 
 Además, django nos incluye por defecto una **applicación de administración**, que se encuentra en la URL termianda en **"admin/"**
 
+### Añadiendo mi tienda en settings.py
+
+Para terminar de configurar la aplicación **mi tienda**, tenemos que añadirla en el **fichero settings.py**. Buscamos la **variable INSTALLED_APPs** y la añadimos al final:
+
+```python3
+# Application definition
+
+INSTALLED_APPS = [
+    'django.contrib.admin',
+    'django.contrib.auth',
+    'django.contrib.contenttypes',
+    'django.contrib.sessions',
+    'django.contrib.messages',
+    'django.contrib.staticfiles',
+    'mi_tienda',
+]
+```
+
 ### Probando mi tienda por primera vez
 
 Ahora **lanzamos el servidor**, ejecutando el siguiente **comando** desde el directorio **P2/mi_proyectoweb**, que es donde se encuentra **manage.py**:
