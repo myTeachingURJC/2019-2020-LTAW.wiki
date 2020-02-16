@@ -401,6 +401,12 @@ Nos conectamos desde el navegador a la url: **localhost:8000/mi_tienda/test1**. 
 
 ![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L04/dynamic-01.png)
 
+###  Generación con plantilla en el código
+
+Este mismo ejemplo se puede rehacer utilizando las **plantillas de django** (templates)
+
+
+
 TODO
 
 ## TODO
