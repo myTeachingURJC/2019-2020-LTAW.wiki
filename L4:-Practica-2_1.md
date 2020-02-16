@@ -344,6 +344,60 @@ Como ejemplo, vamos a generar **páginas** que incluyan un **número aleatorio**
 
 El primer método consiste en generar la **página desde cero**, a partir de **código HTML** que tenemos en una cadena. En los lugares que nos interese introducimos la información que queramos
 
+En el fichero **mi_tienda/views.py** introducimos la **función test1**, para la **vista test1**:
+
+```python3
+from django.http import HttpResponse
+from django.shortcuts import render
+from random import randint
+
+# -- Vista principal de mi tienda
+# -- El nombre de la vista puede ser cualquiera. Nosotros lo hemos
+# -- llamado index, pero se podría haber llamado pepito
+def index(request):
+    return HttpResponse("Hola! esta es la página principal de Mi tienda!")
+
+# -- Ejemplo de generacion a partir de cadenas con código html
+def test1(request):
+
+    # -- Obtener el número aleatorio
+    numero = randint(0, 100)
+
+    # Párrafo a insertar
+    P = "<p>Numero aleatorio: " + str(numero) + " </p>"
+
+    PAGINA_INI = """
+    <!DOCTYPE html>
+    <html lang="es" dir="ltr">
+      <head>
+        <meta charset="utf-8">
+        <title>Test1</title>
+      </head>
+      <body>
+        <h1>TEST1</h1>
+    """
+
+    PAGINA_FIN = """
+      </body>
+    </html>
+    """
+    return HttpResponse(PAGINA_INI + P + PAGINA_FIN)
+```
+
+El **mensaje de respuesta** lo construimos nosotros a partir de **código HTML empotrado en cadenas**. Generamos una cadena con el párrafo con el **número aleatorio** y lo añadimos a la cadena original. Creamos otra cadena para completar el código HTML. Y enviamos el mensaje de respuesta con el **método HttpResponse**
+
+En el fichero **mi_tienda/urls.py** añadimos la URL de la nueva vista:
+
+```python3
+urlpatterns = [
+    # -- Vista pricipal (índice)
+    path('', views.index, name='index'),
+    path('test1/', views.test1, name='test1'),
+]
+```
+
+
+
 TODO
 
 ## TODO
