@@ -508,8 +508,42 @@ Se le pasa como argumento el **fichero de la plantilla** y el direccionario con 
 
 Como último ejemplo, vamos a hacer **una plantilla** que utilice **recursos estáticos**. Usaremos el mismo ejemplo que hemos usado para la página estática, pero ahora se cargará desde una plantilla. Además sacaremos el **número aleatorio**
 
-TODO
+Para acceder a cualquier nombre de **recurso estático**, hay que añadir el **prefijo static/**. Desde las plantillas lo hacemos usando esta estructura:  **{% static 'nombre_recursos' %}**
 
+Añadimos la vista **test5:**
+
+```python3
+def test5(request):
+    # -- Obtener el número aleatorio
+    numero = randint(0, 100)
+    return render(request, 'test5.html', {'numero':str(numero)})
+```
+
+La **plantilla** está en el fichero **templates/test5.html**:
+
+```html
+{% load staticfiles %}
+
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <title>MI TIENDA</title>
+    <link rel="stylesheet" href="{% static 'css/micss.css'%}">
+    <script type="text/javascript" src="{% static 'mi-js.js'%}" defer>
+    </script>
+  </head>
+  <body>
+    <p>BIENVENIDO A MI TIENDA con estilo</p>
+    <img src="{% static 'logo-urjc.png'%}" alt="NOPE" id="logo">
+    <br>
+    <button type="button" id="boton">Click me</button>
+    <br>
+    <p>Numero aleatorio: {{numero}}</p>
+    <a href="{% static 'test1.html' %}">Más información</a>
+  </body>
+</html>
+```
 ## Actividades NO guiadas
 
 Para seguir **aprendiendo django**, puedes mirar los [tutoriales que tienen en la web oficial](https://docs.djangoproject.com/en/2.2/intro/tutorial01/)
