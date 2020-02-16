@@ -232,16 +232,6 @@ TODO
 
 ### Entendiendo las URLs
 
-El **punto de entrada** a nuestra tienda es el fichero **urls.py**, donde se definen todas las **URLs** que implementaremos. Echamos un vistazo:
-
-```python
-from django.conf.urls import url
-from django.contrib import admin
-
-urlpatterns = [
-    url(r'^admin/', admin.site.urls),
-]
-```
 
 Se define el objecto **urlpatterns** que contiene todas las URLs implementadas. Para la implementación de las URLs se utilizan [expresiones regulares de python](https://docs.python.org/2/library/re.html). Estas expresiones son cadenas que comienzan on la **letra r**:  **r'expresion regular'** y en su interior contiene una serie de **caracteres especiales** para indicar la estructura de la URL
 
@@ -378,9 +368,14 @@ La plantilla es **HTML**, que contiene un campo genérico **{{user}}** donde se 
 
 ## Actividades NO guiadas
 
-* Puedes **aprender mucho** sobre django usando [Estas transparencias](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L04-Practica-2/download/bastida.pdf) de los profesores **Jorge Bastida** y **Jaime Irurzun** de la **Universidad de Deusto**. Son muy claras y sencillas
+Para seguir **aprendiendo django**, puedes mirar los [tutoriales que tienen en la web oficial](https://docs.djangoproject.com/en/2.2/intro/tutorial01/)
 
-* También puedes usar el tutorial oficial de django (inglés): [Tutorial](https://docs.djangoproject.com/en/2.1/intro/tutorial01/), pero ten en cuenta que es para la versión 2.1 (y hay algunas diferencias con la 1.11)
+Aquí te proponemos algunos ejercicios para que experimentes:
+
+* Lanza tu tienda y comprueba qué ocurre al acceder a esta URL: [localhost:8000/admin](localhost:8000/admin)
+* Añade una vista nueva que se active al acceder a [localhost:8000/mi_tienda/test](localhost:8000/mi_tienda/test). Haz que aparezca un mensaje diferente al de la página índice
+
+
 # Autores
 
 * [Jose María Cañas](https://gsyc.urjc.es/jmplaza/)
