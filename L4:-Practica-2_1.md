@@ -456,7 +456,44 @@ urlpatterns = [
 
 ### Generación con plantilla desde fichero
 
+Las **plantillas** se pueden situar en **ficheros externos**. Creamos el directorio **mi_tienda/templates** y ahí guardamos la plantilla **test.html**:
 
+```html
+<!DOCTYPE html>
+  <html lang="es" dir="ltr">
+    <head>
+      <meta charset="utf-8">
+      <title>Test3</title>
+    </head>
+    <body>
+      <h1>TEST3</h1>
+      <p> Numero aleatorio:  {{numero}} </p>
+    </body>
+  </html>
+```
+
+Creamos la **vista test3**. La nueva **función test3()** es esta:
+
+```python3
+# -- Ejemplo de generacion mediante una plantilla en FICHERO
+def test3(request):
+
+    # -- Obtener el número aleatorio
+    numero = randint(0, 100)
+
+    # -- Leer la plantilla del fichero
+    t = get_template('test.html')
+
+    # -- Crear el contexto: Asignar el numero
+    c = {'numero': str(numero)}
+
+    # -- Obtener la pagina html final
+    html = t.render(c)
+
+    return HttpResponse(html)
+```
+
+La plantilla se lee desde el fichero, mediante la función **get_template()**. Luego se aplica el contexto,  se renderiza la página y se envía la respuesta
 
 TODO
 
