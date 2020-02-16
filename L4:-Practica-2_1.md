@@ -519,6 +519,20 @@ def test5(request):
     return render(request, 'test5.html', {'numero':str(numero)})
 ```
 
+* **mi_tienda/urls.py**:
+
+```python3
+urlpatterns = [
+    # -- Vista pricipal (índice)
+    path('', views.index, name='index'),
+    path('test1/', views.test1, name='test1'),
+    path('test2/', views.test2, name='test2'),
+    path('test3/', views.test3, name='test3'),
+    path('test4/', views.test4, name='test4'),
+    path('test5/', views.test5, name='test5'),
+]
+```
+
 La **plantilla** está en el fichero **templates/test5.html**:
 
 ```html
@@ -544,6 +558,11 @@ La **plantilla** está en el fichero **templates/test5.html**:
   </body>
 </html>
 ```
+
+Al conectarse con el **navegador** vemos la **página dinámica**:
+
+
+
 ## Actividades NO guiadas
 
 Para seguir **aprendiendo django**, puedes mirar los [tutoriales que tienen en la web oficial](https://docs.djangoproject.com/en/2.2/intro/tutorial01/)
