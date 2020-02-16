@@ -20,6 +20,7 @@
   * [Ligando las URLs a las vistas](#ligando-las-urls-a-las-vistas)  
   * [Añadiendo mi tienda en settings.py](#a%C3%B1adiendo-mi-tienda-en-settingspy)  
   * [Probando mi tienda por primera vez](#probando-mi-tienda-por-primera-vez)
+* [Accediendo a recursos estáticos](#accediendo-a-recursos-est%C3%A1ticos)  
 * [Actividades guiadas](#actividades-guiadas)
   * [Comprobando la instalación](#comprobando-la-instalaci%C3%B3n)
   * [Proyecto hola mundo](#proyecto-hola-mundo)
