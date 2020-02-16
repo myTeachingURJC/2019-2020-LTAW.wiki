@@ -206,8 +206,15 @@ Además, django nos incluye por defecto una **applicación de administración**,
 
 ### Probando mi tienda por primera vez
 
+Ahora **lanzamos el servidor**, ejecutando el siguiente **comando** desde el directorio **P2/mi_proyectoweb**, que es donde se encuentra **manage.py**:
 
+```
+$ python manage.py runserver
+```
 
+Y desde un **navegador** accedemos a la URL: [http://localhost:8000/mi_tienda/](http://localhost:8000/mi_tienda/)
+
+![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L04/intro-09.png)
 
 ## TODO
 https://docs.djangoproject.com/en/2.2/intro/tutorial01/
