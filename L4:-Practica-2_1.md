@@ -245,6 +245,35 @@ Y si desde un **navegador** accedemos a la URL: [http://localhost:8000/mi_tienda
 
 ## Accediendo a recursos estáticos
 
+Con django podemos hacer dos tipos páginas: las **estáticas** y las **dinámicas**. Las estáticas son como las que hemos usado en la **práctica 1**: son fichero que están **almacenados en el servidor**, y que se sirven tan cual. Los clientes los piden y el servidor los entrega, tal cuales están en el disco, sin modificar. El **código javascript**, las **hojas de estilo css** y las **imágenes** son ejemplos de **recursos estáticos**
+
+Los **recursos estáticos** los almacenamos el directorio **mi_tienda/static**. Creamos este directorio y colocamos en él la siguiente **página de ejemplo**, para nuestras pruebas: [web-estatica.zip](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L04/download/web-estatica.zip). **Descarga** el fichero y descomprímelo en **mi_tienda/static**, o crea los ficheros de forma individual. Su contenido es el siguiente:
+
+* **mi_tienda/static/index.html**
+
+```html
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <title>Mi tienda</title>
+    <link rel="stylesheet" href="css/micss.css">
+    <script type="text/javascript" src="mi-js.js" defer>
+    </script>
+  </head>
+  <body>
+    <h1>¡Mi tienda estática!</h1>
+    <img src="logo-urjc.png" alt="logo de la URJC" id="logo">
+    <br>
+    <button type="button" id="boton">Click me</button>
+    <p>Ejemplo de prueba de una página estática html, con
+    css y javascript</p>
+    <a href="test1.html">Más información</a>
+  </body>
+</html>
+```
+
+
 TODO:
 
 * Directorio mi_tienda/static --> se mapea en la URL host/static/
