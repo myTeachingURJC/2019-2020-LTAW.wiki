@@ -336,6 +336,14 @@ En esta **animación** se muestra su funcionamiento
 
 ## Páginas dinámicas
 
+En las **páginas dinámicas** el fichero HTML se genera al vuelo. Se puede generar desde 0 o bien leer una plantilla html  para insertar valores en determiandas posiciones
+
+Como ejemplo, vamos a generar **páginas** que incluyan un **número aleatorio**: cada vez que se carga la página este número cambiará. Es simplemente para comprobar que efectivamente son dinámicas. Generaremos estas páginas usando **diferentes métodos**
+
+###  Generación de la página desde cero
+
+El primer método consiste en generar la **página desde cero**, a partir de **código HTML** que tenemos en una cadena. En los lugares que nos interese introducimos la información que queramos
+
 TODO
 
 ## TODO
