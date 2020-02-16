@@ -397,7 +397,9 @@ urlpatterns = [
 ]
 ```
 
-Nos conectamos desde el navegador a la url: **localhost:8000/mi_tienda/test1**
+Nos conectamos desde el navegador a la url: **localhost:8000/mi_tienda/test1**. Nos aparece la **página generada al vuelo**, y vemos el número **aleatorio**
+
+![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L04/dynamic-01.png)
 
 TODO
 
