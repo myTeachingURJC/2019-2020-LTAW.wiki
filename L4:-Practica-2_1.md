@@ -163,7 +163,47 @@ Cada vez que alguien coloque la **URL de mi página índice** en el navegador, d
 Esto es similar a lo que ya habíamos hecho con node.js, pero ahora desde **python**
 
 ### Ligando las URLS a las Vistas
- 
+
+El siguiente paso es establecer la **relación** entre la **URLS** y las **vistas**. Esto lo hacemos en el fichero **mi_tienda/urls.py**. La página índique queremos que sea la propia URL de la mi_tienda, por lo que indicamos que su URL a nivel de mi_tienda sea la cadena vacía "":
+
+```python3
+from django.urls import path
+
+# -- Importar todas las vistas de mi_tienda
+from . import views
+
+# -- Aquí se definen las URLs de nuestra tienda
+# -- Metemos de momento sólo la principal (índice)
+
+urlpatterns = [
+    # -- Vista pricipal (índice)
+    path('', views.index, name='index'),
+]
+``` 
+El código indicado aquí significa que cada vez que se reciba el **recurso ""** en mi tienda, se llamará a la **función index()** definida en **views.py**. Además se le asigna la etiqueta "index" (name) para que podamos **referenciar**  esta vista desde **nuestras plantillas** (lo veremos más adelante)
+
+Y por último tenemos que ligar la URLs de **mi_tienda** con la **URL global** de **mi_proyectoweb**. Editamos el fichero **mi_proyectoweb/urls.py**
+
+```python3
+from django.contrib import admin
+from django.urls import include, path
+
+# -- Recursos de mi proyecto web
+
+urlpatterns = [
+    # -- Esta es la URL de mi tienda
+    path('mi_tienda/', include('mi_tienda.urls')),
+
+    # -- URL de administracion (por defecto en django)
+    path('admin/', admin.site.urls),
+]
+```
+
+Aquí estamos estableciendo cual es el nombre de la URL de acceso a mi tienda: es el terminado en **"mi_tienda/"**. Ahí es donde se incluyen el resto de URLs exclusivas de mi_tienda. De momento sólo hemos creado la índicde
+
+Además, django nos incluye por defecto una **applicación de administración**, que se encuentra en la URL termianda en "admin/"
+
+
 
 ## TODO
 https://docs.djangoproject.com/en/2.2/intro/tutorial01/
