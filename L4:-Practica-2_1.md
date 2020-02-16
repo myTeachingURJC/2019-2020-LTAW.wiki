@@ -199,9 +199,12 @@ urlpatterns = [
 ]
 ```
 
-Aquí estamos estableciendo cual es el nombre de la URL de acceso a mi tienda: es el terminado en **"mi_tienda/"**. Ahí es donde se incluyen el resto de URLs exclusivas de mi_tienda. De momento sólo hemos creado la índicde
+Aquí estamos estableciendo cual es el nombre de la URL de acceso a mi tienda: es el terminado en **"mi_tienda/"**. Ahí es donde se incluyen el resto de **URLs exclusivas de mi_tienda**. De momento sólo hemos creado la índicde
 
-Además, django nos incluye por defecto una **applicación de administración**, que se encuentra en la URL termianda en "admin/"
+Además, django nos incluye por defecto una **applicación de administración**, que se encuentra en la URL termianda en **"admin/"**
+
+### Probando mi tienda por primera vez
+
 
 
 
