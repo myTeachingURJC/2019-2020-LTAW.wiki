@@ -160,7 +160,7 @@ def index(request):
 
 Cada vez que alguien coloque la **URL de mi página índice** en el navegador, django **pasará el control** a esta función index (es mi función de retrollada). Como parámetro recibe el **mensaje HTTP de solicitud**. Devolvemos un **mensaje HTTP de respuesta** en cuyo cuerpo colocamos el texto que queremos mostrar
 
-Esto es similar a lo que ya habíamos hecho con node.js, pero ahora desde python
+Esto es similar a lo que ya habíamos hecho con node.js, pero ahora desde **python**
 
 ### Ligando las URLS a las Vistas
  
