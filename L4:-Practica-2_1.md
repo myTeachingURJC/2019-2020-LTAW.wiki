@@ -272,13 +272,66 @@ Los **recursos estáticos** los almacenamos el directorio **mi_tienda/static**. 
   </body>
 </html>
 ```
+* **mi_tienda/static/test1.html**
 
+```html
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <title>Artículo 1</title>
+    <link rel="stylesheet" href="css/micss.css">
+  </head>
+  <body>
+    <img src="logo-urjc.png" alt="logo de la urjc">
+    <p>Esto es una prueba....</p>
+    <p>Este contenido está en otra página html</p>
+    <a href="index.html">Página principal</a>
+  </body>
+</html>
+```
 
-TODO:
+* **mi_tienda/static/css/micss.css**
 
-* Directorio mi_tienda/static --> se mapea en la URL host/static/
-* Ahí podemos poner los recursos que se sirven tal cual, sin cambiar. Se denominan estáticos: imágenes, css, javascript, html (páginas estáticas)...
-* Ejemplo: Páginas estáticas con css, javascript y links...
+```css
+body {
+  background-color: lightblue;
+}
+
+p {
+  color: green;
+}
+```
+
+* **mi_tienda/static/css/mi-js.js**
+
+```js
+let boton = document.getElementById('boton')
+let img = document.getElementById('logo')
+
+let img_on = true;
+
+boton.onclick= () => {
+  if (img_on) {
+    img.style.display="None"
+    img_on = false
+  }
+  else {
+    img.style.display = "inline"
+    img_on = true
+  }
+}
+```
+
+Ahora, **lanzamos el servidor** y nos conectamos con el navegador a la URL: **http://localhost:8000/static/index.html**: 
+
+![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L04/static-01.png)
+
+Si pulsamos el **botón**, la imagen desaparecerá. Si lo apretamos de nuevo vuelve a aparecer. Es un ejemplo de que el código **javascrip**t está funcionando bien
+
+En esta **animación** se muestra su funcionamiento
+
+(Animación)
 
 ## Páginas dinámicas: Plantillas
 
