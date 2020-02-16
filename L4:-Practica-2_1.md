@@ -561,7 +561,7 @@ La **plantilla** está en el fichero **templates/test5.html**:
 
 Al conectarse con el **navegador** vemos la **página dinámica**:
 
-
+![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L04/dynamic-03.png)
 
 ## Actividades NO guiadas
 
