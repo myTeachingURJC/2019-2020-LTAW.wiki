@@ -403,9 +403,56 @@ Nos conectamos desde el navegador a la url: **localhost:8000/mi_tienda/test1**. 
 
 ###  Generación con plantilla en el código
 
-Este mismo ejemplo se puede rehacer utilizando las **plantillas de django** (templates)
+Este mismo ejemplo se puede rehacer utilizando las **plantillas de django** (templates). La idea es la misma que antes, pero es más fácil. Primero se define una cadena con el código HTML, donde se definen nuestras **variables**. En este ejemplo tenemos una única variable: número. Añadimos este código al final de nuestro fichero **mi_tienda/views.py**
 
+```python3
+# -- Ejemplo de generacion mediante una plantilla en el código
+def test2(request):
 
+    # -- Obtener el número aleatorio
+    numero = randint(0, 100)
+
+    PLANTILLA = """
+    <!DOCTYPE html>
+    <html lang="es" dir="ltr">
+      <head>
+        <meta charset="utf-8">
+        <title>Test2</title>
+      </head>
+      <body>
+        <h1>TEST2</h1>
+        <p> Numero aleatorio:  {{numero}} </p>
+      </body>
+    </html>
+    """
+
+    # --Procesar la plantilla
+    t = Template(PLANTILLA)
+
+    # -- Crear el contexto: Asignar el numero
+    c = Context({'numero': str(numero)})
+
+    # -- Obtener la pagina html final
+    html = t.render(c)
+
+    return HttpResponse(html)
+```
+La plantilla es **HTML**, que contiene un campo genérico **{{numero}}** donde se colocará el número aleatorio. Esta **asociación** entre el número aleatorio y la variable {{numero}} se realiza en el **contexto**. Luego se crea la **página HTML** final a partir de este contexto y se envía al cliente para su **visualización**
+
+![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L04/dynamic-02.png)
+
+En el fichero **mi_tienda/urls.py** hemos añadido la **nueva URL test2**
+
+```python3
+urlpatterns = [
+    # -- Vista pricipal (índice)
+    path('', views.index, name='index'),
+    path('test1/', views.test1, name='test1'),
+    path('test2/', views.test2, name='test2'),
+]
+```
+
+### Generación con plantilla desde fichero
 
 TODO
 
@@ -420,49 +467,9 @@ TODO
 
 ### Mi primera plantilla
 
-La **presentació**n de la información al usuario se hace usando **HTML** sobre el que se modifican datos. Se parte de una **plantilla genérica** a la que django introduce información concreta
 
-Para comprender el funcionamiento  definimos una plantilla (dentro de views.py) en la que saludamos a un **usuario genérico**.  El fichero **views.py** es:
 
-```python
-from django.http import HttpResponse
-from django.template import Template, Context
 
-def mi_funcion(request):
-	html = "Hola! Mi primera UrL!!"
-	return HttpResponse(html)
-
-def mi_producto(request, param):
-	numero = int(param)
-	html = "Acceso a producto: %i" % numero;
-	return HttpResponse(html)
-
-PLANTILLA = """
-<!DOCTYPE html>
-<html lang="es" dir="ltr">
-  <head>
-    <meta charset="utf-8">
-    <title>Saludo</title>
-  </head>
-  <body>
-    <p>Bienvenido a mi tienda, {{user}}</p>
-  </body>
-</html>
-"""
-
-def saludo(request):
-    # --Procesar la plantilla
-    t = Template(PLANTILLA)
-
-    # -- Crear el contexto: Nombre de usuario real 
-    c = Context({'user':'Epic Saxo guy'})
-
-    # -- Obtener la pagina html final
-    html = t.render(c)
-    return HttpResponse(html)
-```
-
-La plantilla es **HTML**, que contiene un campo genérico **{{user}}** donde se colocará el nombre real del usuario. Esta **asociación** entre nombre real y variable {{user}} se realiza en el **contexto**. Luego se crea la página HTML final a partir de este contexto y se envía al cliente para su visualización
 
 ![](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L04-Practica-2/django-03.png)
 
