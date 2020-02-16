@@ -18,6 +18,7 @@
   * [Creando una aplicación: mi_tienda](#creando-una-aplicaci%C3%B3n-mi_tienda)
   * [Creando la vista índice](#creando-la-vista-%C3%ADndice)
   * [Ligando las URLs a las vistas](#ligando-las-urls-a-las-vistas)  
+  * [Probando mi tienda por primera vez](#probando-mi-tienda-por-primera-vez)
 * [Actividades guiadas](#actividades-guiadas)
   * [Comprobando la instalación](#comprobando-la-instalaci%C3%B3n)
   * [Proyecto hola mundo](#proyecto-hola-mundo)
