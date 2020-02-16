@@ -23,6 +23,7 @@
 * [Accediendo a recursos estáticos](#accediendo-a-recursos-est%C3%A1ticos)  
 * [Páginas dinámicas](#p%C3%A1ginas-din%C3%A1micas)
   * [Generación de la página desde cero](#generaci%C3%B3n-de-la-p%C3%A1gina-desde-cero)  
+  * [Generación con plantilla en el código](#generaci%C3%B3n-con-plantilla-en-el-c%C3%B3digo)  
 * [Actividades guiadas](#actividades-guiadas)
   * [Comprobando la instalación](#comprobando-la-instalaci%C3%B3n)
   * [Proyecto hola mundo](#proyecto-hola-mundo)
