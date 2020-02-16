@@ -495,24 +495,25 @@ def test3(request):
 
 La plantilla se lee desde el fichero, mediante la función **get_template()**. Luego se aplica el contexto,  se renderiza la página y se envía la respuesta
 
+### Función Render: simplificando todo
+
+El proceso de la **lectura de la plantilla** y **sustitución** de las variables por su valores es una operación tan frecuente que se puede realizar sólo usando la **función render()**
+
+```python3
+# -- Ejemplo de uso de la función Render
+def test4(request):
+    # -- Obtener el número aleatorio
+    numero = randint(0, 100)
+    return render(request, 'test.html', {'numero':str(numero)})
+```
+
+Se le pasa como argumento el **fichero de la plantilla** y el direccionario con las **variables** y sus **valores** para sustituirse en la **plantilla**
+
+### Accediendo a los recursos estáticos desde la plantilla
+
+Como último ejemplo, vamos a hacer **una plantilla** que utilice **recursos estáticos**. Usaremos el mismo ejemplo que hemos usado para la página estática, pero ahora se cargará desde una plantilla. Además sacaremos el **número aleatorio**
+
 TODO
-
-## TODO
-https://docs.djangoproject.com/en/2.2/intro/tutorial01/
-
-## Actividades guiadas
-
-TODO
-
-
-
-### Mi primera plantilla
-
-
-
-
-
-![](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L04-Practica-2/django-03.png)
 
 ## Actividades NO guiadas
 
