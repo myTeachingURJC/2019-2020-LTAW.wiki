@@ -331,7 +331,7 @@ Si pulsamos el **botón**, la imagen desaparecerá. Si lo apretamos de nuevo vue
 
 En esta **animación** se muestra su funcionamiento
 
-(Animación)
+![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L04/static-02.gif)
 
 ## Páginas dinámicas: Plantillas
 
