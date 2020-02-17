@@ -570,8 +570,9 @@ Para seguir **aprendiendo django**, puedes mirar los [tutoriales que tienen en l
 Aquí te proponemos algunos ejercicios para que experimentes:
 
 * Lanza tu tienda y comprueba qué ocurre al acceder a esta URL: [localhost:8000/admin](localhost:8000/admin)
-* Añade una vista nueva que se active al acceder a [localhost:8000/mi_tienda/test](localhost:8000/mi_tienda/test). Haz que aparezca un mensaje diferente al de la página índice
-
+* Añade las vistas para tus 3 productos. La información de momento la puedes cablear en la función de retrollamada. En la próxima sesión se leerán de una base de datos y se mostrarán
+* Crea una página estática en la URL About, con la información sobre tu tienda
+* Añade una vista que muestra todos los productos. De momento la información la puedes cables. Más adelante mostrará sacará la información de la base de datos
 
 # Autores
 
