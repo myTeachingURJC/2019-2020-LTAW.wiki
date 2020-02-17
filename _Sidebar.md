@@ -10,7 +10,7 @@
 
 ## Práctica 2: Django
 
-L4: Práctica 2-1  
+[L4: Prac 2-1: Pag. estáticas/dinámicas](https://github.com/myTeachingURJC/2019-2020-LTAW/wiki/L4:-Practica-2_1)   
 L5: Práctica 2-2  
 L6: Práctica 2-3  
 
