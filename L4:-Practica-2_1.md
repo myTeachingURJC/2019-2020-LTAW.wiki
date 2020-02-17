@@ -72,7 +72,7 @@ Es importante fijarse en la **versión**. Los dos primeros números deben ser **
 También nos aseguramos que tenemos acceso a los **módulos de django** desde el intérprete de **python3**
 
 ```
-$ python
+$ python3
 Python 3.6.9 (default, Nov  7 2019, 10:44:02) 
 [GCC 8.3.0] on linux
 Type "help", "copyright", "credits" or "license" for more information.
@@ -106,7 +106,7 @@ La **estructura de directorios** que tenemos hasta ahora es la mostrada en esta 
 Abrimos un **terminal** en la carpeta donde está el fichero manage.py y ejecutamos este comando para lanzar el servidor:
 
 ```
-python manage.py runserver
+python3 manage.py runserver
 ```
 
 En la **consola** veremos que aparecen estos **mensajes**. De momento **NO** hacemos caso del mensaje que sale en rojo
@@ -126,7 +126,7 @@ En la carpeta **mi_proyectoweb** superior, vemos que ha aparecido un fichero nue
 Dentro de nuestro proyecto podemos tener **varias aplicaciones web**. Una de ellas será **la tienda**. La llamaremos **mi_tienda**. Para crearla, entramos en el directorio **mi_proyectoweb**, donde se encuentra el fichero **manage.py** y **ejecutamos** el siguiente comando:
 
 ```
-python manage.py startapp mi_tienda
+python3 manage.py startapp mi_tienda
 ```
 
 Nos aparecerá una **nueva carpeta**: mi_tienda, al mismo nivel que **manage.py**
@@ -228,7 +228,7 @@ INSTALLED_APPS = [
 Ahora **lanzamos el servidor**, ejecutando el siguiente **comando** desde el directorio **P2/mi_proyectoweb**, que es donde se encuentra **manage.py**:
 
 ```
-$ python manage.py runserver
+$ python3 manage.py runserver
 ```
 
 Si no hay ningún error sintáctico en los ficheros python creados o editados, en la consola aparecerá el mensaje anterior:
