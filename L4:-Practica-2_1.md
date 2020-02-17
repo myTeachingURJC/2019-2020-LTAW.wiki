@@ -7,6 +7,7 @@
 * **Objetivos de la sesión**: 
   * Toma de contacto con django
   * Crear el primer proyecto "Hola mundo", desde cero, creando URLs y usando plantillas
+  * Prueba de páginas estáticas y dinámicas
 
 ## Contenido 
 
