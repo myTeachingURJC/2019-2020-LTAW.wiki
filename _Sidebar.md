@@ -8,9 +8,9 @@
 [L2: P1-2: mód. http y fs](https://github.com/myTeachingURJC/2019-2020-LTAW/wiki/L2:-Practica-1_2)  
 [L3: P1-3: módulo url](https://github.com/myTeachingURJC/2019-2020-LTAW/wiki/L3:-Practica-1_3) 
 
-## Práctica 2: Django
+## P2: Django
 
-[L4: Prac 2-1: Pag. estáticas/dinámicas](https://github.com/myTeachingURJC/2019-2020-LTAW/wiki/L4:-Practica-2_1)   
+[L4: P2-1: Pag. estatic/din](https://github.com/myTeachingURJC/2019-2020-LTAW/wiki/L4:-Practica-2_1)   
 L5: Práctica 2-2  
 L6: Práctica 2-3  
 
