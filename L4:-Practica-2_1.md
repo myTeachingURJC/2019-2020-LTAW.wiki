@@ -513,6 +513,12 @@ Para acceder a cualquier nombre de **recurso estático**, hay que añadir el **p
 Añadimos la vista **test5:**
 
 ```python3
+from django.http import HttpResponse
+from django.template import Template, Context
+from django.template.loader import get_template
+from django.shortcuts import render
+from random import randint
+
 def test5(request):
     # -- Obtener el número aleatorio
     numero = randint(0, 100)
