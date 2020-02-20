@@ -183,6 +183,60 @@ TODO
 
 ## Vista para mostrar los productos
 
+TODO
+
+Vamos a crear una **URL nueva** que nos permite **mostrar todos los productos** que hay en la base de datos. La llamaremos **/list**. Primero creamos la nueva URL en el fichero **mi_tienda/urls.py**
+
+```python
+from django.conf.urls import url
+from . import views
+
+
+urlpatterns = [
+    url(r'^$', views.home_view),
+    url(r'^list/', views.list)
+]
+```
+Y ahora implementamos la vista en **mi_tienda/views.py**
+
+```python
+# -*- coding: utf-8 -*-
+from __future__ import unicode_literals
+
+from django.shortcuts import render
+from django.http import HttpResponse
+
+from mi_tienda.models import Product
+
+# Create your views here.
+def home_view (request):
+    return render(request, "index.html", {})
+
+def list(request):
+    objects = Product.objects.all()
+    html = "<p>Listado de articulos</p>"
+    for elt in objects:
+        print(elt.name)
+        html += '<p>'+ elt.name + ' ' + str(elt.price) + '<p>'
+    return HttpResponse(html)
+```
+
+Cuando se accede al punto de entrada /list, se invoca a la función list(). Primero se leen todos los productos de la base de datos. En la variable html se coloca el código html de salida. Se utiliza un bucle para **recorrer todos los productos** y añadirlos a la **cadena html** como párrafos
+
+En el **navegador** veremos esto:
+
+![](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L06-Practica-2/app-16.png)
+
+Efectivamente, ahí aparecen los **tres artículos** que hemos metido antes. En esta **animación** lo vemos en funcionamiento:
+
+![](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L06-Practica-2/app-17.gif)
+
+La **estructura de directorios final** es la siguiente:
+
+![](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L06-Practica-2/app-18.png)
+
+Ya tenemos **TODOS los ingredientes** para desarrollar nuestra tienda. ¡A por ella!
+
 ## Actividades NO guiadas
 
 
