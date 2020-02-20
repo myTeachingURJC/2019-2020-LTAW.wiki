@@ -18,6 +18,17 @@
 
 ## Introducción
 
+TODO
+
+### Modelo de datos
+
+En nuestra tienda tendremos **productos**, con sus **nombres**, **descripciones**, **precios**, **descuentos**, etc... es decir, que tenemos que **modelar los datos** que vamos a usar, y que se guardan en una **base de datos** a la que accederán nuestros programas en python
+
+#### Creando la base de datos
+
+Los **datos** los definimos en el fichero **mi_tienda/models.py**. Vamos a hacer un ejemplo en el que trabajaremos con productos con los siguientes datos: **Nombre**, **precio** y el **stock** disponible
+
+TODO
 
 ## Actividades NO guiadas
 
