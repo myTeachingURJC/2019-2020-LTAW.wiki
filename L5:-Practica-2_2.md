@@ -30,6 +30,12 @@ Los **datos** los definimos en el fichero **mi_tienda/models.py**. Vamos a hacer
 
 TODO
 
+
+    Change your models (in models.py).
+    Run python manage.py makemigrations to create migrations for those changes
+    Run python manage.py migrate to apply those changes to the database.
+
+
 ## Actividades NO guiadas
 
 
