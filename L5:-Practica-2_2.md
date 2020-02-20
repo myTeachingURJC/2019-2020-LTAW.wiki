@@ -129,6 +129,42 @@ p3.save()
 
 Salimos de la consola con el comando **exit()**. En nuestra base de datos ya tenemos guardados tres productos, con los que jugaremos
 
+#### Leyendo los producto de la base de datos
+
+La **lectura de la base de datos** la podemos hacer desde la propia consola, para comprobar que está todo OK. Luego integraremos el código en nuestra propia vista de Django. **Arrancamos** una consola
+
+```
+python manage.py shell
+```
+
+* **Cargamos** nuestro modelo de datos:
+
+```
+from mi_tienda.models import Product
+```
+
+* Para leer todos los productos que tenemos guardados, usamos el siguiente comando:
+
+```python
+productos = Product.objects.all()
+```
+
+Esto nos devuelve una **lista de objetos**. Al ser una lista, podemos utilizar la **función len()** para saber el número de artículos que tenemos:
+
+```python
+In [3]: len(productos)
+Out[3]: 3
+```
+Vamos a ver cuál es el **primer producto**, y su **precio**:
+
+```python
+In [4]: productos[0].name
+Out[4]: u'fpga'
+
+In [5]: productos[0].price
+Out[5]: 6.3
+```
+
 TODO
 
 ## Actividades NO guiadas
