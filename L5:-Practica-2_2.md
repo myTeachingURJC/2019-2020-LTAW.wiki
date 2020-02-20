@@ -13,6 +13,7 @@
 * [Modelo de datos](#modelo-de-datos)
   * [Creando la base de datos](#creando-la-base-de-datos)
   * [Introduciendo productos en la base de datos](#introduciendo-productos-en-la-base-de-datos)  
+  * [Leyendo los productos de la base de datos](#leyendo-los-producto-de-la-base-de-datos)  
 * TODO
 * [Actividades NO guiadas](#actividades-no-guiadas)
 * [Autores](#autores)
