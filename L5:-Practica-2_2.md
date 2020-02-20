@@ -93,26 +93,22 @@ Lo primero que hacemos es **importar** nuestra **clase Producto**:
 from mi_tienda.models import Producto
 ```
 
----
-
-
-Y ahora introducimos nuestro **primer artículo** invocando al **constructor** de la **clase Product**. En este ejemplo estoy haciendo una tienda de "chips". Uno de ellos es una FPGA, de las que hay 3 en stock y su precio es de 6.3€
+Ahora introducimos nuestro **primer artículo** invocando al **constructor** de la **clase Producto**. En este ejemplo estoy haciendo una tienda de "chips". Uno de ellos es una FPGA, de las que hay 3 en stock y su precio es de 6.3€
 
 ```python
-In [3]: p1 = Product(name="fpga", stock=3, price=6.3)
-Out[4]: <Product: Product object>
+In [2]: p1 = Producto(nombre="FPGA", stock=3, precio=6.3)
 ```
 
-Esto nos ha creado el objeto p1, que es nuestro artículo. Podemos acceder a su información escribiendo su nombre seguido de un punto y el nombre de los campos creados:
+Esto nos ha creado el **objeto p1**, que es nuestro **artículo**. Podemos acceder a su información escribiendo su nombre seguido de un punto y el nombre de los campos creados:
 
 ```python
-In [5]: p1.name
-Out[5]: 'fpga'
+In [5]: p1.nombre
+Out[5]: 'FPGA'
 
 In [6]: p1.stock
 Out[6]: 3
 
-In [7]: p1.price
+In [7]: p1.precio
 Out[7]: 6.3
 ```
 
@@ -125,13 +121,13 @@ In [8]: p1.save()
 Introducimos dos artículos más, y los **grabamos**:
 
 ```
-p2 = Product(name="risc-v", stock=10, price=5.8)
-p3 = Product(name="7400", stock=5, price=0.30)
+p2 = Producto(nombre="risc-v", stock=10, precio=5.8)
+p3 = Producto(nombre="7400", stock=5, precio=0.30)
 p2.save()
-p2.save()
+p3.save()
 ```
 
-Salimos de la consola con el comando **exit()**
+Salimos de la consola con el comando **exit()**. En nuestra base de datos ya tenemos guardados tres productos, con los que jugaremos
 
 TODO
 
