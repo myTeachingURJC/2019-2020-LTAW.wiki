@@ -49,7 +49,7 @@ class Producto(models.Model):
 
 En la clase producto hemos **implementado** el método \_\_str\_\_(self), que un **método reservado** que usa python para obtener una **cadena** que represente a ese objeto. Nosotros elegimos como cadena el **nombre del producto**
 
-Para **aplicar **los cambios, y que se **configure** la base de datos con **nuestro modelos**, hay que ejecutar **dos comandos**. Primero este:
+Para **aplicar** los cambios, y que se **configure** la base de datos con **nuestro modelos**, hay que ejecutar **dos comandos**. Primero este:
 
 ```
 python manage.py makemigrations
