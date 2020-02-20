@@ -83,7 +83,7 @@ Para que funcione nuestra tienda tenemos que introducir algunos **artículos de 
 python manage.py shell
 ```
 
-Esto nos abre una **consola de python** con todas las **bibliotecas** de django ya **accesibles**. Lo primero que hacemos es importar nuestra clase Producto:
+Esto nos abre una **consola de python** con todas las **bibliotecas** de django ya **accesibles**. Lo primero que hacemos es **importar** nuestra **clase Producto**:
 
 ```python
 from mi_tienda.models import Producto
