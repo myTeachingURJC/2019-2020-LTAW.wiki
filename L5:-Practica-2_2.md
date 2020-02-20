@@ -30,13 +30,49 @@ Los **datos** los definimos en el fichero **mi_tienda/models.py**. Vamos a hacer
 
 Creamos la **clase Producto** y dentro de ella definimos estos tres campos, de la siguiente manera:
 
+```python3
+from django.db import models
+
+class Producto(models.Model):
+    """Modelo de datos de mis productos"""
+
+    nombre = models.CharField(max_length=50)
+    stock = models.IntegerField(default=0)
+    precio = models.FloatField()
+
+    # -- Usamos el nombre para identificar
+    # -- el producto
+    def __str__(self):
+        return self.nombre
+```
+
+En la clase producto hemos **implementado** el método \_\_str\_\_(self), que un **método reservado** que usa python para obtener una **cadena** que represente a ese objeto. Nosotros elegimos como cadena el **nombre del producto**
+
+Para **aplicar **los cambios, y que se **configure** la base de datos con **nuestro modelos**, hay que ejecutar **dos comandos**. Primero este:
+
+```
+python manage.py makemigrations
+```
+
+En la consola veremos esto:
+
+![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L05/db-01.png)
+
+Y ahora el que lo vuelca todo a la **base de datos**:
+
+```
+python manage.py migrate
+```
+
+Nos aparecerá esto:
+
+![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L05/db-02.png)
+
+No sólo se ha creado la base de datos de nuestra APP, sino de **todas** las que vienen por defecto en django. Todo queda almacenado en el fichero **db.sqlite3**, que ahora tiene un tamaño de unos 135KB
+
+Cada vez que **hagamos un cambio** en el **modelo de datos**, añadiendo o eliminando campos, tendremos que ejecutar estos dos comandos
+
 TODO
-
-
-    Change your models (in models.py).
-    Run python manage.py makemigrations to create migrations for those changes
-    Run python manage.py migrate to apply those changes to the database.
-
 
 ## Actividades NO guiadas
 
