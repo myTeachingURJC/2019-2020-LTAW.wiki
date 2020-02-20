@@ -74,6 +74,60 @@ No sólo se ha creado la base de datos de nuestra APP, sino de **todas** las que
 
 Cada vez que **hagamos un cambio** en el **modelo de datos**, añadiendo o eliminando campos, tendremos que ejecutar estos dos comandos
 
+#### Introduciendo productos en la base de datos
+
+Para que funcione nuestra tienda tenemos que introducir algunos **artículos de prueba** en la **base de datos**. Primero lo haremos directamente desde una **consola Python**, para comprender cómo funciona. Luego lo haremos desde la **aplicación de administración** de Django. Ejecutamos el siguiente **comando**:
+
+```
+python manage.py shell
+```
+
+Esto nos abre una **consola de python** con todas las **bibliotecas** de django ya **accesibles**. Lo primero que hacemos es importar nuestra clase Producto:
+
+```python
+from mi_tienda.models import Producto
+```
+
+---
+
+
+Y ahora introducimos nuestro **primer artículo** invocando al **constructor** de la **clase Product**. En este ejemplo estoy haciendo una tienda de "chips". Uno de ellos es una FPGA, de las que hay 3 en stock y su precio es de 6.3€
+
+```python
+In [3]: p1 = Product(name="fpga", stock=3, price=6.3)
+Out[4]: <Product: Product object>
+```
+
+Esto nos ha creado el objeto p1, que es nuestro artículo. Podemos acceder a su información escribiendo su nombre seguido de un punto y el nombre de los campos creados:
+
+```python
+In [5]: p1.name
+Out[5]: 'fpga'
+
+In [6]: p1.stock
+Out[6]: 3
+
+In [7]: p1.price
+Out[7]: 6.3
+```
+
+Para **grabar** el artículo en la base de datos ejecutamos el **metodo save()**:
+
+```python
+In [8]: p1.save()
+```
+
+Introducimos dos artículos más, y los **grabamos**:
+
+```
+p2 = Product(name="risc-v", stock=10, price=5.8)
+p3 = Product(name="7400", stock=5, price=0.30)
+p2.save()
+p2.save()
+```
+
+Salimos de la consola con el comando **exit()**
+
 TODO
 
 ## Actividades NO guiadas
