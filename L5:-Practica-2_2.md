@@ -141,32 +141,46 @@ python manage.py shell
 * **Cargamos** nuestro modelo de datos:
 
 ```
-from mi_tienda.models import Product
+from mi_tienda.models import Producto
 ```
 
 * Para leer todos los productos que tenemos guardados, usamos el siguiente comando:
 
 ```python
-productos = Product.objects.all()
+productos = Producto.objects.all()
 ```
 
-Esto nos devuelve una **lista de objetos**. Al ser una lista, podemos utilizar la **función len()** para saber el número de artículos que tenemos:
+Esto nos devuelve una **lista de objetos**. Si tecleamos directamente la **variable productos** y le damos al Enter, veremos los tres productos que tenemos introducidos hasta el momento:
 
 ```python
-In [3]: len(productos)
-Out[3]: 3
+In [3]: productos
+Out[3]: <QuerySet [<Producto: FPGA>, <Producto: risc-v>, <Producto: 7400>]>
 ```
-Vamos a ver cuál es el **primer producto**, y su **precio**:
+Vamos a ver más información sobre el primer producto:
 
 ```python
-In [4]: productos[0].name
-Out[4]: u'fpga'
+In [4]: productos[0].nombre
+Out[4]: 'FPGA'
 
-In [5]: productos[0].price
+In [5]: productos[0].precio
 Out[5]: 6.3
 ```
 
+La **cantidad total** de productos diferentes que tenemos en la base de datos lo podemos conocer llamando al **método count()** de productos:
+
+```
+In [6]: productos.count()
+Out[6]: 3
+```
+## Usando la APP de administración de la base de datos
+
+https://docs.djangoproject.com/en/2.2/intro/tutorial02/
+
+---
+
 TODO
+
+## Vista para mostrar los productos
 
 ## Actividades NO guiadas
 
