@@ -28,6 +28,8 @@ En nuestra tienda tendremos **productos**, con sus **nombres**, **descripciones*
 
 Los **datos** los definimos en el fichero **mi_tienda/models.py**. Vamos a hacer un ejemplo en el que trabajaremos con productos con los siguientes datos: **Nombre**, **precio** y el **stock** disponible
 
+Creamos la **clase Producto** y dentro de ella definimos estos tres campos, de la siguiente manera:
+
 TODO
 
 
