@@ -206,6 +206,16 @@ Nos pide el **nombre de usuario**, el **correo** y la **clave**. Como es una pru
 
 ![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L05/admin-04.png)
 
+Para que desde esta **App de administración** podamos **gestionar** los datos de nuestra **tienda**, los tenemos que **registrar** en el fichero **mi_tienda/admin.py**. En nuestro ejemplo será la **clase Producto**
+
+```python3
+# -- Fichero mi_tienda/admin.py
+from django.contrib import admin
+from .models import Producto
+
+admin.site.register(Producto)
+```
+
 ---
 
 TODO
