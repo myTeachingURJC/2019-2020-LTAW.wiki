@@ -222,6 +222,8 @@ Ahora ya nos podemos conectar a la **APP de administración**. Introducimos el *
 
 Nos aparecen los **datos** de mi_tienda: **Productos**
 
+### Viendo y modificando los productos
+
 ---
 
 TODO
