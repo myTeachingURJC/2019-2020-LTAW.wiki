@@ -241,17 +241,19 @@ Repetimos el proceso **añadiendo** un producto nuevo: "Borrame" para hacer prue
 
 ![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L05/admin-09.png)
 
+Luego pinchamos en el botón que pone **GO** y nos aparece la **vista de confirmación del borrado**
 
+![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L05/admin-10.png)
 
-TODO
+Pulsamos en el **botón Rojo**. Estamos seguros de que queremos **borrar** el elemento
 
-* Añadir un producto: avr
-* Añadir otro producto: Borrame
-* Borrar el producto
+Los aparecela otra vez la **vista de los productos** de mi tienda, con un mensaje de **confirmación** de que se ha borrado el elemento. Y efectivamente ya no lo vemos
 
-https://docs.djangoproject.com/en/2.2/intro/tutorial02/
+**¡Ya sabemos añadir y borrar productos cómodamente de nuestra tienda!** 🙂
 
 ## Vista para mostrar los productos
+
+https://docs.djangoproject.com/en/2.2/intro/tutorial02/
 
 TODO
 
