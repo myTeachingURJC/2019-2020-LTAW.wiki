@@ -196,6 +196,18 @@ Nos pide un login y un password. Tenemos que crear primero a un **usuario admini
 
 ### Creando el usuario administrador
 
+El usuario administrador de la base de datos lo creamos con este comando:
+
+```
+python manage.py createsuperuser
+```
+
+Nos pide el **nombre de usuario**, el **correo** y la **clave**. Como es una prueba, usaremos **admin**, **admin@example.com** y como **clave admin**.  Puesto que se trata de una **clave muy débil**, nos aparece un mensaje de advertencia. Como estamos haciendo pruebas, lo ignoramos
+
+![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L05/admin-04.png)
+
+![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L05/admin-03.png)
+
 ---
 
 TODO
