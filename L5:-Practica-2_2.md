@@ -233,6 +233,15 @@ Vamos a añadir un **nuevo producto**. Simplemente pinchamos en el botón superi
 
 ![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L05/admin-07.png)
 
+Pulsamos en **SAVE**. Nos aparece la ventana anterior con todos los productos, incluido el nuevo
+
+![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L05/admin-08.png)
+
+Repetimos el proceso **añadiendo** un producto nuevo: "Borrame" para hacer pruebas de borrado. Una vez añadido, lo vemos en la vista de productos. Para **borrarlo**, lo **seleccionamos** y desplegamos el menú que pone **actions**. Ahí elegimos la opción **Delete**
+
+![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L05/admin-09.png)
+
+
 
 TODO
 
