@@ -189,11 +189,17 @@ Ahora vemos que el mensaje rojo que aparecía antes ya ha desaparecido:
 
 Entramos en la **URL de administración** de nuestro proyecto: **localhost:8000/admin**
 
-https://docs.djangoproject.com/en/2.2/intro/tutorial02/
+![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L05/admin-02.png)
+
+Nos pide un login y un password. Tenemos que crear primero a un **usuario administrador**
+
+### Creando el usuario administrador
 
 ---
 
 TODO
+
+https://docs.djangoproject.com/en/2.2/intro/tutorial02/
 
 ## Vista para mostrar los productos
 
