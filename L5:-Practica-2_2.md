@@ -206,8 +206,6 @@ Nos pide el **nombre de usuario**, el **correo** y la **clave**. Como es una pru
 
 ![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L05/admin-04.png)
 
-![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L05/admin-03.png)
-
 ---
 
 TODO
