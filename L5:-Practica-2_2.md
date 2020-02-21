@@ -15,6 +15,7 @@
   * [Introduciendo productos en la base de datos](#introduciendo-productos-en-la-base-de-datos)  
   * [Leyendo los productos de la base de datos](#leyendo-los-producto-de-la-base-de-datos)  
 * [Usando la APP de administración de la base de datos](#usando-la-app-de-administraci%C3%B3n-de-la-base-de-datos)  
+  * [Creando el usuario administrador](#creando-el-usuario-administrador)  
 * TODO
 * [Actividades NO guiadas](#actividades-no-guiadas)
 * [Autores](#autores)
