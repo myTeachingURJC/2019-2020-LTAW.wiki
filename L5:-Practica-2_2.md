@@ -5,7 +5,10 @@
 * **Tiempo**: 2h
 * **Fecha**: Lunes, 24 de Febrero de 2020
 * **Objetivos de la sesión**: 
-  * 
+  * Aprender sobre el modelo de datos
+  * Trabajar con nuestra base de datos
+  * Acceder a la web de administració de la base de datos
+  * Hacer vistas que accedan a la base de datos
 
 ## Contenido 
 
