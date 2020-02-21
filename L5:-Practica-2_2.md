@@ -230,10 +230,11 @@ Pinchamos en la **opción Productos**, y se nos abre la **vista de administraci�
 ![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L05/admin-06.png)
 
 
-
----
-
 TODO
+
+* Añadir un producto: avr
+* Añadir otro producto: Borrame
+* Borrar el producto
 
 https://docs.djangoproject.com/en/2.2/intro/tutorial02/
 
