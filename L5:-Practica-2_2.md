@@ -229,6 +229,10 @@ Pinchamos en la **opción Productos**, y se nos abre la **vista de administraci�
 
 ![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L05/admin-06.png)
 
+Vamos a añadir un **nuevo producto**. Simplemente pinchamos en el botón superior derecho que pone **ADD PRODUCT +**. Nos aparece un **vista nueva** donde introducimos la **información** de nuestro producto
+
+![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L05/admin-07.png)
+
 
 TODO
 
