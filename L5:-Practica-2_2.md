@@ -17,7 +17,7 @@
 * [Usando la APP de administración de la base de datos](#usando-la-app-de-administraci%C3%B3n-de-la-base-de-datos)  
   * [Creando el usuario administrador](#creando-el-usuario-administrador)  
   * [Viendo y modificando los productos](#viendo-y-modificando-los-productos)  
-* TODO
+* [Vista para mostrar los productos](#vista-para-mostrar-los-productos)
 * [Actividades NO guiadas](#actividades-no-guiadas)
 * [Autores](#autores)
 * [Licencia](#licencia)
