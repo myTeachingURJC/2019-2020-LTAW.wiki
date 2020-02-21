@@ -298,6 +298,44 @@ urlpatterns = [
 
 **¡Ahí tenemos nuestros productos!** 🙂
 
+#### Listado de productos a partir de una plantilla
+
+Vamos a hacer los mismo pero desde una **plantilla**. Para probar, creamos la **vista list2** en el fichero **mi_tienda/views.py**
+
+```python3
+def list2(request):
+    productos = Producto.objects.all()
+    return render(request, 'listado.html', {'productos':productos})
+```
+
+Hemos obtenido la **variable productos**, con la lista de **todos** los productos en la **base de datos**. Esa variable se la pasamos a nuestra **plantilla** almacenada en **listado.html**
+
+```html
+<!DOCTYPE html>
+  <html lang="es" dir="ltr">
+    <head>
+      <meta charset="utf-8">
+      <title>Listado</title>
+    </head>
+    <body>
+      <h1>Listado de productos</h1>
+      <ul>
+      {% for prod in productos %}
+          <li>{{ prod.nombre }}: --> Precio: {{prod.precio}}</a></li>
+      {% endfor %}
+      </ul>
+    </body>
+  </html>
+```
+
+Fíjate que estamos usando **dos instrucciones especiales** en la plantilla, delimitadas por **{%** y **%}**. Con ellas definimos un **bucle** que recorra todos los productos. Para cada producto generamos la **etiqueta HTML li**, con el nombre del producto y su precio, obtenidas a partir de las variables **prod.nombre** y **prod.precio**
+
+En el fichero **mi_tienda/urls.py** añadimos la **vista list2** y probamos desde el **navegador**, conectándonos a **localhost:8000/mi_tienda/list2**
+
+![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L05/vista-02.png)
+
+Y nos aparecen todos los productos. Pero esta vez, todo generado a partir de la **plantilla listado.html**
+
 Ya tenemos **casi TODOS los ingredientes** para desarrollar nuestra tienda. ¡A por ella!
 
 ## Actividades NO guiadas
