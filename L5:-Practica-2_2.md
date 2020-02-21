@@ -175,6 +175,20 @@ Out[6]: 3
 ```
 ## Usando la APP de administración de la base de datos
 
+Para **administrar** la **base de datos**, es mucho más sencillo a través de una **interfaz gráfica** que desde la consola de python. Django incluye una **APP de administración**, que está instalada por defecto. 
+
+Lanzamos el servidor:
+
+```
+python manage.py runserver
+```
+
+Ahora vemos que el mensaje rojo que aparecía antes ya ha desaparecido:
+
+![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L05/admin-01.png)
+
+Entramos en la **URL de administración** de nuestro proyecto: **localhost:8000/admin**
+
 https://docs.djangoproject.com/en/2.2/intro/tutorial02/
 
 ---
