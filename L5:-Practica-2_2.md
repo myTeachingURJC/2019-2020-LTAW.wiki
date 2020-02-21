@@ -341,7 +341,11 @@ Ya tenemos **casi TODOS los ingredientes** para desarrollar nuestra tienda. ¡A 
 
 ## Actividades NO guiadas
 
-https://docs.djangoproject.com/en/2.2/intro/tutorial02/
+Continúa trabajando en tu tienda. Crea el **modelo de datos** de tus productos y genera una **vista para cada uno** de ellos, lleyendo la información de la **base de datos**
+
+También haz una vista que **liste todos tus productos**, añadiendo algunas imágenes y estilo (para que la vista no sea tan cutre)
+
+En este **tutorial de Django** puedes contrar más información: https://docs.djangoproject.com/en/2.2/intro/tutorial02/
 
 # Autores
 
