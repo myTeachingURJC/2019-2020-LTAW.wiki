@@ -255,6 +255,45 @@ Los aparecela otra vez la **vista de los productos** de mi tienda, con un mensaj
 
 ## Vista para mostrar los productos
 
+Ya podemos crear nuestra primera **vista** para **leer los productos** de la **base de datos** y mostrarlos al usuario. Generaremos una **página dinámica muy básica** (por no llamarla cutre 😂😂), sin plantillas, para probar
+
+En el fichero **mi_tienda/views.py** añadimos este código (junto a las vistas de pruebas que ya teníamos:
+
+```python3
+from mi_tienda.models import Producto
+
+def list(request):
+    productos = Producto.objects.all()
+    html = "<h2>Listado de articulos</h2>"
+    for prod in productos:
+        print(prod.nombre)
+        html += '<p>'+ prod.nombre + ' ' + str(prod.precio) + '<p>'
+    return HttpResponse(html)
+```
+
+Para acceder a la base datos **importamos** el modelo de datos: **Producto**. Luego leemos todos los productos en la **varaible productos** y después **iteramos** por todos los productos, generando un **párrafo HTML** con el nombre del **producto** y su **precio**. Finalmente **enviamos le mensaje HTML** de respuesta
+
+En el fichero **mi_tienda/urls.py** añadimos la URL de esta nueva vista, que llamaremos **list**, por ejemplo
+
+```python3
+from django.urls import path
+
+# -- Importar todas las vistas de mi_tienda
+from . import views
+
+urlpatterns = [
+    # -- Vista pricipal (índice)
+    path('', views.index, name='index'),
+    path('test1/', views.test1, name='test1'),
+    path('test2/', views.test2, name='test2'),
+    path('test3/', views.test3, name='test3'),
+    path('test4/', views.test4, name='test4'),
+    path('test5/', views.test5, name='test5'),
+    path('list/', views.list, name='list'),
+```
+
+**Lanzamos** el servidor y nos **conectamos** a nuestra vista **localhost:8000/mi_tienda/list**
+
 https://docs.djangoproject.com/en/2.2/intro/tutorial02/
 
 TODO
