@@ -18,6 +18,7 @@
   * [Creando el usuario administrador](#creando-el-usuario-administrador)  
   * [Viendo y modificando los productos](#viendo-y-modificando-los-productos)  
 * [Vista para mostrar los productos](#vista-para-mostrar-los-productos)
+  * [Listado de productos a partir de una plantilla](#listado-de-productos-a-partir-de-una-plantilla)
 * [Actividades NO guiadas](#actividades-no-guiadas)
 * [Autores](#autores)
 * [Licencia](#licencia)
@@ -296,7 +297,7 @@ urlpatterns = [
 
 ![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L05/vista-01.png)
 
-**¡Ahí tenemos nuestros productos!** 🙂
+¡Ahí tenemos nuestros productos! 🙂
 
 #### Listado de productos a partir de una plantilla
 
