@@ -225,6 +225,12 @@ Nos aparecen los **datos** de mi_tienda: **Productos**
 
 ### Viendo y modificando los productos
 
+Pinchamos en la **opción Productos**, y se nos abre la **vista de administración** de los Productos de mi tienda. Y ahí podemos ver todos los que habíamos introducido
+
+![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L05/admin-06.png)
+
+
+
 ---
 
 TODO
