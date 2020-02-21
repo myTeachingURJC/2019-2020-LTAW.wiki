@@ -249,6 +249,8 @@ Pulsamos en el **botón Rojo**. Estamos seguros de que queremos **borrar** el el
 
 Los aparecela otra vez la **vista de los productos** de mi tienda, con un mensaje de **confirmación** de que se ha borrado el elemento. Y efectivamente ya no lo vemos
 
+![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L05/admin-11.png)
+
 **¡Ya sabemos añadir y borrar productos cómodamente de nuestra tienda!** 🙂
 
 ## Vista para mostrar los productos
