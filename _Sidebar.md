@@ -10,8 +10,8 @@
 
 ## P2: Django
 
-[L4: P2-1: Pag. estatic/din](https://github.com/myTeachingURJC/2019-2020-LTAW/wiki/L4:-Practica-2_1)   
-L5: Práctica 2-2  
+[L4: P2-1: Vistas](https://github.com/myTeachingURJC/2019-2020-LTAW/wiki/L4:-Practica-2_1)   
+[L5: P2-2: Modelo de datos](https://github.com/myTeachingURJC/2019-2020-LTAW/wiki/L5:-Practica-2_2)  
 L6: Práctica 2-3  
 
 ## Práctica 3: Interacción Cliente-Servidor
