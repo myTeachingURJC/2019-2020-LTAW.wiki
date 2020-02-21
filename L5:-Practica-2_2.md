@@ -196,7 +196,7 @@ Nos pide un login y un password. Tenemos que crear primero a un **usuario admini
 
 ### Creando el usuario administrador
 
-El usuario administrador de la base de datos lo creamos con este comando:
+El **usuario administrador** de la base de datos lo creamos con este comando:
 
 ```
 python manage.py createsuperuser
@@ -215,6 +215,12 @@ from .models import Producto
 
 admin.site.register(Producto)
 ```
+
+Ahora ya nos podemos conectar a la **APP de administración**. Introducimos el **usuario** y el **password** (admin/admin) y **¡estamos dentro!**
+
+![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L05/admin-05.png)
+
+Nos aparecen los **datos** de mi_tienda: **Productos**
 
 ---
 
