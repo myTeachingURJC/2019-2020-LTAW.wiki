@@ -56,8 +56,9 @@
 * [Pablo Arribas García-Maroto](https://github.com/pabloarribasgar)
 * [Pablo Esteban Martín](https://github.com/lanzarrocas)
 * [David Aguado Diánez](https://github.com/daguadod)
-* [Julio Taeño Muñoz](https://github.com/jteno) (Usuario incorrecto)
 * [Carlos Gaitán Gil](https://github.com/cgaitangil)
+* [Sergio Martín Corchón](https://github.com/sergiomc95)
+* [Julio Taeño Muñoz](https://github.com/jtaeno) 
 * [](https://github.com/)
 
 
