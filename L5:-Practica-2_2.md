@@ -29,7 +29,7 @@
 
 ## Introducción
 
-En Django todo gira en torno al **modelo de datos**. A partir de este modelo se configura la base de datos y se generan scripts para trabajar con ellos
+En Django todo gira en torno al **modelo de datos**. A partir de este modelo se configura la **base de datos** y se generan scripts para trabajar con ellos. Las **vistas** dependen de ese modelo de datos
 
 ### Modelo de datos
 
