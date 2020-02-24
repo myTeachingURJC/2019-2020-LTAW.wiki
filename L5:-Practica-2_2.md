@@ -147,13 +147,13 @@ python manage.py shell
 
 * **Cargamos** nuestro modelo de datos:
 
-```
+```python3
 from mi_tienda.models import Producto
 ```
 
 * Para leer todos los productos que tenemos guardados, usamos el siguiente comando:
 
-```python
+```python3
 productos = Producto.objects.all()
 ```
 
