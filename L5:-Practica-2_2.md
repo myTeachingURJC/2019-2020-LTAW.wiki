@@ -62,7 +62,7 @@ En la clase producto hemos **implementado** el método \_\_str\_\_(self), que un
 Para **aplicar** los cambios, y que se **configure** la base de datos con **nuestro modelos**, hay que ejecutar **dos comandos**. Primero este:
 
 ```
-python manage.py makemigrations
+python3 manage.py makemigrations
 ```
 
 En la consola veremos esto:
@@ -72,7 +72,7 @@ En la consola veremos esto:
 Y ahora el que lo vuelca todo a la **base de datos**:
 
 ```
-python manage.py migrate
+python3 manage.py migrate
 ```
 
 Nos aparecerá esto:
@@ -88,7 +88,7 @@ Cada vez que **hagamos un cambio** en el **modelo de datos**, añadiendo o elimi
 Para que funcione nuestra tienda tenemos que introducir algunos **artículos de prueba** en la **base de datos**. Primero lo haremos directamente desde una **consola Python**, para comprender cómo funciona. Luego lo haremos desde la **aplicación de administración** de Django. Ejecutamos el siguiente **comando**:
 
 ```
-python manage.py shell
+python3 manage.py shell
 ```
 
 Esto nos abre una **consola de python** con todas las **bibliotecas** de django ya **accesibles**
@@ -97,19 +97,19 @@ Esto nos abre una **consola de python** con todas las **bibliotecas** de django 
 
 Lo primero que hacemos es **importar** nuestra **clase Producto**:
 
-```python
+```python3
 from mi_tienda.models import Producto
 ```
 
 Ahora introducimos nuestro **primer artículo** invocando al **constructor** de la **clase Producto**. En este ejemplo estoy haciendo una tienda de "chips". Uno de ellos es una FPGA, de las que hay 3 en stock y su precio es de 6.3€
 
-```python
+```python3
 In [2]: p1 = Producto(nombre="FPGA", stock=3, precio=6.3)
 ```
 
 Esto nos ha creado el **objeto p1**, que es nuestro **artículo**. Podemos acceder a su información escribiendo su nombre seguido de un punto y el nombre de los campos creados:
 
-```python
+```python3
 In [5]: p1.nombre
 Out[5]: 'FPGA'
 
@@ -122,7 +122,7 @@ Out[7]: 6.3
 
 Para **grabar** el artículo en la base de datos ejecutamos el **metodo save()**:
 
-```python
+```python3
 In [8]: p1.save()
 ```
 
@@ -142,7 +142,7 @@ Salimos de la consola con el comando **exit()**. En nuestra base de datos ya ten
 La **lectura de la base de datos** la podemos hacer desde la propia consola, para comprobar que está todo OK. Luego integraremos el código en nuestra propia vista de Django. **Arrancamos** una consola
 
 ```
-python manage.py shell
+python3 manage.py shell
 ```
 
 * **Cargamos** nuestro modelo de datos:
@@ -159,13 +159,13 @@ productos = Producto.objects.all()
 
 Esto nos devuelve una **lista de objetos**. Si tecleamos directamente la **variable productos** y le damos al Enter, veremos los tres productos que tenemos introducidos hasta el momento:
 
-```python
+```python3
 In [3]: productos
 Out[3]: <QuerySet [<Producto: FPGA>, <Producto: risc-v>, <Producto: 7400>]>
 ```
 Vamos a ver más información sobre el primer producto:
 
-```python
+```python3
 In [4]: productos[0].nombre
 Out[4]: 'FPGA'
 
@@ -186,7 +186,7 @@ Para **administrar** la **base de datos**, es mucho más sencillo a través de u
 Lanzamos el servidor:
 
 ```
-python manage.py runserver
+python3 manage.py runserver
 ```
 
 Ahora vemos que el mensaje rojo que aparecía antes ya ha desaparecido:
@@ -204,7 +204,7 @@ Nos pide un login y un password. Tenemos que crear primero a un **usuario admini
 El **usuario administrador** de la base de datos lo creamos con este comando:
 
 ```
-python manage.py createsuperuser
+python3 manage.py createsuperuser
 ```
 
 Nos pide el **nombre de usuario**, el **correo** y la **clave**. Como es una prueba, usaremos **admin**, **admin@example.com** y como **clave admin**.  Puesto que se trata de una **clave muy débil**, nos aparece un mensaje de advertencia. Como estamos haciendo pruebas, lo ignoramos
