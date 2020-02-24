@@ -216,7 +216,7 @@ Para que desde esta **App de administración** podamos **gestionar** los datos d
 ```python3
 # -- Fichero mi_tienda/admin.py
 from django.contrib import admin
-from .models import Producto
+from mi_tienda.models import Producto
 
 admin.site.register(Producto)
 ```
