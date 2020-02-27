@@ -11,6 +11,7 @@
 
 * [Introducción](#introducci%C3%B3n)
 * [Formulario "hola mundo"](#formulario-hola-mundo)  
+  * [Vista del pedido](#vista-del-pedido)  
 * TODO
 * [Actividades NO guiadas](#actividades-no-guiadas)
 * [Autores](#autores)
