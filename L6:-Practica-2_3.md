@@ -98,7 +98,7 @@ que se haga una petición HTTP de tipo POST (la información envaida por el usau
   se sitúa en el cuerpo del mensaje de solicitud)
 
 El **atributo action** contiene la URL de la **vista** que se encargará de **recibir los datos**. En  
-nuestro ejemplo la llamaremos **reception1**
+nuestro ejemplo la llamaremos **recepcion1**
 
 **Lanzamos el servidor** y probamos. Al ir a la url **localhost:8000/mi_tienda/formulario1/**
 nos aparece el formulario:
