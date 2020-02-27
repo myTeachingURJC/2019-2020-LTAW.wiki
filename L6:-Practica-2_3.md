@@ -64,6 +64,9 @@ urlpatterns = [
     path('formulario1/', views.formulario1, name='formulario1'),
 ]
 ```
+### Formulario plantilla
+
+
 
 TODO
 
