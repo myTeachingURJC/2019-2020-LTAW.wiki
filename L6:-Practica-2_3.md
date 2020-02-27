@@ -67,7 +67,43 @@ urlpatterns = [
 ```
 ### Formulario plantilla
 
-Prueba...
+En el fichero **mi_tienda/templates/formulario1.html** colocamos la plantilla del  
+formulario html:
+
+```html
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <title>Formulario 1</title>
+  </head>
+  <body>
+    <h1>Formulario de Pedido</h1>
+    <form  action="/mi_tienda/recepcion1/" method="post">
+      {% csrf_token %}
+      <label>Nombre de la persona que hace el pedido: <label>
+      <input type="text" name="nombre" value="Anonimo" />
+      <input type="submit" value="OK" />
+    </form>
+  </body>
+</html>
+```
+Es un formulario que sólo tiene un **campo de texto** de entada, con el **nombre** de  
+la persona a realizar el pedido. A este campo le hemos asignado el nombre "nombre".
+Además damos el **valor** por defecto **Anómimo**. Si el usuario  no introduce
+introduce ningún valor, este se tomará por defecto
+
+Es importante que el método del **atributo method** tenga el valor **post**, para
+que se haga una petición HTTP de tipo POST (la información envaida por el usaurio
+  se sitúa en el cuerpo del mensaje de solicitud)
+
+El **atributo action** contiene la URL de la **vista** que se encargará de **recibir los datos**. En  
+nuestro ejemplo la llamaremos **reception1**
+
+Lanzamos el servidor y probamos. Al ir a la url **localhost:8000/mi_tienda/formulario1/**
+nos aparece el formulario:
+
+![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L06/form-01.png)
 
 TODO
 
