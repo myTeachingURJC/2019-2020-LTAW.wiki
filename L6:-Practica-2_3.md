@@ -105,6 +105,52 @@ nos aparece el formulario:
 
 ![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L06/form-01.png)
 
+Si apretamos en el **botón de OK** para **enviar los datos**, se intenta **conectar** a la vista **/mi_tienda/recepcion1**, que todavía **NO** la hemos creado, por lo que nos saldrá un **mensaje de error**
+
+### Vista de recepción de datos
+
+Necesitamos crear una **vista** que **reciba los datos** del formulario. La llamaremos **recepcion1**. En el fichero **mi_tienda/views.py** colocamos la nueva **función recepcion1()**
+
+```python3
+def recepcion1(request):
+    # -- Obtener el nombre de la persona
+    persona = request.POST['nombre']
+    # -- Imprimirlo en la consola del servidor
+    print(f" PEDIDO RECIBIDO!!! ----> {persona}")
+    return HttpResponse("Datos recibidos!!. Comprador: " + request.POST['nombre'])
+```
+
+Lo primero que hace esta función es **leer los datos** que han llegado del **formulario**. Lo hacemos a través del **método POST**, indicando el **nombre del campo** a leer. En nuestro ejemplo es **"nombre"**  
+
+Este nombre lo **imprimimos en la consola**, para verlo en el servidor, y **comprobar** que efectivamente se ha recibido correctametne. Además, creamos un **mensaje de respuesta** con una **mini-página web** que nos **confirma** que ha recibido los datos. Y además nos pone el **nombre** que ha recibido
+
+Añadimos la vista en **mi_tienda/urls.py**:
+
+```python3
+from django.urls import path
+
+# -- Importar todas las vistas de mi_tienda
+from . import views
+
+urlpatterns = [
+    # -- Vista pricipal (índice)
+    path('', views.index, name='index'),
+    path('test1/', views.test1, name='test1'),
+    path('test2/', views.test2, name='test2'),
+    path('test3/', views.test3, name='test3'),
+    path('test4/', views.test4, name='test4'),
+    path('test5/', views.test5, name='test5'),
+    path('list/', views.list, name='list'),
+    path('list2/', views.list2, name='list2'),
+    path('toggle/', views.toggle, name='toggle'),
+    path('formulario1/', views.formulario1, name='formulario1'),
+    path('recepcion1/', views.recepcion1, name='reception1'),
+]
+```
+
+
+
+
 TODO
 
 
