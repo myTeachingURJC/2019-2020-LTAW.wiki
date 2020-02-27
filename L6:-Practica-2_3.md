@@ -149,7 +149,13 @@ urlpatterns = [
 ]
 ```
 
+Nos **conectamos** al formulario y  **rellenamos** el campo:
 
+![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L06/form-02.png)
+
+Al pulsaro **OK** nos aparece la vista que **procesa los datos** y nos envía la **confirmación** de que los ha recibido correctamente
+
+![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L06/form-03.png)
 
 
 TODO
