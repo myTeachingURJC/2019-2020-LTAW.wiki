@@ -12,7 +12,7 @@
 
 [L4: P2-1: Vistas](https://github.com/myTeachingURJC/2019-2020-LTAW/wiki/L4:-Practica-2_1)   
 [L5: P2-2: Mod. datos](https://github.com/myTeachingURJC/2019-2020-LTAW/wiki/L5:-Practica-2_2)  
-L6: Práctica 2-3  
+[L6: P2-3: Formularios](https://github.com/myTeachingURJC/2019-2020-LTAW/wiki/L6:-Practica-2_3)  
 
 ## Práctica 3: Interacción Cliente-Servidor
 
