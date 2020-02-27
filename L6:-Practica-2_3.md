@@ -5,7 +5,7 @@
 * **Tiempo**: 2h
 * **Fecha**: Lunes, 2 de Marzo de 2020
 * **Objetivos de la sesión**: 
-  * TODO
+  * Aprender a usar formularios básicos en Django
 
 ## Contenido 
 
@@ -17,6 +17,29 @@
 * [Enlaces](#enlaces)
 
 ## Introducción
+
+Hasta ahora, toda la información siempre ha fluido del **servidor** al **cliente**. El cliente solicita el acceso a una **vista**, y el servidor nos devuelve una página web, **dinámica** o **estática**.
+
+Aprenderemos a hacer lo contrario: enviar datos **desde el cliente al servidor**, utilizando **formularios**
+
+## Formulario "hola mundo"
+
+Para comprender el mecanismo, y verificar en la práctica que funciona, comenzaremos por un **ejemplo muy sencillo**. Enviaremos una **cadena de texto** desde el cliente al servidor. Supondremos que esa información es el nombre de la persona que hace un **pedido** a la tienda
+
+### Vista del pedido
+
+Comenzamos creando una **nueva vista** que llamaremos **formulario1**. Es la vista que nos permite hacer un **encargo** en nuestra tienda. Esta vista la crearemos a través de la plantilla **formulario1.hmtl**
+
+En el fichero **mi_tienda/views.py** añadimos la función de la vista:
+
+
+```python3
+def formulario1(request):
+    return render(request, 'formulario1.html', {})
+```
+
+Como es un ejemplo muy sencillo, en la plantilla no vamos a incluir **ninguna variable**, por eso el último parámetro es {} (un dicccionario vacío)
+
 
 TODO
 
