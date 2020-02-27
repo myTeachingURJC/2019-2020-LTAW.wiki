@@ -13,6 +13,7 @@
 * [Formulario "hola mundo"](#formulario-hola-mundo)  
   * [Vista del pedido](#vista-del-pedido)   
   * [Formulario plantilla](#formulario-plantilla)
+  * [Vista de recepción de datos](#vista-de-recepci%C3%B3n-de-datos)  
 * TODO
 * [Actividades NO guiadas](#actividades-no-guiadas)  
 * [Autores](#autores)
