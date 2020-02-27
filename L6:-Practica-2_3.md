@@ -42,6 +42,28 @@ def formulario1(request):
 
 Como es un ejemplo muy sencillo, en la plantilla no vamos a incluir **ninguna variable**, por eso el último parámetro es {} (un dicccionario vacío)
 
+En el fichero **mi_tienda/urls.py** añadimos esta nueva vista, para que llame a la función **formulario1()**
+
+```
+from django.urls import path
+
+# -- Importar todas las vistas de mi_tienda
+from . import views
+
+urlpatterns = [
+    # -- Vista pricipal (índice)
+    path('', views.index, name='index'),
+    path('test1/', views.test1, name='test1'),
+    path('test2/', views.test2, name='test2'),
+    path('test3/', views.test3, name='test3'),
+    path('test4/', views.test4, name='test4'),
+    path('test5/', views.test5, name='test5'),
+    path('list/', views.list, name='list'),
+    path('list2/', views.list2, name='list2'),
+    path('toggle/', views.toggle, name='toggle'),
+    path('formulario1/', views.formulario1, name='formulario1'),
+]
+```
 
 TODO
 
