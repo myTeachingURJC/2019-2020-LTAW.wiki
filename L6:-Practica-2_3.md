@@ -157,6 +157,13 @@ Al pulsaro **OK** nos aparece la vista que **procesa los datos** y nos envía la
 
 ![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L06/form-03.png)
 
+En la **consola del servidor** efectivamente vemos la **traza** impresa por la vista recepcion1, con el nombre de la persona que ha hecho el pedido
+
+![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L06/form-04.png)
+
+En esta **animación** se muestra el proceso. Si volvemos hacia atrás y **cambiamos el nombre**, se hace un envío nuevo y la página de respuesta muestra el nuevo nombre recibido
+
+![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L06/form-05.gif)
 
 TODO
 
