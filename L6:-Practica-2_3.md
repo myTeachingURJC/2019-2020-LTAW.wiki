@@ -14,6 +14,7 @@
   * [Vista del pedido](#vista-del-pedido)   
   * [Formulario plantilla](#formulario-plantilla)
   * [Vista de recepción de datos](#vista-de-recepci%C3%B3n-de-datos)  
+  * []()
 * TODO
 * [Actividades NO guiadas](#actividades-no-guiadas)  
 * [Autores](#autores)
@@ -165,8 +166,25 @@ En esta **animación** se muestra el proceso. Si volvemos hacia atrás y **cambi
 
 ![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L06/form-05.gif)
 
-TODO
+### Seguridad
 
+La **vista recepcion1** recibe los datos del usuario, por lo que **NO** es una vista normal. De hecho, si nos intentamos conectar directamente desde el navegador nos saldrá un **mensaje de error**
+
+![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L06/form-06.png)
+
+A esta vista sólo podemos acceder atraváes del **atributo action** que hemos colocado en el formulario
+
+Para evitar [ataques CRSF](https://es.wikipedia.org/wiki/Cross-site_request_forgery) y que no nos inyecten datos no deseado en el servidor, en la **plantilla del formulario** hay que incluir siempre esta **instrucción**:
+
+```
+{% csrf_token %}
+```
+
+Esto genera un **token** y sólo permite recibir datos de aquellos clients que tengan ese token
+
+## Actividades NO guiadas
+
+Ya tenemos todos los ingredientes para terminar la práctica 2. ¡¡A por ello!!
 
 # Autores
 
