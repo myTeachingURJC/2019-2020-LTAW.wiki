@@ -44,7 +44,7 @@ Como es un ejemplo muy sencillo, en la plantilla no vamos a incluir **ninguna va
 
 En el fichero **mi_tienda/urls.py** añadimos esta nueva vista, para que llame a la función **formulario1()**
 
-```
+```python3
 from django.urls import path
 
 # -- Importar todas las vistas de mi_tienda
