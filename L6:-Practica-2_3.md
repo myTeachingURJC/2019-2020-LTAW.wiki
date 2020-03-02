@@ -183,7 +183,12 @@ Esto genera un **token** y sólo permite recibir datos de aquellos clients que t
 
 ## Actividades NO guiadas
 
-Ya tenemos todos los ingredientes para terminar la práctica 2. ¡¡A por ello!!
+Ya tenemos todos los ingredientes para terminar la práctica 2. 
+
+* Repasa la especificación de la práctica y continúa implementando lo que te falta
+* Para implementar el **formulario de pedido tendraś que modificar el **modelo de datos** para añadir una nueva clase que sea **Pedido**, que contenga al menos dos campos: El nombre de la **persona** que hace el pedido y el nombre del **artículo solicitudo**. En una aplicación real habría más información: dirección de envío, forma de pago, etc... En esta práctica, basta con implementar al menos esos dos campos, y que se **inserten** en la **base de datos**
+
+¡¡A por ello!!
 
 # Autores
 
