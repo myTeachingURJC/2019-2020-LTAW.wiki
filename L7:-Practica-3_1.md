@@ -40,7 +40,7 @@ Las cookies son **cadenas de texto** compuestas por caracteres **ASCII imprimibl
 
 Para **establecer** el valor de una Cookie hay que usar el **encabezado Set-Cookie** en el mensaje de respuesta del servidor. Desde **node.js** lo hacemos usando el **método setHeader** de la biblioteca **http**
 
-#### Ejemplo 1: Estableciendo una cokie. Leyendo su valor
+### Ejemplo 1: Estableciendo una cokie. Leyendo su valor
 
 Este es un **ejemplo** completo para **comprobar** el funcionamiento. Cópialo en el fichero **cookie-1.js**. Lo iremos probando y explicando su funcionamiento
 
