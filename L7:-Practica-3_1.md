@@ -459,14 +459,6 @@ Con los **ejemplos** que hemos visto en **esta sesión** ya puedes hacer las dos
 
 * Implementa el **formulario de compra**. Al acceder a la página, el servidor sabrá los productos que se quieren comprar porque tiene acceso al carrito. Al enviar los datos del formulario el servidor generará una página indicando todo lo que se ha comprado y confirando los datos recibidos
 
-## Introducción
-
-TODO
-
-## Actividades NO guiadas
-
-TODO
-
 # Autores
 
 * [Jose María Cañas](https://gsyc.urjc.es/jmplaza/)
