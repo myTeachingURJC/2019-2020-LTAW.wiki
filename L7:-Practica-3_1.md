@@ -5,7 +5,10 @@
 * **Tiempo**: 2h
 * **Fecha**: Lunes, 09 de Marzo de 2020
 * **Objetivos de la sesión**: 
-  * TODO
+  * Explicar el enunciado de la práctica 3
+  * Aprender a usar las cookies en node.js
+  * Aprender a crear formularios en html
+  * Recibir la información en nuestro servidor node.js
 
 ## Contenido 
 
