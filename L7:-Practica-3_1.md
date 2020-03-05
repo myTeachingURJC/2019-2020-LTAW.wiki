@@ -41,6 +41,22 @@ Las cookies son **cadenas de texto** compuestas por caracteres **ASCII imprimibl
 
 Para **establecer** el valor de una Cookie hay que usar el **encabezado Set-Cookie** en el mensaje de respuesta del servidor. Desde **node.js** lo hacemos usando el **método setHeader** de la biblioteca **http**
 
+### Borrando las cookies de Localhost
+
+Vamos a asegurarnos primero que tenemos **borradas** todas **las cokies** provenientes de nuestro servidor de pruebas en **localhost**. Desde el navegador accedermos a **Localhost** y nos vamos a la opción **Webdeveloper/Storage Inspector**
+
+![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L07/Portada/cookies-01.png)
+
+Como no hay ningún servidor en Localhost, aparece un mensaje de que la página no exite. No importa. En el panel de la derecha pinchamos en **Cookies** y seleccionamos **http://localhost**. En la parte inferior vemos que hay una **cookie definida**: **csrftoken**: Es el **token de seguridad** que nos envió Django cuando hicimos la prueba con el formulario
+
+Nos situamos encima y pulsamos el **botón derecho** del ratón. Elegimos la opción **Delete All from localhost** para **borrar** todas las cookies que tengamos de prueba
+
+![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L07/cookie-02.png)
+
+Una vez borradas, veremos el mensaje: **No data present for selected host**
+
+![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L07/cookies-03.png)
+
 ### Ejemplo 1: Estableciendo una cokie. Leyendo su valor
 
 Este es un **ejemplo** completo para **comprobar** el funcionamiento. Cópialo en el fichero **cookie-1.js**. Lo iremos probando y explicando su funcionamiento
@@ -108,14 +124,7 @@ http.createServer((req, res) => {
 }).listen(PORT);
 ```
 
-Lazamos este **servidor**
-
-```
-$ node cookie-1.js 
-Arrancando servidor en puerto 8080
-```
-
-Accedemos a la página principal desde el **navegador**: **http://localhost:8000**
+Lazamos el **servidor** y accedemos a la **página principal** desde el **navegador**: **http://localhost:8000**
 
 En la **consola** donde hemos lanzado el servidor veremos:
 
