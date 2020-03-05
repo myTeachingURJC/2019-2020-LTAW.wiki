@@ -127,7 +127,7 @@ http.createServer((req, res) => {
 
 Lazamos el **servidor** y accedemos a la **página principal** desde el **navegador**: **http://localhost:8000**
 
-En la **consola** Linux donde hemos lanzado el servidor veremos:
+En la **consola Linux** donde hemos lanzado el servidor veremos:
 
 ```
 $ node cookie-1.js 
