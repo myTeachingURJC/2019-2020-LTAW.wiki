@@ -60,7 +60,7 @@ Una vez borradas, veremos el mensaje: **No data present for selected host**
 
 ### Ejemplo 1: Estableciendo una cokie. Leyendo su valor
 
-Este es un **ejemplo** completo para **comprobar** el funcionamiento. Cópialo en el fichero **cookie-1.js**. Lo iremos probando y explicando su funcionamiento
+Este es un **ejemplo** completo para **comprobar** el **funcionamiento de las cookies**. Cópialo en el fichero **cookie-1.js**. Lo probaremos y lo analizaremos
 
 ```javascript
 var http = require('http');
@@ -127,11 +127,12 @@ http.createServer((req, res) => {
 
 Lazamos el **servidor** y accedemos a la **página principal** desde el **navegador**: **http://localhost:8000**
 
-En la **consola** donde hemos lanzado el servidor veremos:
+En la **consola** Linux donde hemos lanzado el servidor veremos:
 
 ```
 $ node cookie-1.js 
-Arrancando servidor en puerto 8080
+Servidor LISTO!
+Escuchando en puerto: 8080
 Petición: /
 Cookie: undefined
 ```
