@@ -16,7 +16,8 @@
 * [Manejando Cookies](#manejando-cookies)  
   * [Borrando las cookies de Localhost](#borrando-las-cookies-de-localhost)
   * [Ejemplo 1: Estableciendo una cokie. Leyendo su valor](#ejemplo-1-estableciendo-una-cokie-leyendo-su-valor)
-  * TODO
+* [Formularios](#formularios)
+* TODO
 * [Actividades NO guiadas](#actividades-no-guiadas)
 * [Autores](#autores)
 * [Licencia](#licencia)
@@ -251,7 +252,7 @@ Si nos vamos a **web developer/Storage** veremos que en **localhost** está defi
 
 Para hacer más pruebas podemos **borrar** desde ese mismo panel las cookies, o incluso podemos **añadir manualmente** las que queramos
 
-### Formularios
+## Formularios
 
 Los **formularios** contienen **elementos html** para que el usuario **introduzca** datos: campos de texto, campos numéricos, botones de selección, etc. Se puede encontrar mucha información en [este tutorial del w3school](https://www.w3schools.com/html/html_forms.asp)
 
