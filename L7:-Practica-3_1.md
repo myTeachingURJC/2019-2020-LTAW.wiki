@@ -415,13 +415,15 @@ console.log("Escuchando en puerto: " + PUERTO)
 
 ```
 $ node form-1.js 
-Arrancando servidor en puerto 8080
+Servidor LISTO!
+Escuchando en puerto: 8080
 Petición: /
+Petición: /favicon.ico
 ```
 
 Y en el **navegador** veremos la página del formulario:
 
-![](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L07-Practica-3/form-02.png)
+![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L07/form-01.png)
 
 Introducimos un valor (por ejemplo Testing...) y pinchamos en el **botón de Enviar**. El navegador cambiará a URL **http://localhost:8080/myform**. En la consola veremos este mensaje:
 
