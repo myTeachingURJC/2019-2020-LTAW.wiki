@@ -260,7 +260,7 @@ Todos los elementos de entrada del formulario se sitúan entre las etiquetas **\
 
 Con el **método GET** se envía un **mensaje de solicitud estándar**, sin cuerpo, y los valores del formulario se pasan como parámetros en el recurso de acceso (Ej. /solicitud?Nombre=trollface). Con el **método POST** los datos se envían en el **cuerpo del mensaje**. Esto permite que con POST se puedan enviar muchísimos más datos que con GET (incluso ficheros)
 
-#### Formulario hola mundo
+### Formulario hola mundo
 
 Para practicar usaremos un **formulario muy simple**, que sólo tiene un **campo de texto** y un **botón de envío**. El fichero HTML es el siguiente:
 
