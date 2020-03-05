@@ -116,7 +116,6 @@ http.createServer((req, res) => {
       res.statusCode = 404;
   }
 
-
   //-- Generar el mensaje de respuesta
   res.setHeader('Content-Type', 'text/plain')
   res.write(content);
@@ -137,7 +136,15 @@ Petición: /
 Cookie: undefined
 ```
 
-![](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L07-Practica-3/cookie-01.png)
+En el **navegador** vemos la respuesta del servidor: Nos da la bienvenida a la tienda y nos dice que **no sabe** quienes somos y que debemos **ingresar** (login)
+
+![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L07/cookies-05.png)
+
+Activamos la opción **WebDeveloper/Network**. Ahí podemos ver todos **los mensajes del protocolo http** intercambiados con el servidor. Hay dos, el primero para acceder a la **página principal de la tienda**, y el segundo que lo solicita el navegador para obtener el icono de la página y colocarlo en la pestaña (favicon.ico). Esta segunda petición la ignoramos
+
+Al seleccionar el primero nos aparece en la parte inferior todas las **cabeceras** de los mensajes de **solicitud** y **respuesta** del servidor
+
+![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L07/cookies-04.png)
 
 El servidor ha recibido una **petición** del recurso "/", y **no** se ha recibido ninguna cookie, por lo que el servidor **no sabe** quién es el usuario que ha realizado la petición
 
@@ -147,15 +154,15 @@ Primero se obiene el **recurso** pedido, que se encuentra en **q.pathname**
 
 ```javascript
 //-- Mostrar en la consola el recurso al que se accede
-  var q = url.parse(req.url, true);
+  const q = url.parse(req.url, true);
   console.log("Petición: " + q.pathname)
 ```
 
 Luego se obtienen las **cookies enviadas por el navegador**, que están en el objeto **req.headers.cookie**
 
-```javascript
+```js
 //-- Leer las cookies
-  var cookie = req.headers.cookie;
+  const cookie = req.headers.cookie;
   console.log("Cookie: " + cookie)
 ```
 
@@ -168,7 +175,7 @@ Como el navegador **no tiene** ninguna cookie todavía, en la consola vemos **un
 
       //-- No hay ninguna cookie
       if (!cookie) {
-        content += "\nNo te conozco... Regístrate!\n"
+        content += "\nNo te conozco... Registrate!\n"
         content += "Accede a /login"
 
       //-- Hay definida una Cookie.
@@ -180,15 +187,16 @@ Como el navegador **no tiene** ninguna cookie todavía, en la consola vemos **un
       break;
 ```
 
-Como **no** hay cookie definidas, el **mensaje de respuest**a generado es: "No te conozco... Regístrate. Accede a /login". Nos indica que accedamos al recurso **/login** para proceder al registro. Lo suyo sería haber enviado una paǵina html como un link, pero para que el ejemplo ocupe poco se han utilizamo **mensajes de texto** y hay que introducir los recursos a mano
+Como **no** hay cookie definidas, el **mensaje de respuesta** generado es: "No te conozco... Regístrate. Accede a /login". Nos indica que accedamos al recurso **/login** para proceder al registro. Lo suyo sería haber enviado una paǵina html como un link, pero para que el ejemplo ocupe poco se han utilizamo **mensajes de texto** y hay que introducir los recursos a mano
 
-Ahora accedemos a **http://localhost/8080:/login** desde el **navegador**
+Ahora accedemos a **http://localhost:8080/login** desde el **navegador**
 
 En la consola veremos un nuevo mensaje indicando que **hemos accedido a /login**, y el navegador no ha enviado **ninguna cokie** todavía
 
 ```
 $ node cookie-1.js 
-Arrancando servidor en puerto 8080
+Servidor LISTO!
+Escuchando en puerto: 8080
 Petición: /
 Cookie: undefined
 Petición: /login
@@ -197,54 +205,51 @@ Cookie: undefined
 
 En el **navegador** nos aparecerá lo siguiente:
 
-![](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L07-Practica-3/cookie-02.png)
+![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L07/cookies-06.png)
+
+Vemos que hay una **cabecera nueva** en el mensaje de respuesta del Servidor: **SetCookie**. El servidor nos está enviando la cookie "user=obijuan"
 
 Al acceder a este recurso, el **servidor** ha ejecutado el siguiente **código**:
 
 ```javascript
-//-- Pagina de acceso
+    //-- Pagina de acceso
     case "/login":
       content = "Registrado! Cookie enviada al navegador!"
 
       //-- ESTABLECER LA COOKIE!!
       res.setHeader('Set-Cookie', 'user=obijuan')
-      break
+      break   
 ```
 
-Ahora se crea la cookie **user** con el valor **obijuan**, que se envía al navegador en el mensaje de respuesta
+Con este código se crea la cookie **user** con el valor **obijuan**, que se envía al navegador en el **mensaje de respuesta**
 
 Si ahora accedemos de nuevo a la **página principal**, el navegador enviará en el **mensaje de solitud** la **cookie** recibida (a partir de ahora la enviará en **TODAS** las solicitudes). El servidor detecta la cookie y envía un mensaje diferente. En este caso envía **un mensaje personalizado**
 
-![](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L07-Practica-3/cookie-03.png)
+![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L07/cookies-07.png)
 
 Y en la **consola** veremos este nuevo mensaje:
 
 ```
 $ node cookie-1.js 
-Arrancando servidor en puerto 8080
+Servidor LISTO!
+Escuchando en puerto: 8080
 Petición: /
 Cookie: undefined
 Petición: /login
 Cookie: undefined
 Petición: /
 Cookie: user=obijuan
+Petición: /favicon.ico
+Cookie: user=obijuan
 ``` 
 
-Desde el **navegador** podemos **ver las cookies** que se envían en el **mensaje de solicitud**. Para ello nos vamos la opción **web developer/network**. Recargamos la página para generar una **nueva petición** y pinchamos en la **primera petición**. Veremos lo siguiente:
+Vemos cómo el **mensaje de solicitud** del navegador incorpora en cookie que le había dado previamente el servidor: **user=obijuan**
 
-![](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L07-Practica-3/cookie-04.png)
+Si nos vamos a **web developer/Storage** veremos que en **localhost** está definida la nueva cookie:
 
-En la parte inferior vemos la cookie:  **user=obijuan**
+![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L07/cookies-08.png)
 
-Podemos ver todas las cookies de ese dominio accediendo a **web developer/Storage**:
-
-![](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L07-Practica-3/cookie-05.png)
-
-Vemos que esta cookie expira al terminar la sesión con el navegador. Si cerramos el navegador y lo volvemos a abrir, esta cookie la habremos perdido
-
-![](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L07-Practica-3/cookie-06.png)
-
-Para hacer pruebas, también podemos **borrar las cookies** desde **preferences/privacy & security/Cookies and Site Data/Manage data**. Ahí buscamos **localhost**. Lo seleccionamos y pinchamos en **remove selected**
+Para hacer más pruebas podemos **borrar** desde ese mismo panel las cookies, o incluso podemos **añadir manualmente** las que queramos
 
 ### Formularios
 
