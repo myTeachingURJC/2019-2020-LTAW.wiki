@@ -31,7 +31,7 @@ El objetivo de la práctica es familiarizarse con tres formas de **interacción*
 
 Se implementará en **Node.js**, partiendo del código de la **práctica 1**
 
-### Manejando cookies
+## Manejando cookies
 
 Las [Cookies](https://en.wikipedia.org/wiki/HTTP_cookie) son datos que envían los **servidores web** y que se almacenan en el **navegador**. De esta forma el servidor puede recordar a un usuario que se haya conectado previamente y retomar su sesión
 
