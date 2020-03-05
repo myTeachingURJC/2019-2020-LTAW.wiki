@@ -1,4 +1,4 @@
-![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L04/Portada/Portada.png)
+![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L07/Portada/Portada.png)
 
 # Sesión Laboratorio 7: Práctica 3-1
 
