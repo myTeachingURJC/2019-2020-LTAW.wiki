@@ -291,26 +291,28 @@ Las entradas se crean mediante la etiqueta **\<input\>**. Con el **atributo type
 
 En el caso del **botón de enviar**, el **atributo value** determina el **texto** que aparecerá sobre el botón
 
-#### Ejemplo 2: Recibiendo datos en el servidor
+### Ejemplo 2: Recibiendo datos en el servidor
 
 Usaremos el **formulario Hola mundo** para enviar una **cadena de texto** al **servidor**. El servidor leerá el texto recibido y generará un **mensaje de respuesta** con la cadena recibida (sin procesar). Simplemente para ver cómo los datos han viajado del cliente al servidor, y de vuelta al cliente
 
 En vez de leer el formulario del fichero .html, lo incluimos directamente en una variable en node (por simplicidad del ejemplo). El ejemplo en node.js es este:
 
-```javascript
-var http = require('http');
-var url = require('url');
+```js
+//-- Puerto donde recibir las peticiones
+const PUERTO = 8080;
 
-const PORT = 8080
+//-- Modulos a usar
+const http = require('http');
+const url = require('url');
 
-console.log("Arrancando servidor en puerto " + PORT)
 
-//-- Configurar y lanzar el servidor. Por cada peticion recibida
-//-- se imprime un mensaje en la consola
-http.createServer((req, res) => {
+//-- Funcion para atender a una Peticion
+//-- req: Mensaje de solicitud
+//-- res: Mensaje de respuesta
+function peticion(req, res) {
 
   //-- Mostrar en la consola el recurso al que se accede
-  var q = url.parse(req.url, true);
+  const q = url.parse(req.url, true);
   console.log("Petición: " + q.pathname)
 
   //-- Segun el recurso al que se accede
@@ -318,8 +320,6 @@ http.createServer((req, res) => {
 
     //-- Pagina principal
     case "/":
-      content = "Bienvenido a mi tienda "
-
       content = `
         <!DOCTYPE html>
         <html lang="es">
@@ -331,60 +331,59 @@ http.createServer((req, res) => {
             <form action="/myform" method="post">
               Nombre:
               <input type="text" name="Nombre"/> <br />
-              <input type="submit"/>
+              <input type="submit" value="Enviar"/>
             </form>
           </body>
         </html>
       `
-
       res.statusCode = 200;
       break;
 
-    //-- Pagina de acceso
-    case "/myform":
+      //-- Pagina de acceso
+      case "/myform":
 
-      if (req.method === 'POST') {
-        // Handle post info...
+        if (req.method === 'POST') {
+          // Handle post info...
 
-        var content = `
-        <!DOCTYPE html>
-        <html lang="es">
-          <head>
-            <meta charset="utf-8">
-            <title>FORM 1</title>
-          </head>
-          <body>
-            <p>Recibido: `
+          var content = `
+          <!DOCTYPE html>
+          <html lang="es">
+            <head>
+              <meta charset="utf-8">
+              <title>FORM 1</title>
+            </head>
+            <body>
+              <p>Recibido: `
 
-        req.on('data', chunk => {
-            //-- Leer los datos (convertir el buffer a cadena)
-            data = chunk.toString();
+          req.on('data', chunk => {
+              //-- Leer los datos (convertir el buffer a cadena)
+              data = chunk.toString();
 
-            //-- Añadir los datos a la respuesta
-            content += data;
+              //-- Añadir los datos a la respuesta
+              content += data;
 
-            //-- Fin del mensaje. Enlace al formulario
-            content += `
-                </p>
-                <a href="/">[Formulario]</a>
-              </body>
-            </html>
-            `
-            //-- Mostrar los datos en la consola del servidor
-            console.log("Datos recibidos: " + data)
-            res.statusCode = 200;
-         });
+              //-- Fin del mensaje. Enlace al formulario
+              content += `
+                  </p>
+                  <a href="/">[Formulario]</a>
+                </body>
+              </html>
+              `
+              //-- Mostrar los datos en la consola del servidor
+              console.log("Datos recibidos: " + data)
+              res.statusCode = 200;
+           });
 
-         req.on('end', ()=> {
-           //-- Generar el mensaje de respuesta
-           res.setHeader('Content-Type', 'text/html')
-           res.write(content);
-           res.end();
-         })
-         return
-      }
+           req.on('end', ()=> {
+             //-- Generar el mensaje de respuesta
+             res.setHeader('Content-Type', 'text/html')
+             res.write(content);
+             res.end();
+           })
+           return
+        }
 
-      break
+        break
 
     //-- Se intenta acceder a un recurso que no existe
     default:
@@ -397,7 +396,19 @@ http.createServer((req, res) => {
   res.write(content);
   res.end();
 
-}).listen(PORT);
+}
+
+//-- Inicializar el servidor
+//-- Cada vez que recibe una petición
+//-- invoca a la funcion peticion para atenderla
+const server = http.createServer(peticion)
+
+//-- Configurar el servidor para escuchar en el
+//-- puerto establecido
+server.listen(PUERTO);
+
+console.log("Servidor LISTO!")
+console.log("Escuchando en puerto: " + PUERTO)
 ```
 
 **Arrancamos** el servidor y lanzamos la **petición** de la página principal. En la **consola** nos aparecerá lo siguiente:
