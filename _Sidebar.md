@@ -14,7 +14,7 @@
 [L5: P2-2: Mod. datos](https://github.com/myTeachingURJC/2019-2020-LTAW/wiki/L5:-Practica-2_2)  
 [L6: P2-3: Formularios](https://github.com/myTeachingURJC/2019-2020-LTAW/wiki/L6:-Practica-2_3)  
 
-## Práctica 3: Interacción Cliente-Servidor
+## P3: Interacción Cliente-Servidor
 
 [L7: P3-1: Cookies y form.](https://github.com/myTeachingURJC/2019-2020-LTAW/wiki/L7:-Practica-3_1)
 L8: Práctica 3-2  
