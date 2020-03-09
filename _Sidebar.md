@@ -16,7 +16,7 @@
 
 ## P3: Interacción Cliente-Servidor
 
-[L7: P3-1: Cookies y form.](https://github.com/myTeachingURJC/2019-2020-LTAW/wiki/L7:-Practica-3_1)
+[L7: P3-1: Cookies y form.](https://github.com/myTeachingURJC/2019-2020-LTAW/wiki/L7:-Practica-3_1)  
 L8: Práctica 3-2  
 
 ## Práctica 4: Websockets
