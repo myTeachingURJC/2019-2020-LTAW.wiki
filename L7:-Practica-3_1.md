@@ -29,7 +29,7 @@
 
 El objetivo de la práctica es familiarizarse con tres formas de **interacción** entre un cliente y un servidor: **Formularios**, **cookies** y **peticiones AJAX**. Con ellos implementaremos tres nuevas características a nuestro servidor web tienda de la práctica 1: **Formulario** de compra, **carrito** de la compra y búsqueda con **autocompletado**
 
-* **Carrito de la compra**: Para tener carrito de la compra, el usuario deberá registrarse primero en la tienda. Para ello pinchará en el **enlace en ingresar** y el servidor creará una cookie con un identificador de usuario creado al azar. En cada producto habrá un botón de añadir al carrito, que hará que el servidor añada el producto a otra cookie. Al apretar el botón de comprar, el servidor leerá los productos a comprar de la cookie, y los mostrará como respuesta
+* **Carrito de la compra**: Para tener carrito de la compra, el usuario deberá registrarse primero en la tienda. Para ello pinchará en el **enlace en ingresar** y el servidor creará una cookie con un identificador de usuario conocido (En una tienda real sería un valor generado aleatoriamente). En cada producto habrá un botón de añadir al carrito, que hará que el servidor añada el producto a otra cookie. Al apretar el botón de comprar, el servidor leerá los productos a comprar de la cookie, y los mostrará como respuesta
 
 * **Formulario de compra**: Al pinchar en el enlace de comprar, además de lo anterior, el servidor enviará un formulario donde el usuario deberá rellenar los datos para formalizar la compra: **Nombre**, **Apellidos**, **Correo Electrónico** y **Método de pago** (paypal, tarjeta de crédito, transferencia bancaria). El servidor recibe esta información y debe crear una **página de respuesta**, mostrando los datos recibidos
 
@@ -503,7 +503,7 @@ Mediante **req.on('end', ...)** generamos el mensaje de respuesta, una vez que s
 
 Con los **ejemplos** que hemos visto en **esta sesión** ya puedes hacer las dos primeras partes de la práctica: El **carrito de la compra** y el **formulario de compra**
 
-* Comienza haciendo un **sistema de registro**: El usuario debe pinchar en un enlace para acceder. Esto se podría hacer también con formularios (enviando el login y password). Sin embargo lo haremos como en el ejemplo 1: Simplemente generando una cookie aleatoria, para simplificar
+* Comienza haciendo un **sistema de registro**: El usuario debe pinchar en un enlace para acceder. Esto se podría hacer también con formularios (enviando el login y password). Sin embargo lo haremos como en el ejemplo 1: Simplemente generando una cookie con nombre conocido, para simplificar
 
 * Implementa el **carrito de la compra**. Cada vez que se pulse el botón de añadir un producto al carrito, se generará una cookie en la que se añade el producto
 
