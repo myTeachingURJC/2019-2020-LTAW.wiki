@@ -19,7 +19,6 @@
 * [Formularios](#formularios)
   * [Formulario Hola Mundo](#formulario-hola-mundo)  
   * [Ejemplo 2: Recibiendo datos en el servidor](#ejemplo-2-recibiendo-datos-en-el-servidor)
-* TODO
 * [Actividades NO guiadas](#actividades-no-guiadas)
 * [Autores](#autores)
 * [Licencia](#licencia)
