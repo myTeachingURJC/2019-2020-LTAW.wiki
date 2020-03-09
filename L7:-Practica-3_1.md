@@ -43,7 +43,7 @@ Las [Cookies](https://en.wikipedia.org/wiki/HTTP_cookie) son datos que envían l
 
 Las cookies son **cadenas de texto** compuestas por caracteres **ASCII imprimibles**, de la forma: **nombre=valor**. Ni el nombre ni el valor pueden contener **espacios** ni los caracteres **coma** (,) ni **punto y coma** (;). El carácter ; se usa para separar pares. Así por ejemplo, podemos tener una cookie como la siguiente: "**nombre1=valor1; nombre2=valor2**"
 
-Para **establecer** el valor de una Cookie hay que usar el **encabezado Set-Cookie** en el mensaje de respuesta del servidor. Desde **node.js** lo hacemos usando el **método setHeader** de la biblioteca **http**
+Para **establecer** el valor de una Cookie hay que usar el **encabezado Set-Cookie** en el **mensaje de respuesta** del servidor. Desde **node.js** lo hacemos usando el **método setHeader** de la biblioteca **http**
 
 ### Borrando las cookies de Localhost
 
