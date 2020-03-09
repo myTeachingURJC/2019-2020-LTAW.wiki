@@ -66,23 +66,25 @@ Una vez borradas, veremos el mensaje: **No data present for selected host**
 Este es un **ejemplo** completo para **comprobar** el **funcionamiento de las cookies**. Cópialo en el fichero **cookie-1.js**. Lo probaremos y lo analizaremos
 
 ```javascript
-var http = require('http');
-var url = require('url');
+//-- Puerto donde recibir las peticiones
+const PUERTO = 8080;
 
-const PORT = 8080
+//-- Modulos a usar
+const http = require('http');
+const url = require('url');
 
-console.log("Arrancando servidor en puerto " + PORT)
 
-//-- Configurar y lanzar el servidor. Por cada peticion recibida
-//-- se imprime un mensaje en la consola
-http.createServer((req, res) => {
+//-- Funcion para atender a una Peticion
+//-- req: Mensaje de solicitud
+//-- res: Mensaje de respuesta
+function peticion(req, res) {
 
   //-- Mostrar en la consola el recurso al que se accede
-  var q = url.parse(req.url, true);
+  const q = url.parse(req.url, true);
   console.log("Petición: " + q.pathname)
 
   //-- Leer las cookies
-  var cookie = req.headers.cookie;
+  const cookie = req.headers.cookie;
   console.log("Cookie: " + cookie)
 
   //-- Segun el recurso al que se accede
@@ -124,7 +126,19 @@ http.createServer((req, res) => {
   res.write(content);
   res.end();
 
-}).listen(PORT);
+}
+
+//-- Inicializar el servidor
+//-- Cada vez que recibe una petición
+//-- invoca a la funcion peticion para atenderla
+const server = http.createServer(peticion)
+
+//-- Configurar el servidor para escuchar en el
+//-- puerto establecido
+server.listen(PUERTO);
+
+console.log("Servidor LISTO!")
+console.log("Escuchando en puerto: " + PUERTO)
 ```
 
 Lazamos el **servidor** y accedemos a la **página principal** desde el **navegador**: **http://localhost:8000**
