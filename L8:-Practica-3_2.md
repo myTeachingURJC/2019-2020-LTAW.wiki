@@ -141,7 +141,7 @@ El **Firefox** por defecto cuando recibe un fichero JSON cambia la vista y nos p
 
 En esta **animación** lo vemos en funcionamiento. En la **consola** en la parte inferior podemos ver las **trazas del servidor**
 
-![](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L08-Practica-3/ajax-03.gif)
+![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L08/ajax-03.gif)
 
 ### Ejemplo 2: Mi primera petición AJAX
 
