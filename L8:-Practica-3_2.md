@@ -14,6 +14,7 @@
 * [Peticiones AJAX](#peticiones-ajax)  
   * [Ejemplo 1: Servidor JSON](#ejemplo-1-servidor-json)  
   * [Ejemplo 2: Mi primera petición AJAX](#ejemplo-2-mi-primera-petici%C3%B3n-ajax)  
+    * [El servidor: servidor-json2](#el-servidor-servidor-json2)  
 * TODO
 * [Actividades NO guiadas](#actividades-no-guiadas)
 * [Autores](#autores)
