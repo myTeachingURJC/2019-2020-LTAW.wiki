@@ -380,7 +380,7 @@ En este servidor NO hacemos nada con los parámetros, simplemente los **mostramo
 
 Al **probar** el nuevo servidor obtendremos esto:
 
-![](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L08-Practica-3/ajax-06.png)
+![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L08/ajax-07.png)
 
 En la **consola** nos aparecerá:
 
@@ -392,8 +392,6 @@ Parametros: hola y wei
 ## Actividades NO guiadas
 
 * Continuar con la práctica 3. Esta es la última semana dedicada a la práctica 3
-
-* TODO
 
 # Autores
 
