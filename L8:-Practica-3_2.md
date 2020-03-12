@@ -336,11 +336,13 @@ Escuchando en puerto: 8080
 
 Ahora desde el **navegador** nos conectamos a la **página principal**
 
-![](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L08-Practica-3/ajax-04.png)
+![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L08/ajax-04.png)
 
-Si abrimos la **consola de javascript** podremos ver la **traza "Hola"** y comprobar que nuestro cliente javascript se está ejecutando. Ahora apretamos el botón de **Ver productos** y nos aparece la información en la parte inferior
+Vemos cómo primero se solicitua la **página principal** (/) y luego el **navegador**, automáticamente, solicita el **fichero client-2.js**
 
-![](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L08-Practica-3/ajax-05.png)
+Si abrimos la **consola de javascript** podremos ver la **traza "Hola"** y comprobar que **nuestro cliente javascript** se está ejecutando. Ahora apretamos el botón de **Ver productos** y nos aparece la información en la parte inferior
+
+![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L08/ajax-05.png)
 
 En esta **animación** se muestra el proceso
 
