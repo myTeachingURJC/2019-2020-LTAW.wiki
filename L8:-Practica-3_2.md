@@ -157,29 +157,29 @@ Este es el **servidor** de prueba. Es muy básico y limitado, sólo lo usaremos 
 * **Programa cliente**: client-2.js
 * **Recurso /myquery**: devuelve los datos en JSON
 
-```javascript
-var http = require('http');
-var url = require('url');
-var fs = require('fs');
+```js
+//-- Modulos utilizados
+const http = require('http');
+const url = require('url');
+const fs = require('fs');
 
-const PORT = 8080
+//-- Puerto donde recibir las peticiones
+const PUERTO = 8080;
 
-console.log("Arrancando servidor en puerto " + PORT)
-
-//-- Configurar y lanzar el servidor. Por cada peticion recibida
-//-- se imprime un mensaje en la consola
-http.createServer((req, res) => {
-
+//-- Funcion para atender a una Peticion
+//-- req: Mensaje de solicitud
+//-- res: Mensaje de respuesta
+function peticion(req, res) {
   //-- Mostrar en la consola el recurso al que se accede
-  var q = url.parse(req.url, true);
-  console.log("Petición: " + q.pathname)
+  const q = url.parse(req.url, true);
+  console.log("Petición: " + q.pathname);
 
   //-- Segun el recurso al que se accede
   switch (q.pathname) {
 
     //-- Pagina principal
     case "/":
-      fs.readFile("./index.html", function(err, data) {
+      fs.readFile("./index.html", (err, data) => {
         //-- Generar el mensaje de respuesta
         res.writeHead(200, {'Content-Type': 'text/html'});
         res.write(data);
@@ -190,7 +190,7 @@ http.createServer((req, res) => {
 
     //-- Fichero js cliente
     case "/client-2.js":
-      fs.readFile("./client-2.js", function(err, data) {
+      fs.readFile("./client-2.js", (err, data) => {
         //-- Generar el mensaje de respuesta
         res.writeHead(200, {'Content-Type': 'application/javascript'});
         res.write(data);
@@ -198,6 +198,7 @@ http.createServer((req, res) => {
         return
       });
       break;
+
 
     //-- Acceso al recurso JSON
     case "/myquery":
@@ -228,7 +229,19 @@ http.createServer((req, res) => {
       res.end();
   }
 
-}).listen(PORT);
+}
+
+//-- Inicializar el servidor
+//-- Cada vez que recibe una petición
+//-- invoca a la funcion peticion para atenderla
+const server = http.createServer(peticion)
+
+//-- Configurar el servidor para escuchar en el
+//-- puerto establecido
+server.listen(PUERTO);
+
+console.log("Servidor LISTO!")
+console.log("Escuchando en puerto: " + PUERTO)
 ```
 
 #### Fichero HTML: index.html
@@ -243,9 +256,9 @@ Se incluye un **botón** identificado como **"ver"** y un párrafo vacio para mo
   <head>
     <meta charset="utf-8">
     <title>AJAX test</title>
-    <script src="client-2.js"></script>
+    <script src="client-2.js" defer></script>
   </head>
-  <body onload="main();">
+  <body>
     <p>Bienvenido a mi tienda</p>
     <p>Prueba de petición AJAX</p>
     <input type="button" id="ver" value="Ver productos"/>
@@ -256,62 +269,58 @@ Se incluye un **botón** identificado como **"ver"** y un párrafo vacio para mo
 
 #### Cliente javascript: client-2.js
 
-Este es el **cliente** que corre en el **navegador**. Una vez que se ha cargado la página, se invoca a la función **main()**. Lo primero que se hace es imprimir la traza "Hola" en la consola para comprobar que está funcionando bien
+Este es el **cliente** que corre en el **navegador**. Lo primero que se hace es imprimir la traza "Hola" en la consola para comprobar que está funcionando bien
 
-Cuando se aprieta el **botón de VER** se lanza la **petición AJAX** para obtener el objeto JSON con los productos. Se recorren todos los productos recibidos y se **añaden** al párrafo identificado como **"resultado"**, por lo que nos aparecen renderizados en la pantalla del navegador
+Cuando se aprieta el **botón de VER** se lanza la **petición AJAX** para obtener el objeto JSON con los productos. Se recorren todos los productos recibidos y se **añaden** al **párrafo** identificado como **"resultado"**, por lo que nos aparecen **renderizados** en la pantalla del navegador
 
 ```javascript
-function main()
-{
-  //-- Traza de prueba
-  console.log("Hola!")
+//-- Traza de prueba
+console.log("Hola!")
 
-  //-- Obtener el botón de VER del DOM
-  var ver = document.getElementById('ver')
+//-- Obtener el botón de VER del DOM
+const ver = document.getElementById('ver')
 
-  //-- Obtener el párrafo del DOM donde mostrar el resultado
-  var resultado = document.getElementById('resultado');
+//-- Obtener el párrafo del DOM donde mostrar el resultado
+const resultado = document.getElementById('resultado');
 
-  //-- Cuando el usuario aprieta el botón de ver los productos
-  ver.onclick = ()=>{
+//-- Cuando el usuario aprieta el botón de ver los productos
+ver.onclick = ()=>{
 
-    //-- Crear objeto para hacer peticiones AJAX
-    m = new XMLHttpRequest();
+  //-- Crear objeto para hacer peticiones AJAX
+  const m = new XMLHttpRequest();
 
-    //-- Configurar la petición
-    m.open("GET","http://localhost:8080/myquery", true);
+  //-- Configurar la petición
+  m.open("GET","http://localhost:8080/myquery", true);
 
-    //-- Cuando la haya alguna noticia sobre la peticion
-    //-- ejecuta este código
-    m.onreadystatechange=function(){
-       //-- Petición enviada y recibida. Todo OK!
-       if (m.readyState==4 && m.status==200){
+  //-- Cuando la haya alguna noticia sobre la peticion
+  //-- ejecuta este código
+  m.onreadystatechange=function(){
+     //-- Petición enviada y recibida. Todo OK!
+     if (m.readyState==4 && m.status==200){
 
-         //-- La respuesta es un objeto JSON
-         var o = JSON.parse(m.responseText)
+       //-- La respuesta es un objeto JSON
+       let o = JSON.parse(m.responseText)
 
-         //-- Borrar el resultado anterior que hubiese en el párrafo
-         //-- de resultado
-         resultado.innerHTML = "";
+       //-- Borrar el resultado anterior que hubiese en el párrafo
+       //-- de resultado
+       resultado.innerHTML = "";
 
-         //--Recorrer los productos del objeto JSON
-         for (i=0; i < o.productos.length; i++) {
+       //--Recorrer los productos del objeto JSON
+       for (let i=0; i < o.productos.length; i++) {
 
-           //-- Añadir cada producto al párrafo de visualización
-           resultado.innerHTML += o.productos[i];
+         //-- Añadir cada producto al párrafo de visualización
+         resultado.innerHTML += o.productos[i];
 
-           //-- Separamos los productos por ',''
-           if (i<o.productos.length-1) {
-             resultado.innerHTML += ', ';
-           }
+         //-- Separamos los productos por ',''
+         if (i<o.productos.length-1) {
+           resultado.innerHTML += ', ';
          }
        }
      }
+   }
 
-     //-- Enviar la petición!
-     m.send();
-  }
-
+   //-- Enviar la petición!
+   m.send();
 }
 ```
 #### Probándolo todo
