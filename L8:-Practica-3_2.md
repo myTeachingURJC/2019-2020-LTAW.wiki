@@ -369,7 +369,7 @@ En el servidor, al atender al **recurso /myquery** podemos obtener los parámetr
     case "/myquery":
 
       //-- Leer los parámetros recibidos en la peticion
-      var params = q.query;
+      const params = q.query;
 
       //-- No hacemos nada con ellos, simplemente los mostramos en
       //-- la consola
