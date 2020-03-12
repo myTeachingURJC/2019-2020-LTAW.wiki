@@ -124,13 +124,14 @@ console.log("Escuchando en puerto: " + PUERTO)
 La **página pricipal** es un HTML generado al vuelo, con información para humanos, y que incluye un enlace al recurso /myquery para probarlo. **Lanzamos el servidor**:
 
 ```
-$ node server-json-1.js 
-Arrancando servidor en puerto 8080
+$ nodejs server-json-1.js 
+Servidor LISTO!
+Escuchando en puerto: 8080
 ```
 
 Desde el **navegador** accedemos a la **página principal**
 
-![](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L08-Practica-3/ajax-01.png)
+![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L08/ajax-01.png)
 
 El servidor nos devuelve la **página HTML** para humanos. Ahora accedemos al **recurso /myquery** para obtener los **datos**. Esta petición en realidad la reliza el **cliente en javascript**, pero vamos a realizarla nosotros a mano para comprobar que se recibe el **fichero JSON** con los datos
 
