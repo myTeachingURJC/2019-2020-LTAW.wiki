@@ -40,53 +40,60 @@ La única diferencia entre las peticiones de usuario y de datos es que en las se
 Como ejemplo, haremos un **servidor** que tiene dos puntos de acceso: **/** (Página principal, para humanos) y **/myquery** (datos, para aplicaciones).  La parte de los datos se hace exactamente igual que si fuese un archivo HTML. Lo **único** que tenemos que hacer es generar una **cadena** (o leerla de un fichero) con los **datos en formato JSON** y asignar a la cabecera **Content-Type** el valor **application/json**
 
 ```javascript
-//-- Puerto donde recibir las peticiones
-const PUERTO = 8080;
-
-//-- Modulos a usar
+//-- Modulos utilizados
 const http = require('http');
 const url = require('url');
 
+//-- Puerto donde recibir las peticiones
+const PUERTO = 8080;
 
 //-- Funcion para atender a una Peticion
 //-- req: Mensaje de solicitud
 //-- res: Mensaje de respuesta
 function peticion(req, res) {
-
   //-- Mostrar en la consola el recurso al que se accede
   const q = url.parse(req.url, true);
-  console.log("Petición: " + q.pathname)
-
-  //-- Leer las cookies
-  const cookie = req.headers.cookie;
-  console.log("Cookie: " + cookie)
+  console.log("Petición: " + q.pathname);
 
   //-- Segun el recurso al que se accede
   switch (q.pathname) {
 
     //-- Pagina principal
     case "/":
-      content = "Bienvenido a mi tienda "
-
-      //-- No hay ninguna cookie
-      if (!cookie) {
-        content += "\nNo te conozco... Registrate!\n"
-        content += "Accede a /login"
-
-      //-- Hay definida una Cookie.
-      } else {
-        content += "Obijuan"
-      }
+      content = `
+      <!DOCTYPE html>
+      <html lang="en" dir="ltr">
+        <head>
+          <meta charset="utf-8">
+          <title>JSON Test</title>
+        </head>
+        <body>
+          <p>Prueba de acceso a fichero JSON</p>
+          <p>Accede al recurso <a href="myquery">/myquery</a> para
+          recibir un objeto JSON con información</p>
+        </body>
+      </html>`
 
       res.statusCode = 200;
       break;
 
-    //-- Pagina de acceso
-    case "/login":
-      content = "Registrado! Cookie enviada al navegador!"
+    //-- Acceso al recurso JSON
+    case "/myquery":
 
-      //-- ESTABLECER LA COOKIE!!
-      res.setHeader('Set-Cookie', 'user=obijuan')
+      //-- Contenido en formato JSON
+      //-- Es lo que se va a devolver en la petición
+      content = `
+      {
+        "productos": ["FPGA", "RISC-V", "74ls00"]
+      }
+      `
+      //-- Generar el mensaje de respuesta
+      //-- IMPORTANTE! Hay que indicar que se trata de un objeto JSON
+      //-- en la cabecera Content-Type
+      res.setHeader('Content-Type', 'application/json')
+      res.write(content);
+      res.end();
+      return
       break
 
     //-- Se intenta acceder a un recurso que no existe
@@ -96,10 +103,9 @@ function peticion(req, res) {
   }
 
   //-- Generar el mensaje de respuesta
-  res.setHeader('Content-Type', 'text/plain')
+  res.setHeader('Content-Type', 'text/html')
   res.write(content);
   res.end();
-
 }
 
 //-- Inicializar el servidor
