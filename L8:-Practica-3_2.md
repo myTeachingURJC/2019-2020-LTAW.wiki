@@ -11,28 +11,13 @@
 
 ## Contenido 
 
-* [Actividades guiadas](#actividades-guiadas)
-  * [Peticiones AJAX](#peticiones-ajax)
-  * [Ejemplo 1: Servidor json](#ejemplo-1-servidor-json)
-  * [Ejemplo 2: Mi primera petición AJAX](#ejemplo-2-mi-primera-petici%C3%B3n-ajax)
-    * [El servidor: servidor-json2](#el-servidor-servidor-json2)
-    * [Fichero HTML: index.html](#fichero-html-indexhtml)
-    * [Cliente javascript: client-2.js](#cliente-javascript-client-2js)
-    * [Probándolo todo](#prob%C3%A1ndolo-todo)
-  * [Ejemplo 3: Petición AJAX con parámetros](#ejemplo-3-petici%C3%B3n-ajax-con-par%C3%A1metros)
 * TODO
 * [Actividades NO guiadas](#actividades-no-guiadas)
 * [Autores](#autores)
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)
 
-TODO
-
-## Actividades guiadas
-
-Actividades **guiadas** por el profesor. Haremos lo siguiente:
-
-### Peticiones AJAX
+## Peticiones AJAX
 
 [AJAX](https://es.wikipedia.org/wiki/AJAX) es una **técnica de desarrollo web** mediante la cual hacemos que nuestros **programas javascript** del cliente realicen **peticiones de datos** al servidor web
 
