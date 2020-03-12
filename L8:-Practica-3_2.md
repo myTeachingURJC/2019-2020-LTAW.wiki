@@ -248,7 +248,7 @@ console.log("Escuchando en puerto: " + PUERTO)
 
 El **fichero HTML** principal carga el cliente javascript (client-2.js). Cuando se ha terminado de cargar la página completa, se llama a la función **main()** de client-2.js
 
-Se incluye un **botón** identificado como **"ver"** y un párrafo vacio para mostrar el resultado de la petición AJAX, identificado como **"resultado"*
+Se incluye un **botón** identificado como **"ver"** y un párrafo vacio para mostrar el resultado de la petición AJAX, identificado como **"resultado"**
 
 ```html
 <!DOCTYPE html>
