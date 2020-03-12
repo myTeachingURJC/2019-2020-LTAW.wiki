@@ -5,6 +5,7 @@
 * **Tiempo**: 2h
 * **Fecha**: Lunes, 16 de Marzo de 2020
 * **Objetivos de la sesión**: 
+  * Ayudar en la contención del Corona Virus
   * Aprender a hacer peticiones ligeras con AJAX en JSON
   * Continuar con la práctica 3
 
