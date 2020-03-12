@@ -135,7 +135,7 @@ Desde el **navegador** accedemos a la **página principal**
 
 El servidor nos devuelve la **página HTML** para humanos. Ahora accedemos al **recurso /myquery** para obtener los **datos**. Esta petición en realidad la reliza el **cliente en javascript**, pero vamos a realizarla nosotros a mano para comprobar que se recibe el **fichero JSON** con los datos
 
-![](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L08-Practica-3/ajax-02.png)
+![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L08/ajax-02.png)
 
 El **Firefox** por defecto cuando recibe un fichero JSON cambia la vista y nos permite visualizarlo para distinguir mejor su estructura. Si pinchamos en el **botón de SAVE** se nos grabará una copia local del JSON
 
