@@ -346,7 +346,7 @@ Si abrimos la **consola de javascript** podremos ver la **traza "Hola"** y compr
 
 En esta **animación** se muestra el proceso
 
-![](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L08-Practica-3/ajax-07.gif)
+![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L08/ajax-06.gif)
 
 ¡Hemos hecho nuestra **primera petición AJAX**!
 
