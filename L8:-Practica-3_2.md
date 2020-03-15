@@ -427,8 +427,9 @@ Ya tenemos todo listo para **implementar** la última parte de la práctica 3: *
 
 En esta **animación** se muestra la idea de lo que se quiere implementar. En la tienda debe haber una **página para hacer las búsquedas**. En ella habrá una **caja de texto** donde escribir la cadena de búsqueda. Según se vayan escribiendo caracteres, en la parte inferior nos saldrán **los productos** que empiezan por las letras que hemos **introducido**
 
+![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L08/ajax-08.gif)
 
-
+Según se **pulsan teclas**, se realizan **peticiones AJAX** al sevidor y se van **obteniendo los nombres** de los productos que empiezan por la **cadena tecleadas**
 
 
 TODO
