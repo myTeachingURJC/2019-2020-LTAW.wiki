@@ -431,8 +431,16 @@ En esta **animación** se muestra la idea de lo que se quiere implementar. En la
 
 Según se **pulsan teclas**, se realizan **peticiones AJAX** al sevidor y se van **obteniendo los nombres** de los productos que empiezan por la **cadena tecleadas**
 
+Con la información que tienes ya puedes **implementarlo en tu tienda**, sin embargo, tienes que **pensar cómo hacerlo** y **buscar qué métodos** hay disponibles tanto para trabajar con **cadenas** como con los **arrays de javascript**
 
-TODO
+Aquí tienes algunas indicaciones:
+
+* En el **servidor** deberás implementar una **petición AJAX** que acepte como argumento la **cadena de búsqueda**
+* El **servidor** leerá esta cadena de búsqueda y generará un **array nuevo** con los **resultados de esta búsqueda**. Para ello recorre el array de productos y añade los productos que cumplan esa condición, en el nuevo array. Deberás buscar qué métodos hay disponibles para **insertar** en los arrays y encontrar **subcadenas dentro de cadenas**
+* El **servidor** devolverá este nuevo array en **formato JSON** al cliente (claro, es una petición AJAX)
+* El **cliente** deberá incorporar una **caja de texto** (elemento de tipo input) y configurar el **evento** correspondiente para que se ejecute una **función de retrollamada** cada vez que se **introduce un carácter** en esta caja de texto (deberás leer documentación y buscarlo)
+* Desde esta **función de retrollamada** se obtiene **la subcadena de búsqueda** y se hace la **petición AJAX** al servidor
+* El **array recibido** del servidor se muestra en un **párrafo** debajo de la caja de texto
 
 ## Actividades NO guiadas
 
