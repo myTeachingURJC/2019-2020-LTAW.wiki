@@ -17,6 +17,7 @@
     * [El servidor: servidor-json2](#el-servidor-servidor-json2)  
     * [Probándolo todo](#prob%C3%A1ndolo-todo)  
   * [Ejemplo 3: Peticiones AJAX con parámetros](#ejemplo-3-petici%C3%B3n-ajax-con-par%C3%A1metros)  
+* TODO
 * [Actividades NO guiadas](#actividades-no-guiadas)
 * [Autores](#autores)
 * [Licencia](#licencia)
@@ -419,6 +420,10 @@ En la **consola** nos aparecerá:
 Petición: /myquery
 Parametros: hola y wei
 ```
+
+## Búsqueda de productos
+
+TODO
 
 ## Actividades NO guiadas
 
