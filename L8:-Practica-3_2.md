@@ -389,7 +389,9 @@ Por último nos queda por aprender cómo hacer una **petición AJAX** pasando **
     m.open("GET","http://localhost:8080/myquery?param1=hola&param2=wei", true);
 ```
 
-Estamos pasando los parámetros **param1** y **param2**, con los valores **hola** y **wei** respectivamente
+**Los parámetros** se añaden como **parte del recurso**. Al final se añade el **símbolo ?**, que separa el nombre de los parámetros. Cada parámetros es una cadena de la forma **nombre=valor**. Los parámetros se separan mediante el **símbolo &**
+
+En este ejemplo estamos pasando los parámetros **param1** y **param2**, con los valores **hola** y **wei** respectivamente
 
 En el servidor, al atender al **recurso /myquery** podemos obtener los parámetros así:
 
