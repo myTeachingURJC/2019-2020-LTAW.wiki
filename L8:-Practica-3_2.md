@@ -42,6 +42,16 @@ La única diferencia entre las peticiones de usuario y de datos es que en las se
 
 Como ejemplo, haremos un **servidor** que tiene dos puntos de acceso: **/** (Página principal, para humanos) y **/myquery** (datos, para aplicaciones).  La parte de los datos se hace exactamente igual que si fuese un archivo HTML. Lo **único** que tenemos que hacer es generar una **cadena** (o leerla de un fichero) con los **datos en formato JSON** y asignar a la cabecera **Content-Type** el valor **application/json**
 
+Los **productos** de nuestra tienda los almacenamos en un **array**. En una aplicación real estarán en la **base de datos**, y serán objetos con una estructura más compleja. Pero, para este ejemplo supondremos que tenemos los nombres ya disponibles en el **array productos**
+
+```js
+let productos = ["FPGA-1", "RISC-V", "74ls00", "FPGA-2", "74ls01", "AVR", "Arduino-UNO"];
+```
+
+Este es el **javascript** del **servidor** a probar
+
+* Fichero: **server-json-1.js**
+
 ```javascript
 //-- Modulos utilizados
 const http = require('http');
@@ -49,6 +59,13 @@ const url = require('url');
 
 //-- Puerto donde recibir las peticiones
 const PUERTO = 8080;
+
+//-- Array con los productos disponibles en la tienda
+//-- Usamos un array, pero podría ser un objeto genérico
+//-- Por simplicidad lo inicializamos con valores constantes, pero
+//-- en una aplicación real este array se obtendría de la base
+//-- de datos
+let productos = ["FPGA-1", "RISC-V", "74ls00", "FPGA-2", "74ls01", "AVR", "Arduino-UNO"];
 
 //-- Funcion para atender a una Peticion
 //-- req: Mensaje de solicitud
@@ -83,13 +100,10 @@ function peticion(req, res) {
     //-- Acceso al recurso JSON
     case "/myquery":
 
-      //-- Contenido en formato JSON
-      //-- Es lo que se va a devolver en la petición
-      content = `
-      {
-        "productos": ["FPGA", "RISC-V", "74ls00"]
-      }
-      `
+      //-- El array de productos lo pasamos a una cadena de texto,
+      //-- en formato JSON:
+      content = JSON.stringify(productos) + '\n';
+
       //-- Generar el mensaje de respuesta
       //-- IMPORTANTE! Hay que indicar que se trata de un objeto JSON
       //-- en la cabecera Content-Type
