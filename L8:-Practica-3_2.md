@@ -156,6 +156,10 @@ El servidor nos devuelve la **página HTML** para humanos. Ahora accedemos al **
 
 El **Firefox** por defecto cuando recibe un fichero JSON cambia la vista y nos permite visualizarlo para distinguir mejor su estructura. Si pinchamos en el **botón de SAVE** se nos grabará una copia local del JSON
 
+Si pinchamos en la pestaña **RAW Data** veremos la **cadeja JSON** en **crudo**:
+
+![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L08/ajax-02-1.png)
+
 En esta **animación** lo vemos en funcionamiento. En la **consola** en la parte inferior podemos ver las **trazas del servidor**
 
 ![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L08/ajax-03.gif)
