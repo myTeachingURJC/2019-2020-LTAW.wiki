@@ -421,7 +421,15 @@ Petición: /myquery
 Parametros: hola y wei
 ```
 
-## Búsqueda de productos
+## Búsqueda de productos con autocompletado
+
+Ya tenemos todo listo para **implementar** la última parte de la práctica 3: **Búsquedas con autocompletado**. Igual que hemos hecho con las otras partes, la idea es **aprender los mecanismos** usando **ejemplos muy simplificados** (a.k.a cutres)
+
+En esta **animación** se muestra la idea de lo que se quiere implementar. En la tienda debe haber una **página para hacer las búsquedas**. En ella habrá una **caja de texto** donde escribir la cadena de búsqueda. Según se vayan escribiendo caracteres, en la parte inferior nos saldrán **los productos** que empiezan por las letras que hemos **introducido**
+
+
+
+
 
 TODO
 
