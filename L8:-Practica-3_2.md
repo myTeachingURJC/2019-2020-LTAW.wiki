@@ -168,7 +168,9 @@ En resumen, al llamar al invocar el **recurso /myquery**, el servidor nos devuel
 
 ### Ejemplo 2: Mi primera petición AJAX
 
-Para probar nuestra primera **petición AJAX** necesitamos que se ejecute un **cliente javascript en el navegador**. Este cliente se llama desde la **página HTML** principal. Por ello, lo primero es tener un **servidor** capaz de atender la petición de **3 recursos** al menos: la **página principal** HTML (al acceder al recurso /), el **fichero javascript** (que lo pide automáticamente el navegador al leer el HTML) y finalmente los **datos JSON** (recurso /myquery), que los pide la **aplicación cliente**
+El objetivo ahora es conseguir **recibir** ese **array de productos** en un programa javascript que se ejecuta en el **navegador**. Esto lo logramos mediante nuestra primera **petición AJAX**. El array que está en el servidor, queremos que se **transfiera** a un **array en el cliente.**
+
+ El javascript cliente se llama desde la **página HTML** principal, y nos lo envía el servidor. Por ello, lo primero es tener un **servidor** capaz de atender la petición de **3 objetos** al menos: la **página principal** HTML (al acceder al recurso /), el **fichero javascript** (que lo pide automáticamente el navegador al leer el HTML) y finalmente los **datos JSON** (recurso /myquery), que los pide la **aplicación cliente**
 
 #### El servidor: servidor-json2
 
@@ -178,14 +180,25 @@ Este es el **servidor** de prueba. Es muy básico y limitado, sólo lo usaremos 
 * **Programa cliente**: client-2.js
 * **Recurso /myquery**: devuelve los datos en JSON
 
+Este es el **servidor**:
+
+* Fichero **server-json-2.js**
+
 ```js
-//-- Modulos utilizados
+///-- Modulos utilizados
 const http = require('http');
 const url = require('url');
 const fs = require('fs');
 
 //-- Puerto donde recibir las peticiones
 const PUERTO = 8080;
+
+//-- Array con los productos disponibles en la tienda
+//-- Usamos un array, pero podría ser un objeto genérico
+//-- Por simplicidad lo inicializamos con valores constantes, pero
+//-- en una aplicación real este array se obtendría de la base
+//-- de datos
+let productos = ["FPGA-1", "RISC-V", "74ls00", "FPGA-2", "74ls01", "AVR", "Arduino-UNO"];
 
 //-- Funcion para atender a una Peticion
 //-- req: Mensaje de solicitud
@@ -221,24 +234,21 @@ function peticion(req, res) {
       break;
 
 
-    //-- Acceso al recurso JSON
-    case "/myquery":
+      //-- Acceso al recurso JSON
+      case "/myquery":
 
-      //-- Contenido en formato JSON
-      //-- Es lo que se va a devolver en la petición
-      content = `
-      {
-        "productos": ["FPGA", "RISC-V", "74ls00"]
-      }
-      `
-      //-- Generar el mensaje de respuesta
-      //-- IMPORTANTE! Hay que indicar que se trata de un objeto JSON
-      //-- en la cabecera Content-Type
-      res.setHeader('Content-Type', 'application/json')
-      res.write(content);
-      res.end();
-      return
-      break
+        //-- El array de productos lo pasamos a una cadena de texto,
+        //-- en formato JSON:
+        content = JSON.stringify(productos) + '\n';
+
+        //-- Generar el mensaje de respuesta
+        //-- IMPORTANTE! Hay que indicar que se trata de un objeto JSON
+        //-- en la cabecera Content-Type
+        res.setHeader('Content-Type', 'application/json')
+        res.write(content);
+        res.end();
+        return
+        break
 
     //-- Se intenta acceder a un recurso que no existe
     default:
@@ -311,7 +321,7 @@ ver.onclick = ()=>{
   const m = new XMLHttpRequest();
 
   //-- Configurar la petición
-  m.open("GET","http://localhost:8080/myquery", true);
+  m.open("GET","http://localhost:8080/myquery?param1=hola&param2=wei", true);
 
   //-- Cuando la haya alguna noticia sobre la peticion
   //-- ejecuta este código
@@ -320,20 +330,20 @@ ver.onclick = ()=>{
      if (m.readyState==4 && m.status==200){
 
        //-- La respuesta es un objeto JSON
-       let o = JSON.parse(m.responseText)
+       let productos = JSON.parse(m.responseText)
 
        //-- Borrar el resultado anterior que hubiese en el párrafo
        //-- de resultado
        resultado.innerHTML = "";
 
        //--Recorrer los productos del objeto JSON
-       for (let i=0; i < o.productos.length; i++) {
+       for (let i=0; i < productos.length; i++) {
 
          //-- Añadir cada producto al párrafo de visualización
-         resultado.innerHTML += o.productos[i];
+         resultado.innerHTML += productos[i];
 
          //-- Separamos los productos por ',''
-         if (i<o.productos.length-1) {
+         if (i < productos.length-1) {
            resultado.innerHTML += ', ';
          }
        }
