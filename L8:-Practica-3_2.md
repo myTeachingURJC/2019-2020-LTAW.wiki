@@ -23,6 +23,14 @@
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)
 
+## Punto de Encuentro en Matrix
+
+Para estar en contacto durante la práctica, por favor conéctate a esta **sala de chat** del proyecto Matrix:
+
+[Obijuan-URJC-HALL](https://riot.im/app/#/room/#OBIJUAN-URJC-HALL:matrix.org)
+
+La primera vez tendrás que crearte una cuenta (sign up). Entrarás en esa **sala general**, a través del navegador. Ahí puedes hacer pruebas, y te puedes comunicar conmigo con privado. Existen más clientes para conectarse al chat. Por defecto usaremos el cliente web, pero una vez que ya lo tengas dominado, prueba a instalártelo en el móvil (App RiotX)
+
 ## Peticiones AJAX
 
 [AJAX](https://es.wikipedia.org/wiki/AJAX) es una **técnica de desarrollo web** mediante la cual hacemos que nuestros **programas javascript** del cliente realicen **peticiones de datos** al servidor web
