@@ -30,9 +30,11 @@ El servidor, además, responderá a los **comandos** que empiezan por **/**. Los
 * **/hello**: El servidor nos devolverá el saludo
 * **/date**: Nos devolverá la fecha
 
-## Actividades guiadas
+## Aplicaciones web con Express
 
-Actividades **guiadas** por el profesor. Haremos lo siguiente:
+https://expressjs.com/es/
+
+## TODO
 
 ### Express
 
