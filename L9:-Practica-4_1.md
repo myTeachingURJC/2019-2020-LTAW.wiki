@@ -33,7 +33,24 @@ El servidor, además, responderá a los **comandos** que empiezan por **/**. Los
 
 ## Aplicaciones web con Express
 
-https://expressjs.com/es/
+Los **servidores** que hemos implementando hasta ahora en nodejs, estaban hechos usando el **módulo http**. Lo hemos hecho así para conocer los **detalles** de cómo funciona internamente el servidor. Sin embargo para hacer **aplicaciones web** se utilizan paquetes que nos den ya una determinada **infraestructura*, para hacer que el desarrollo sea **más rápido**
+
+Una de esas infraestructuras ya la hemos visto: Django, para el lenguaje **Python**. Ahora veremos [Express](https://expressjs.com/es/), para **nodejs**
+
+### Instalando Express
+
+Dentro de la **carpeta P4** de nuestro **directorio de trabajo** en Github, creamos el **directorio L9** (porque esta es la sesión 9) y ahí instalaremos express
+
+Entra en el directorio y **ejecuta**:
+
+```
+npm install express
+```
+
+Te saldrá una pantalla parecida a esta, con algunos **warnings**. Ignóralos, no hay problema
+
+
+
 
 ## TODO
 
