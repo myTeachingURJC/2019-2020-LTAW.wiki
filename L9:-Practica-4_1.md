@@ -16,6 +16,7 @@
   * [Instalando Express](#instalando-express)  
   * [Ejemplo 1: Mensaje de Bienvenida](#ejemplo-1-mensaje-de-bienvenida)  
   * [Accediendo desde el móvil o la tablet](#accediendo-desde-el-m%C3%B3vil-o-la-tablet)  
+  * [Ejemplo 2: Accediendo a otro punto de entrada](#ejemplo-2-a%C3%B1adiendo-otro-punto-de-entrada)  
 * TOD
 * [Actividades NO guiadas](#actividades-no-guiadas)
 * [Autores](#autores)
