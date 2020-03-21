@@ -465,18 +465,15 @@ io.on('connection', function(socket){
 
 Haremos que cada vez que se conecte un nuevo usuario al chat, salga una **notificación** en la **consola del servidor**. El resto del servidor es igual, así como el cliente y el HTML
 
+Al conectarse desde dos navegadores (o desde dos pestañas), comprobamos que el servidor detecta que hay **dos usuarios** conectados
 
+![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L09/socketio-05.png)
+
+### Detectando la desconexión de un usuario
 
 ## TODO
 
-#### Detectando la conexión de un cliente
-
-
-Lo **ejecutamos**. Veremos que nos aparece el mensaje en la **consola del servidor**. Si abrimos **varias pestañas**, nos aparecerán notificaciones por cada una nueva abierta
-
-![](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L09-Practica-4/chat-02.png)
-
-#### Detectando la desconexión del cliente
+#### Detectando la desconexión del cliente---2
 
 La **desconexión** la detectamos con el evento **"disconnect"**. Una vez que la conexión está establecida, si se recibe el evento de desconexion lo **notificaremos en la consola**. El nuevo **servidor** es el siguiente:
 
