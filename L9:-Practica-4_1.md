@@ -55,6 +55,53 @@ Te saldrá una pantalla parecida a esta, con algunos **warnings**. Ignóralos, n
 
 ![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L09/express-01.png)
 
+### Ejemplo 1: Mensaje de bienvenida
+
+Como primer ejemplo haremos una **aplicación web** que nos enviará un **mensaje de bienvenida** cuando nos conectamos a su **página principal**
+
+* Fichero **test-express-01.js**
+
+```js
+//-- Cargar las dependencias
+//-- Modulo express
+const express = require('express')
+
+//-- Crear una nueva aplciacion web
+const app = express()
+
+//-- Crear un servidor. Los mensajes recibidos
+//-- los gestiona la app
+const http = require('http').Server(app);
+
+//-- Puerto donde lanzar el servidor
+const PORT = 8080
+
+//-- Punto de entrada pricipal de mi aplicación WEB
+app.get('/', (req, res) => {
+  res.send('Bienvenido a mi aplicación WEB!')
+})
+
+//-- Lanzar servidor
+http.listen(PORT, function(){
+  console.log('Servidor lanzado en puerto ' + PORT);
+});
+```
+
+**Arrancamos** el servidor con:
+
+```
+node test-express-01.j
+```
+
+![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L09/express-02.png)
+
+Desde el navegador nos conectamos a la URL: [http://localhost:8080](http://localhost:8080). Y ahí veremos nuestro mensaje de bienvenida
+
+![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L09/express-03.png)
+
+¡Es extremadamente fácil hacer aplicaciones web con Express!
+
+
 
 ## TODO
 
