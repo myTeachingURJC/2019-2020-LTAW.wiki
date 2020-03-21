@@ -251,21 +251,17 @@ app.get('/woala', (req, res) => {
 
 ## Socket.io
 
-Los [websockets](https://es.wikipedia.org/wiki/WebSocket) nos permite que haya una comunicación bidireccional entre clientes y servidores a través de HTTP. Gracias a bibliotecas como [Socket.io](https://socket.io/) es muy sencillo su implementación
+Los [websockets](https://es.wikipedia.org/wiki/WebSocket) nos permite que haya una **comunicación bidireccional** entre **clientes** y **servidores** a través de **HTTP**. Gracias a bibliotecas como [Socket.io](https://socket.io/) es muy sencilla su implementación
 
-## TODO
-
-### Socket.io_2
-
-
-
-#### Instalación
+### Instalación
 
 La instalación es muy fácil. Sólo hay ejecutar el siguiente **comando**:
 
 ```
 npm install socket.io
 ```
+
+## TODO
 
 #### Puesta en marcha
 
