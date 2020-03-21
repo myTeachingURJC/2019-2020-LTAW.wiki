@@ -101,7 +101,24 @@ Desde el navegador nos conectamos a la URL: [http://localhost:8080](http://local
 
 ![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L09/express-03.png)
 
-¡Es extremadamente fácil hacer aplicaciones web con Express!
+**¡Es extremadamente fácil hacer aplicaciones web con Express!**
+
+La parte que implementa la **aplicación web** es esta:
+
+```js
+//-- Punto de entrada pricipal de mi aplicación WEB
+app.get('/', (req, res) => {
+  res.send('Bienvenido a mi aplicación WEB!')
+})
+```
+Al recibir el un mensaje de solicitud de acceso a la prágina principal ("/"), se envía el mensaje de bienvenida
+
+### Accediendo desde el móvil o la tablet
+
+Como esto es una **aplicación Web**, se puede acceder desde cualquier otro **cliente** de la red, como por ejemplo un **móvil** o una **tablet**. Si estamos en casa, conectados a nuestra **wifi doméstica**, arrancamos el servidor en nuestro ordenador y nos conectamos desde el navegador de otro dispositivo poniendo en la URL la **dirección IP** de nuestra máquina y el puerto al que nos vamos a conectar (8080 en este ejemplo)
+
+En el ordenador donde estoy haciendo las pruebas, mi **IP** es: **192.168.1.45** (En los sistemas linux la puedes obtener ejecutando el comando ifconfig). Desde el navegador del teléfono móvil me conecto a: **192.168.1.45:8080** y ahí puedo ver el mensaje de bienvenida:
+
 
 
 
