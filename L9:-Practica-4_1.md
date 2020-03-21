@@ -18,7 +18,8 @@
   * [Accediendo desde el móvil o la tablet](#accediendo-desde-el-m%C3%B3vil-o-la-tablet)  
   * [Ejemplo 2: Accediendo a otro punto de entrada](#ejemplo-2-a%C3%B1adiendo-otro-punto-de-entrada)  
   * [Ejemplo 3: Plantilla de prueba para el chat](#ejemplo-3-plantilla-de-prueba-para-el-chat)  
-* TOD
+* [Socket io](#socketio)  
+* TODO
 * [Actividades NO guiadas](#actividades-no-guiadas)
 * [Autores](#autores)
 * [Licencia](#licencia)
