@@ -240,8 +240,14 @@ app.get('/woala', (req, res) => {
   res.send('WOALA! Chuck Norris approved!! :-)');
   console.log("Acceso a /woala");
 });
-
 ```
+
+**Ejecutamos** el servidor y en el **navegador** veremos nuestra **página html**:
+
+![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L09/express-06.png)
+
+¡Listos para hacer nuestro chat!
+
 
 
 ## TODO
@@ -250,38 +256,8 @@ app.get('/woala', (req, res) => {
 
 #### Devolviendo el fichero index.html
 
-Y en el **nuevo código** sólo tenemos que invocar a **res.sendFile()** pasándole como argumento el nombre del fichero a devolver
 
-```javascript
-const express = require('express')
-const app = express()
-const http = require('http').Server(app);
 
-//-- Puerto donde lanzar el servidor
-const PORT = 3000
-
-//-- Punto de entrada pricipal
-app.get('/', (req, res) => {
-  res.sendFile(__dirname + '/index.html');
-  console.log("/index.html")
-})
-
-app.get('/woala', (req, res) => {
-  res.send('WOALA!!! Chuck norris approved!!! :-)')
-  console.log("Acceso a /woala")
-})
-
-//-- Lanzar servidor
-http.listen(PORT, function(){
-  console.log('Servidor lanzado en puerto ' + PORT);
-});
-```
-
-**Ejecutamos** el servidor y en el **navegador** veremos nuestra página html:
-
-![](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L09-Practica-4/express-05.png)
-
-¡Listos para hacer nuestro chat!
 
 ### Socket.io
 
