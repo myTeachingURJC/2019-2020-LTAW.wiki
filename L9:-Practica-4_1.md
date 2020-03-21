@@ -262,9 +262,13 @@ La instalación es muy fácil. Sólo hay ejecutar el siguiente **comando**:
 npm install socket.io
 ```
 
-## TODO
+Al igual que con la instalación de Express, salen **warnings**, pero los ignoramos
 
-#### Puesta en marcha
+![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L09/socketio-01.png)
+
+### Puesta en marcha
+
+## TODO
 
 Además del **servidor** node, en el **cliente** se tiene que ejecutar **otro programa javascript**, que es el que se comunicará con el servidor. Comenzaremos con un fichero de cliente "Hola mundo", que simplemente imprime un mensaje en la consola para comprobar que se ha cargado correctamente. Será nuestro **chat-client.js**
 
