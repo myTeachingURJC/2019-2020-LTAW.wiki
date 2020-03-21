@@ -170,13 +170,9 @@ Así de fácil es añadir nuevos puntos de entrada
 
 ### Ejemplo 3: Plantilla de prueba para el chat
 
-## TODO
+Para trabajar en nuestro **chat** partiremos de esta **plantilla**. Será nuestra **página principal**
 
-### Express
-
-#### Devolviendo el fichero index.html
-
-Modificamos el **punto de entrada** pricipal para devolver un fichero html. El **index.hmtl** que usaremos es:
+* Fichero **index.html**:
 
 ```html
 <!DOCTYPE html>
@@ -193,6 +189,66 @@ Modificamos el **punto de entrada** pricipal para devolver un fichero html. El *
   </body>
 </html>
 ```
+
+Desde **express** podemos devolver ficheros usando el método **res.sendfile()**. Es necesario pasar el **path absoluto** del fichero como argumento. Se obtiene fácilmente usando la **variable __dirname** de node, que contiene el **path del directorio actual**. A ese path le añadimos el fichero **index.html** para obtener su path completo. Y luego llamamos a res.sendFile()
+
+La **vista principal** nos queda así:
+
+```js
+//-- Página principal
+app.get('/', (req, res) => {
+  let fich = __dirname + '/index.html';
+  res.sendFile(fich);
+  console.log("Acceso a " + fich);
+});
+```
+
+El fichero completo es este
+
+* Fichero **test-express-03.js**:
+
+```js
+//-- Cargar las dependencias
+//-- Modulo express
+const express = require('express')
+
+//-- Crear una nueva aplciacion web
+const app = express()
+
+//-- Crear un servidor. Los mensajes recibidos
+//-- los gestiona la app
+const http = require('http').Server(app);
+
+//-- Puerto donde lanzar el servidor
+const PORT = 8080
+
+//-- Lanzar servidor
+http.listen(PORT, function(){
+  console.log('Servidor lanzado en puerto ' + PORT);
+});
+
+//-------- PUNTOS DE ENTRADA DE LA APLICACION WEB
+//-- Página principal
+app.get('/', (req, res) => {
+  let fich = __dirname + '/index.html';
+  res.sendFile(fich);
+  console.log("Acceso a " + fich);
+});
+
+//-- Otra vista
+app.get('/woala', (req, res) => {
+  res.send('WOALA! Chuck Norris approved!! :-)');
+  console.log("Acceso a /woala");
+});
+
+```
+
+
+## TODO
+
+### Express
+
+#### Devolviendo el fichero index.html
 
 Y en el **nuevo código** sólo tenemos que invocar a **res.sendFile()** pasándole como argumento el nombre del fichero a devolver
 
