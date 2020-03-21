@@ -127,53 +127,6 @@ En el ordenador donde estoy haciendo las pruebas, mi **IP** es: **192.168.1.45**
 
 ### Express
 
-Para implementar **servidores web** más fácilmente con **node.js** existen bibliotecas ya creadas, que nos hacen la vida mucho más fácil. Una de ellas es [Express](https://expressjs.com/). Veremos un **ejemplo** de cómo ponerla en marcha
-
-* **Creamos** un directorio de trabajo (por ejemplo test-express) y entramos en él
-* **Instalamos Express** ejecutando el **comando**:
-
-```
-npm install express
-```
-
-* Creamos nuestro **servidor web** con express en el fichero **test.js**. Sólo tendrá el punto de entrada raiz (/). Este es el código
-
-```javascript
-const express = require('express')
-const app = express()
-const http = require('http').Server(app);
-
-//-- Puerto donde lanzar el servidor
-const PORT = 3000
-
-//-- Punto de entrada pricipal
-app.get('/', (req, res) => {
-  res.send('Probando express... ¡¡¡qué fácil!!!')
-})
-
-//-- Lanzar servidor
-http.listen(PORT, function(){
-  console.log('Servidor lanzado en puerto ' + PORT);
-});
-```
-
-Este programa **lanza el servidor web** en el **puerto 3000**. Mediante **app.get('/')** configuramos la función de **retrollamada** para que se ejecute cada vez que un cliente se conecta a la **página principal**
-
-**Ejecutamos** el programa:
-
-```
-$ node test.js
-Servidor lanzado en puerto 3000
-```
-
-Ahora al conectarnos en el **navegador** a la URL **localhost:3000** nos aparecerá lo siguiente
-
-![](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L09-Practica-4/express-01.png)
-
-En esta **animación** lo vemos en acción. Si nos conectamos a un recurso no implementado, express nos informa
-
-![](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L09-Practica-4/express-02.gif)
-
 #### Añadiendo un nuevo punto de entrada
 
 Añadir un nuevo **punto de entrada** es tan fácil como invocar la función **app.get()** pasándole como argumento el nombre del recurso. En este código hemos añadido el recurso **/woala**
