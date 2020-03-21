@@ -125,6 +125,42 @@ En el ordenador donde estoy haciendo las pruebas, mi **IP** es: **192.168.1.45**
 
 ### Ejemplo 2: Añadiendo otro punto de entrada
 
+Añadir un nuevo **punto de entrada** es tan fácil como invocar la función **app.get()** pasándole como argumento el nombre del recurso. En este código hemos añadido el recurso **/woala**
+
+```js
+//-- Cargar las dependencias
+//-- Modulo express
+const express = require('express')
+
+//-- Crear una nueva aplciacion web
+const app = express()
+
+//-- Crear un servidor. Los mensajes recibidos
+//-- los gestiona la app
+const http = require('http').Server(app);
+
+//-- Puerto donde lanzar el servidor
+const PORT = 8080
+
+//-- Lanzar servidor
+http.listen(PORT, function(){
+  console.log('Servidor lanzado en puerto ' + PORT);
+});
+
+//-------- PUNTOS DE ENTRADA DE LA APLICACION WEB
+//-- Página principal
+app.get('/', (req, res) => {
+  res.send('Bienvenido a mi aplicación WEB!');
+  console.log("Acceso a /");
+});
+
+//-- Otra vista
+app.get('/woala', (req, res) => {
+  res.send('WOALA! Chuck Norris approved!! :-)');
+  console.log("Acceso a /woala");
+});
+```
+
 ## TODO
 
 ### Express
