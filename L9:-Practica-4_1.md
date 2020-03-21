@@ -22,6 +22,7 @@
   * [Instalación](#instalaci%C3%B3n)  
   * [Puesta en marcha](#puesta-en-marcha)  
   * [Abriendo la conexión](#abriendo-la-conexi%C3%B3n)  
+  * [Detectando la conexión de un nuevo usuario](#detectando-la-conexi%C3%B3n-de-un-nuevo-usuario)  
 * TODO
 * [Actividades NO guiadas](#actividades-no-guiadas)
 * [Autores](#autores)
