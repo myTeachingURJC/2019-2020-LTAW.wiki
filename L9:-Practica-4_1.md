@@ -21,6 +21,7 @@
 * [Socket io](#socketio)  
   * [Instalación](#instalaci%C3%B3n)  
   * [Puesta en marcha](#puesta-en-marcha)  
+  * [Abriendo la conexión](#abriendo-la-conexi%C3%B3n)  
 * TODO
 * [Actividades NO guiadas](#actividades-no-guiadas)
 * [Autores](#autores)
