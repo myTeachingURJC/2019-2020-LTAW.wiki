@@ -269,6 +269,18 @@ Al igual que con la instalación de Express, salen **warnings**, pero los ignora
 
 ### Puesta en marcha
 
+En el **cliente** se ejecuta el **programa javascript** que se **comunica** con el servidor, mediante los **websockets**. Empezaremos con un primer javascript que **sólo** escribe un **mensaje en la consola**. La idea es asegurarnos que el servidor envía este javascript al navegador, y que nuestro cliente arranca correctamente
+
+* Fichero **chat-1-client.js**:
+
+
+
+* Fichero **chat-1.html**:
+
+```html
+```
+
+
 ## TODO
 
 Además del **servidor** node, en el **cliente** se tiene que ejecutar **otro programa javascript**, que es el que se comunicará con el servidor. Comenzaremos con un fichero de cliente "Hola mundo", que simplemente imprime un mensaje en la consola para comprobar que se ha cargado correctamente. Será nuestro **chat-client.js**
