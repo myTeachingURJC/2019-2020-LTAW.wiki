@@ -361,6 +361,90 @@ Si nos vamos a la pestaña de **Network**, podemos ver todas las **peticiones** 
 
 En total han sido **4**: la página principal, la biblioteca de los websockets, el cliente javascript y el favicon
 
+### Abriendo la conexión
+
+Lo primero que se hace es abrir una **conexión websocket** entre el **cliente** y el **servidor**. Esto lo hace **automáticamente** la biblioteca socket.io
+
+En nuestro **cliente javascript** sólo hay que **crear el socket** llamando a la **función io()**
+
+* Fichero **chat-2-client.js**
+
+```js
+console.log("Ejecutando cliente JS...");
+
+//-- Crear un websocket. Se establece la conexión con el servidor
+const socket = io();
+```
+
+En el **fichero HTML** simplemente indicamos que cargue el nuevo cliente **chat-2-client.js**. El resto lo dejamos igual
+
+* Fichero **chat-2.html**
+
+```html
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <title>CHAT 2</title>
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="chat-2-client.js" defer></script>
+  </head>
+  <body>
+    <p>Plantilla para mi chat....</p>
+    <input id="msg" autocomplete="off" />
+    <button type="button" id="send">SEND</button>
+    <p id="display"></p>
+  </body>
+</html>
+```
+
+Y en el servidor hacemos que sirva el nuevo html: chat-2.html al acceder a la página principal. El resto también lo dejamos igual
+
+* Fichero **chat-2-server.js**
+
+```js
+//-- Cargar las dependencias
+//-- Modulo express
+const express = require('express')
+
+//-- Crear una nueva aplciacion web
+const app = express()
+
+//-- Crear un servidor. Los mensajes recibidos
+//-- los gestiona la app
+const http = require('http').Server(app);
+
+//-- Biblioteca socket.io en el lado del servidor
+const io = require('socket.io')(http);
+
+//-- Puerto donde lanzar el servidor
+const PORT = 8080
+
+//-- Lanzar servidor
+http.listen(PORT, function(){
+  console.log('Servidor lanzado en puerto ' + PORT);
+});
+
+//-------- PUNTOS DE ENTRADA DE LA APLICACION WEB
+//-- Página principal
+app.get('/', (req, res) => {
+  let path = __dirname + '/chat-2.html';
+  res.sendFile(path);
+  console.log("Acceso a " + path);
+});
+
+//-- Otra vista de prueba
+app.get('/woala', (req, res) => {
+  res.send('WOALA! Chuck Norris approved!! :-)');
+  console.log("Acceso a /woala");
+});
+
+//-- El resto de peticiones se interpretan como
+//-- ficheros estáticos
+app.use('/', express.static(__dirname +'/'));
+```
+
+
 ## TODO
 
 #### Detectando la conexión de un cliente
