@@ -248,20 +248,15 @@ app.get('/woala', (req, res) => {
 
 ¡Listos para hacer nuestro chat!
 
+## Socket.io
 
+Los [websockets](https://es.wikipedia.org/wiki/WebSocket) nos permite que haya una comunicación bidireccional entre clientes y servidores a través de HTTP. Gracias a bibliotecas como [Socket.io](https://socket.io/) es muy sencillo su implementación
 
 ## TODO
 
-### Express
-
-#### Devolviendo el fichero index.html
+### Socket.io_2
 
 
-
-
-### Socket.io
-
-Los [websockets](https://es.wikipedia.org/wiki/WebSocket) nos permite que haya una comunicación bidireccional entre clientes y servidores a través de HTTP. Gracias a bibliotecas como [Socket.io](https://socket.io/) es muy sencillo su implementación
 
 #### Instalación
 
