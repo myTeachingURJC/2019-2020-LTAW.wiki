@@ -118,9 +118,9 @@ Al recibir el un mensaje de solicitud de acceso a la prágina principal ("/"), s
 
 Como esto es una **aplicación Web**, se puede acceder desde cualquier otro **cliente** de la red, como por ejemplo un **móvil** o una **tablet**. Si estamos en casa, conectados a nuestra **wifi doméstica**, arrancamos el servidor en nuestro ordenador y nos conectamos desde el navegador de otro dispositivo poniendo en la URL la **dirección IP** de nuestra máquina y el puerto al que nos vamos a conectar (8080 en este ejemplo)
 
-En el ordenador donde estoy haciendo las pruebas, mi **IP** es: **192.168.1.45** (En los sistemas linux la puedes obtener ejecutando el comando ifconfig). Desde el navegador del teléfono móvil me conecto a: **192.168.1.45:8080** y ahí puedo ver el mensaje de bienvenida:
+En el ordenador donde estoy haciendo las pruebas, mi **IP** es: **192.168.1.45** (En los sistemas linux la puedes obtener ejecutando el comando ifconfig). Desde el navegador del teléfono móvil me conecto a: [192.168.1.45:8080](http://192.168.1.45:8080) y ahí puedo ver el **mensaje de bienvenida**:
 
-
+![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L09/express-04.jpg)
 
 
 ## TODO
