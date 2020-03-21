@@ -269,15 +269,84 @@ Al igual que con la instalación de Express, salen **warnings**, pero los ignora
 
 ### Puesta en marcha
 
-En el **cliente** se ejecuta el **programa javascript** que se **comunica** con el servidor, mediante los **websockets**. Empezaremos con un primer javascript que **sólo** escribe un **mensaje en la consola**. La idea es asegurarnos que el servidor envía este javascript al navegador, y que nuestro cliente arranca correctamente
+En el **cliente** se ejecuta el **programa javascript** que se **comunica** con el servidor, mediante los **websockets**. Empezaremos con un primer javascript que **sólo** escribe un **mensaje en la consola**. La idea es asegurarnos que el **servidor** envía este javascript al navegador, y que nuestro **cliente** arranca correctamente
 
 * Fichero **chat-1-client.js**:
 
-
+```js
+console.log("Ejecutando cliente JS...");
+```
 
 * Fichero **chat-1.html**:
 
 ```html
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <title>CHAT 1</title>
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="chat-1-client.js" defer></script>
+  </head>
+  <body>
+    <p>Plantilla para mi chat....</p>
+    <input id="msg" autocomplete="off" />
+    <button type="button" id="send">SEND</button>
+    <p id="display"></p>
+  </body>
+</html>
+```
+
+En el **servidor** añadirmos esta línea para servir los **ficheros estáticos**, entre ellos el cliente javascript:
+
+```js
+//-- El resto de peticiones se interpretan como
+//-- ficheros estáticos
+app.use('/', express.static(__dirname +'/'));
+```
+
+* Fichero **chat-1-server.js**:
+
+```js
+//-- Cargar las dependencias
+//-- Modulo express
+const express = require('express')
+
+//-- Crear una nueva aplciacion web
+const app = express()
+
+//-- Crear un servidor. Los mensajes recibidos
+//-- los gestiona la app
+const http = require('http').Server(app);
+
+//-- Biblioteca socket.io en el lado del servidor
+const io = require('socket.io')(http);
+
+//-- Puerto donde lanzar el servidor
+const PORT = 8080
+
+//-- Lanzar servidor
+http.listen(PORT, function(){
+  console.log('Servidor lanzado en puerto ' + PORT);
+});
+
+//-------- PUNTOS DE ENTRADA DE LA APLICACION WEB
+//-- Página principal
+app.get('/', (req, res) => {
+  let path = __dirname + '/chat-1.html';
+  res.sendFile(path);
+  console.log("Acceso a " + path);
+});
+
+//-- Otra vista de prueba
+app.get('/woala', (req, res) => {
+  res.send('WOALA! Chuck Norris approved!! :-)');
+  console.log("Acceso a /woala");
+});
+
+//-- El resto de peticiones se interpretan como
+//-- ficheros estáticos
+app.use('/', express.static(__dirname +'/'));
 ```
 
 
