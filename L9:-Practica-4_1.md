@@ -453,7 +453,7 @@ Al probarlo y ver las peticiones que realiza el navegador, vemos que han apareci
 
 ### Detectando la conexión de un nuevo usuario
 
-El **evento** de **conexión establecida** con un cliente se detecta en el servidor mediante la **función io.on()*, pasándole como primer argumento el identificador 'connection' y como segundo la **función de retrollamada**:
+El **evento** de **conexión establecida** con un cliente se detecta en el servidor mediante la **función io.on()**, pasándole como primer argumento el identificador 'connection' y como segundo la **función de retrollamada**:
 
 ```js
 //-- Evento: Nueva conexion recibida
