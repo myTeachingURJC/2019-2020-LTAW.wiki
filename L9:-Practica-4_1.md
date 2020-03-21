@@ -161,46 +161,17 @@ app.get('/woala', (req, res) => {
 });
 ```
 
+![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L09/express-05.png)
+
+Lo **ejecutamos** de nuevo y desde el navegador nos conectamos **localhost:8080/woala**
+
+Así de fácil es añadir nuevos puntos de entrada
+
+### Ejemplo 3: Plantilla de prueba para el chat
+
 ## TODO
 
 ### Express
-
-#### Añadiendo un nuevo punto de entrada
-
-Añadir un nuevo **punto de entrada** es tan fácil como invocar la función **app.get()** pasándole como argumento el nombre del recurso. En este código hemos añadido el recurso **/woala**
-
-```javascript
-const express = require('express')
-const app = express()
-const http = require('http').Server(app);
-
-//-- Puerto donde lanzar el servidor
-const PORT = 3000
-
-//-- Punto de entrada pricipal
-app.get('/', (req, res) => {
-  res.send('Probando express... ¡¡¡qué fácil!!!')
-  console.log("Acceso a /")
-})
-
-app.get('/woala', (req, res) => {
-  res.send('WOALA!!! Chuck norris approved!!! :-)')
-  console.log("Acceso a /woala")
-})
-
-//-- Lanzar servidor
-http.listen(PORT, function(){
-  console.log('Servidor lanzado en puerto ' + PORT);
-});
-``` 
-
-Lo **ejecutamos** de nuevo y desde el navegador nos conectamos **localhost:3000/woala**
-
-![](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L09-Practica-4/express-03.png)
-
-En esta **animación** lo vemos en funcionamiento
-
-![](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L09-Practica-4/express-04.gif)
 
 #### Devolviendo el fichero index.html
 
