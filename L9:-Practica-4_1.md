@@ -43,6 +43,8 @@ Una de esas infraestructuras ya la hemos visto: Django, para el lenguaje **Pytho
 
 Dentro de la **carpeta P4** de nuestro **directorio de trabajo** en Github, creamos el **directorio L9** (porque esta es la sesión 9) y ahí instalaremos express
 
+Dentro de la carpeta P4 coloca este archivo: [.gitignore](https://github.com/Obijuan/2019-2020-LTAW-Practicas/raw/master/P4/.gitignore). Es para evitar que las carpetas con el nombre **node_modules** se suban al github, ya que contienen las bibliotecas usadas en nodo
+
 Entra en el directorio y **ejecuta**:
 
 ```
@@ -51,7 +53,7 @@ npm install express
 
 Te saldrá una pantalla parecida a esta, con algunos **warnings**. Ignóralos, no hay problema
 
-
+![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L09/express-01.png)
 
 
 ## TODO
