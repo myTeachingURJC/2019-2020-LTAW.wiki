@@ -354,64 +354,14 @@ Vamos a aprovechar para poner el [favicon.ico](https://es.wikipedia.org/wiki/Fav
 
 ![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L09/socketio-03.png)
 
+Vemos que nuestro **programa javascript** se ha ejecutado en el navegador y que también ha recibido el icono **favicon.ico**. Lo podemos ver en la pestaña del Chat
+
+Si nos vamos a la pestaña de **Network**, podemos ver todas las **peticiones** que ha realizado el **navegador**
+![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L09/socketio-02.png)
+
+En total han sido **4**: la página principal, la biblioteca de los websockets, el cliente javascript y el favicon
+
 ## TODO
-
-Además del **servidor** node, en el **cliente** se tiene que ejecutar **otro programa javascript**, que es el que se comunicará con el servidor. Comenzaremos con un fichero de cliente "Hola mundo", que simplemente imprime un mensaje en la consola para comprobar que se ha cargado correctamente. Será nuestro **chat-client.js**
-
-```javascript
-function main() {
-  console.log("Hola!!!!")
-}
-```
-
-Desde el **index.html** cargamos este javascript, y también la **biblioteca de socket.io** para el cliente
-
-```html
-<!DOCTYPE html>
-<html lang="en" dir="ltr">
-  <head>
-    <meta charset="utf-8">
-    <title>MI CHAT</title>
-    <script src="/socket.io/socket.io.js"></script>
-    <script src="chat-client.js"></script>
-  </head>
-  <body onload="main();">
-    <p>Plantilla para mi chat....</p>
-    <input id="msg" autocomplete="off" />
-    <button type="button" id="send">SEND</button>
-    <p id="display"></p>
-  </body>
-</html>
-```
-
-Modificamos el **servidor** para que sirva el fichero chat-client.js
-
-```javascript
-var app = require('express')();
-var http = require('http').Server(app);
-var io = require('socket.io')(http);
-
-//--Servir la pagina principal
-app.get('/', function(req, res){
-  res.sendFile(__dirname + '/index.html');
-  console.log("Página principal: /")
-});
-
-//-- Servir el cliente javascript
-app.get('/chat-client.js', function(req, res){
-  res.sendFile(__dirname + '/chat-client.js');
-  console.log("Fichero js solicituado")
-});
-
-//-- Lanzar el servidor
-http.listen(3000, function(){
-  console.log('listening on *:3000');
-});
-```
-
-**Ejecutamos** el servidor y nos conectamos desde el **navegador**. Si abrimos la **consola de Firefox** veremos el mensaje "Hola!!!" que ha escrito nuestro cliente. Se ha transferido correctamente desde el servidor y se ha ejecutado. **¡Estamos listos para probar la biblioteca socket.io!**
-
-![](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L09-Practica-4/chat-01.png)
 
 #### Detectando la conexión de un cliente
 
