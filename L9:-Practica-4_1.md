@@ -33,7 +33,7 @@ El servidor, además, responderá a los **comandos** que empiezan por **/**. Los
 
 ## Aplicaciones web con Express
 
-Los **servidores** que hemos implementando hasta ahora en nodejs, estaban hechos usando el **módulo http**. Lo hemos hecho así para conocer los **detalles** de cómo funciona internamente el servidor. Sin embargo para hacer **aplicaciones web** se utilizan paquetes que nos den ya una determinada **infraestructura*, para hacer que el desarrollo sea **más rápido**
+Los **servidores** que hemos implementando hasta ahora en nodejs, estaban hechos usando el **módulo http**. Lo hemos hecho así para conocer los **detalles** de cómo funciona internamente el servidor. Sin embargo para hacer **aplicaciones web** se utilizan paquetes que nos den ya una determinada **infraestructura**, para hacer que el desarrollo sea **más rápido**
 
 Una de esas infraestructuras ya la hemos visto: Django, para el lenguaje **Python**. Ahora veremos [Express](https://expressjs.com/es/), para **nodejs**
 
