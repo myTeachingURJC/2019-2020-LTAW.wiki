@@ -399,7 +399,7 @@ En el **fichero HTML** simplemente indicamos que cargue el nuevo cliente **chat-
 </html>
 ```
 
-Y en el servidor hacemos que sirva el nuevo html: chat-2.html al acceder a la página principal. El resto también lo dejamos igual
+Y en el **servidor** hacemos que sirva el nuevo html: **chat-2.html** al acceder a la página principal. El resto también lo dejamos igual
 
 * Fichero **chat-2-server.js**
 
@@ -444,55 +444,32 @@ app.get('/woala', (req, res) => {
 //-- ficheros estáticos
 app.use('/', express.static(__dirname +'/'));
 ```
+Al probarlo y ver las peticiones que realiza el navegador, vemos que han aparecido **3 nuevas**. Son las necesarias para que se **establezca la conexión**
 
+![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L09/socketio-04.png)
 
-## TODO
+¡Nuestras aplicaciones javascript, del cliente y del servidor **están enlazadas**! ¡Ya pueden hablar entre ellas!
 
-#### Detectando la conexión de un cliente
+### Detectando la conexión de un nuevo usuario
 
-En el **fichero cliente** simplemente creamos un objeto **io**:
+El **evento** de **conexión establecida** con un cliente se detecta en el servidor mediante la **función io.on()*, pasándole como primer argumento el identificador 'connection' y como segundo la **función de retrollamada**:
 
-```javascript
-function main() {
-  console.log("Hola!!!!")
-
-  //-- Crear un socket.io. Se establece la conexion
-  //-- con el servidor
-  var socket = io();
-}
-```
-
-Y en el servidor se recibirá el **evento connection** cada vez que se conecte un usuario. Lo capturamos con la función **io.on()**. Simplemente lo **notificamos en la consola** para comprobarlo
-
-```javascript
-var app = require('express')();
-var http = require('http').Server(app);
-var io = require('socket.io')(http);
-
-//--Servir la pagina principal
-app.get('/', function(req, res){
-  res.sendFile(__dirname + '/index.html');
-  console.log("Página principal: /")
-});
-
-//-- Servir el cliente javascript
-app.get('/chat-client.js', function(req, res){
-  res.sendFile(__dirname + '/chat-client.js');
-  console.log("Fichero js solicituado")
-});
-
-//-- Lanzar el servidor
-http.listen(3000, function(){
-  console.log('listening on *:3000');
-});
-
-
+```js
 //-- Evento: Nueva conexion recibida
 //-- Un nuevo cliente se ha conectado!
 io.on('connection', function(socket){
   console.log('--> Usuario conectado!');
 });
 ```
+
+Haremos que cada vez que se conecte un nuevo usuario al chat, salga una **notificación** en la **consola del servidor**. El resto del servidor es igual, así como el cliente y el HTML
+
+
+
+## TODO
+
+#### Detectando la conexión de un cliente
+
 
 Lo **ejecutamos**. Veremos que nos aparece el mensaje en la **consola del servidor**. Si abrimos **varias pestañas**, nos aparecerán notificaciones por cada una nueva abierta
 
