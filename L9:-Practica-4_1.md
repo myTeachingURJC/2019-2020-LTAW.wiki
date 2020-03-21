@@ -350,7 +350,7 @@ app.use('/', express.static(__dirname +'/'));
 ```
 Vamos a aprovechar para poner el [favicon.ico](https://es.wikipedia.org/wiki/Favicon) de nuestro chat. Bajar el fichero y grabarlo en el mismo directorio donde el servidor, en la carpeta P4/L9
 
-**Lanzamos** el servidor, nos conectamos a [http://localhost:8080](localhost:8080) y abrimos la **consola** del navegador
+**Lanzamos** el servidor, nos conectamos a [localhost:8080](http://localhost:8080) y abrimos la **consola** del navegador
 
 ![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L09/socketio-03.png)
 
