@@ -20,6 +20,7 @@
   * [Ejemplo 3: Plantilla de prueba para el chat](#ejemplo-3-plantilla-de-prueba-para-el-chat)  
 * [Socket io](#socketio)  
   * [Instalación](#instalaci%C3%B3n)  
+  * [Puesta en marcha](#puesta-en-marcha)  
 * TODO
 * [Actividades NO guiadas](#actividades-no-guiadas)
 * [Autores](#autores)
