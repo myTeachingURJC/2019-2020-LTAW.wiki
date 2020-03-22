@@ -642,6 +642,29 @@ En esta **animación** lo vemos en funcionamiento
 
 En el ejemplo anterior hemos mostrado el **mensaje de bienvenida** en la consola del navegador, para comprobar que todo funcionaba. Modificaremos el **cliente** para mostrarlos en la **página del chat**
 
+En el **HTML** tenemos definido un párrafo identificado como **display**. Es ahí donde colocaremos los mensajes recibidos del servidor
+
+* Fichero **chat-6.html**:
+
+```html
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <title>CHAT 6</title>
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="chat-6-client.js" defer></script>
+  </head>
+  <body>
+    <h1>URJC CHAT</h1>
+    <input id="msg" autocomplete="off" />
+    <button type="button" id="send">SEND</button>
+    <h3>Mensajes recibidos:</h3>
+    <p id="display"></p>
+  </body>
+</html>
+```
+
 (TODO)
 
 ![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L09/socketio-09.png)
