@@ -28,6 +28,7 @@
   * [Mensaje de bienvenida al Chat](#mensaje-de-bienvenida-al-chat)  
   * [Mostrando los mensajes en el cliente](#mostrando-los-mensajes-en-el-cliente)  
   * [Mensaje del cliente al servidor](#mensaje-del-cliente-al-servidor)  
+* [Envío desde el servidor a todos los clientes](#env%C3%ADo-desde-el-servidor-a-todos-los-clientes)  
 * TODO
 * [Actividades NO guiadas](#actividades-no-guiadas)
 * [Autores](#autores)
