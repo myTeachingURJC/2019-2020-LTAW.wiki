@@ -497,15 +497,11 @@ io.on('connection', function(socket){
 });
 ```
 
-El funcionamiento se muestra en esta **animación**. Nos conectamos al servidor desde dos navegadores, y luego nos desconectamos
+El funcionamiento se muestra en esta **animación**. Nos conectamos al servidor desde dos navegadores, y luego nos desconectamos. La desconexión se realiza bien porque se cierra la pestaña, el navegador, o se selecciona otra URL
+
+![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L09/socketio-06.gif)
 
 ## TODO
-
-#### Detectando la desconexión del cliente---2
-
-Y en esta **animación** se muestra su funcionamiento. Al cerrar las pestañas se **detecta la desconexión**
-
-![](https://github.com/myTeachingURJC/2018-19-LTAW/raw/master/wiki/L09-Practica-4/chat-03.gif)
 
 #### Enviando mensajes al servidor
 
