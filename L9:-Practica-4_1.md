@@ -507,7 +507,130 @@ Ya está todo listo para implementar nuestro chat
 
 Cada vez que un **cliente** se **conecta** al servidor, dispone de su **objeto socket** para comunicarse con él, tanto para enviar como para recibir mensajes. Y el servidor tiene el **socket del otro extremo**. Uno por cada cliente conectado
 
-(Dibujo)
+![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L09/socketio-07.png)
+
+Para emitir mensajes se utiliza el método  **socket.emit()**, al que se le pasa como **primer argumento** el **nombre del evento**, y como **segundo argumento** los **datos** que queremos asociar a ese evento. Esta forma de comunicación permite **catalogar** los mensajes, y que tanto el cliente como el servidor ejecuten **funciones de retrollamada** al recibirse alguno de estos **eventos**
+
+### Mensaje de bienvenida al chat
+
+Cada vez que un **cliente se conecte** al chat, el servidor **enviará** un **mensaje de bienvenida**. Usaremos el **evento 'hello'** para transmitir estos mensajes de bienvenida, o cualquier otra información que se necesite enviar al cliente al conectarse inicialmente. Este **nombre de evento** lo hemos decidido **nosotros** como programadores. Ya estamos implementando nuestro chat, por lo que somos nosotros los que establecemos los nombres a usar
+
+El fichero HTML es el mismo, pero cargando la versión 5 del cliente javascript
+
+* Fichero **chat-5.html**: 
+
+```html
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <title>CHAT 5</title>
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="chat-5-client.js" defer></script>
+  </head>
+  <body>
+    <p>URJC CHAT</p>
+    <input id="msg" autocomplete="off" />
+    <button type="button" id="send">SEND</button>
+    <p id="display"></p>
+  </body>
+</html>
+```
+
+En el **servidor**, dentro de la función de retrollamdada de **io.on(...)**, enviamos el mensaje de bienvenida al nuevo cliente conectado, asociado al **evento 'hello'**:
+
+```js
+//... resto del código
+  //-- Le damos la bienvenida a través del evento 'hello'
+  //-- ESte evento lo hemos creado nosotros para nuestro chat
+  socket.emit('hello', "Bienvenido al Chat");
+//... resto del código
+```
+
+Así nos queda el servidor completo, para que puedas hacer copy&paste fácilmente y probarlo:
+
+* Fichero: **chat-5-server.js**
+
+```js
+//-- Cargar las dependencias
+//-- Modulo express
+const express = require('express')
+
+//-- Crear una nueva aplciacion web
+const app = express()
+
+//-- Crear un servidor. Los mensajes recibidos
+//-- los gestiona la app
+const http = require('http').Server(app);
+
+//-- Biblioteca socket.io en el lado del servidor
+const io = require('socket.io')(http);
+
+//-- Puerto donde lanzar el servidor
+const PORT = 8080
+
+//-- Lanzar servidor
+http.listen(PORT, function(){
+  console.log('Servidor lanzado en puerto ' + PORT);
+});
+
+//-------- PUNTOS DE ENTRADA DE LA APLICACION WEB
+//-- Página principal
+app.get('/', (req, res) => {
+  let path = __dirname + '/chat-5.html';
+  res.sendFile(path);
+  console.log("Acceso a " + path);
+});
+
+//-- Otra vista de prueba
+app.get('/woala', (req, res) => {
+  res.send('WOALA! Chuck Norris approved!! :-)');
+  console.log("Acceso a /woala");
+});
+
+//-- El resto de peticiones se interpretan como
+//-- ficheros estáticos
+app.use('/', express.static(__dirname +'/'));
+
+//------ COMUNICACION POR WEBSOCKETS
+//-- Evento: Nueva conexion recibida
+//-- Un nuevo cliente se ha conectado!
+io.on('connection', function(socket){
+
+  //-- Usuario conectado. Imprimir el identificador de su socket
+  console.log('--> Usuario conectado!. Socket id: ' + socket.id);
+
+  //-- Le damos la bienvenida a través del evento 'hello'
+  //-- ESte evento lo hemos creado nosotros para nuestro chat
+  socket.emit('hello', "Bienvenido al Chat");
+
+  //-- Usuario desconectado. Imprimir el identificador de su socket
+  socket.on('disconnect', function(){
+    console.log('--> Usuario Desconectado. Socket id: ' + socket.id);
+  });
+});
+```
+
+En el **cliente** configuramos la **función de retrollamada** asociada al **evento 'hello'** para imprimir el **mensaje recibido del servidor** en la **consola del navegador**, y comprobar así que la conexión funciona correctamente
+
+* Fichero **chat-5-client.js**:
+
+```js
+console.log("Ejecutando cliente JS...");
+
+//-- Crear un websocket. Se establece la conexión con el servidor
+const socket = io();
+
+//-- Se ha recibido el evento 'hello':
+//-- Es el mensaje de bienvenida del servidor 
+socket.on('hello', (msg) => {
+  console.log("Mensaje del servidor: " + msg);
+});
+```
+**Abrimos dos navegadores**, en los que se vea la consola, y nos conectamos a [localhost:8080](http://localhost:8080). Ahí veremos el mensaje de bienvenida proveniente del servidor
+
+(animación)
+
 
 ## TODO
 
