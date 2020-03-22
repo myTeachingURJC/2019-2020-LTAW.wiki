@@ -637,6 +637,9 @@ En esta **animación** lo vemos en funcionamiento
 
 ![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L09/socketio-08.gif)
 
+### Mostrando los mensajes en el cliente
+
+
 
 ## TODO
 
