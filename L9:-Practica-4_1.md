@@ -501,6 +501,14 @@ El funcionamiento se muestra en esta **animación**. Nos conectamos al servidor 
 
 ![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L09/socketio-06.gif)
 
+Ya está todo listo para implementar nuestro chat
+
+## Comunicación entre un cliente y el servidor
+
+Cada vez que un **cliente** se **conecta** al servidor, dispone de su **objeto socket** para comunicarse con él, tanto para enviar como para recibir mensajes. Y el servidor tiene el **socket del otro extremo**. Uno por cada cliente conectado
+
+(Dibujo)
+
 ## TODO
 
 #### Enviando mensajes al servidor
