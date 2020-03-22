@@ -835,7 +835,153 @@ En esta **animación** lo vemos en funcionamiento
 
 ## Envío desde el servidor a todos los clientes
 
-Para tener un **primer borrador** del **chat** necesitamos que el **servidor** envíe todos los mensajes recibidos en el evento 'msg' a **todos** los **clientes** que estén conectados
+Para tener un **primer borrador** del **chat** necesitamos que el **servidor** envíe todos los mensajes recibidos en el evento 'msg' a **todos** los **clientes** que estén conectados. Esto se hace llamando a **io.emit()**, pasando los mismos argumento que con socket.emit():
+
+```js
+//-- Enviar el mensaje a TODOS los clientes que estén conectados
+    io.emit('msg', msg);
+```
+
+Con esto ya tenemos todo lo que necesitamos saber de los **websockets** para hacer el chat
+
+* Fichero **chat-8.html**
+
+```html
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <title>CHAT 8</title>
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="chat-8-client.js" defer></script>
+  </head>
+  <body>
+    <h1>URJC CHAT</h1>
+    <input id="msg" autocomplete="off" />
+    <button type="button" id="send">SEND</button>
+    <h3>Mensajes recibidos:</h3>
+    <p id="display"></p>
+  </body>
+</html>
+```
+
+* Fichero **chat-8-server.js**
+
+```js
+//-- Cargar las dependencias
+//-- Modulo express
+const express = require('express')
+
+//-- Crear una nueva aplciacion web
+const app = express()
+
+//-- Crear un servidor. Los mensajes recibidos
+//-- los gestiona la app
+const http = require('http').Server(app);
+
+//-- Biblioteca socket.io en el lado del servidor
+const io = require('socket.io')(http);
+
+//-- Puerto donde lanzar el servidor
+const PORT = 8080
+
+//-- Lanzar servidor
+http.listen(PORT, function(){
+  console.log('Servidor lanzado en puerto ' + PORT);
+});
+
+//-------- PUNTOS DE ENTRADA DE LA APLICACION WEB
+//-- Página principal
+app.get('/', (req, res) => {
+  let path = __dirname + '/chat-8.html';
+  res.sendFile(path);
+  console.log("Acceso a " + path);
+});
+
+//-- Otra vista de prueba
+app.get('/woala', (req, res) => {
+  res.send('WOALA! Chuck Norris approved!! :-)');
+  console.log("Acceso a /woala");
+});
+
+//-- El resto de peticiones se interpretan como
+//-- ficheros estáticos
+app.use('/', express.static(__dirname +'/'));
+
+//------ COMUNICACION POR WEBSOCKETS
+//-- Evento: Nueva conexion recibida
+//-- Un nuevo cliente se ha conectado!
+io.on('connection', function(socket){
+
+  //-- Usuario conectado. Imprimir el identificador de su socket
+  console.log('--> Usuario conectado!. Socket id: ' + socket.id);
+
+  //-- Le damos la bienvenida a través del evento 'hello'
+  //-- ESte evento lo hemos creado nosotros para nuestro chat
+  socket.emit('hello', "Bienvenido al Chat");
+
+  //-- Función de retrollamada de mensaje recibido del cliente
+  socket.on('msg', (msg) => {
+    console.log("Cliente: " + socket.id + ': ' + msg);
+
+    //-- Enviar el mensaje a TODOS los clientes que estén conectados
+    io.emit('msg', msg);
+  })
+
+  //-- Usuario desconectado. Imprimir el identificador de su socket
+  socket.on('disconnect', function(){
+    console.log('--> Usuario Desconectado. Socket id: ' + socket.id);
+  });
+});
+```
+
+Y en el **cliente** recibimos los mensajes usando **socket.on()** sobre el **evento 'msg'**
+
+* Fichero **chat-8-client.js**
+
+```js
+console.log("Ejecutando cliente JS...");
+
+//-- Obtener los elementos del DOM
+const display = document.getElementById("display");
+const msg = document.getElementById("msg");
+const send = document.getElementById("send");
+
+//-- Crear un websocket. Se establece la conexión con el servidor
+const socket = io();
+
+//-- Se ha recibido el evento 'hello':
+//-- Es el mensaje de bienvenida del servidor
+socket.on('hello', (msg) => {
+
+  //-- Mostrarlo en la consola del navegador, para
+  //-- depurar
+  console.log("Mensaje del servidor: " + msg);
+
+  //-- Ponerlo en el párrafo display
+  display.innerHTML = msg;
+});
+
+//-- Se ha recibido un mensaje
+socket.on('msg', (msg) => {
+  //-- Añadirlo al párrafo display
+  display.innerHTML += "<br> > " + msg;
+});
+
+//-- Botón de envío apretado
+send.onclick = () => {
+
+  //-- Se envía el mensaje escrito
+  //-- Usamos el nombre 'msg' para los mensajes de usuario
+  //-- Si no se ha introducido ningún mensaje, no se envía
+  if (msg.value)
+    socket.emit('msg', msg.value)
+
+  //-- Borramos el mensaje escrito
+  msg.value="";
+}
+```
+
 
 ## TODO
 
