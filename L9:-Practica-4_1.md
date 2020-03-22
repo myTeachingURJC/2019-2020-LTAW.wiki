@@ -472,46 +472,36 @@ Al conectarse desde dos navegadores (o desde dos pestañas), comprobamos que el 
 
 ### Detectando la desconexión de un usuario
 
-## TODO
+Cada usuario se conectame mediante un **socket diferente**, que tiene un **identificador único**. En la función de retrollamada de la conexión se pasa como argumento el **socket del usuario**
 
-#### Detectando la desconexión del cliente---2
+Este socket emite el evento **'disconnect'** cada vez que el cliente cierra la conexión. Establecemos su **función de retrollamada** mediante la función **socket.on()**, que tiene como primer argumento el **evento a capturar** y como segundo la **función de retrollamada** de ese evento
 
-La **desconexión** la detectamos con el evento **"disconnect"**. Una vez que la conexión está establecida, si se recibe el evento de desconexion lo **notificaremos en la consola**. El nuevo **servidor** es el siguiente:
+El **identificador** de cada socket se almacena en la **propiedad socket.id**. Es una cadena
 
-```javascript
-var app = require('express')();
-var http = require('http').Server(app);
-var io = require('socket.io')(http);
+En este **nueva versión del servidor**, imprimiremos los **identifiadores** de los socket tanto en la conexión como en la desconexión.  La nueva función de **retrollamada io.on()** de nuestro servidor queda así:
 
-//--Servir la pagina principal
-app.get('/', function(req, res){
-  res.sendFile(__dirname + '/index.html');
-  console.log("Página principal: /")
-});
-
-//-- Servir el cliente javascript
-app.get('/chat-client.js', function(req, res){
-  res.sendFile(__dirname + '/chat-client.js');
-  console.log("Fichero js solicituado")
-});
-
-//-- Lanzar el servidor
-http.listen(3000, function(){
-  console.log('listening on *:3000');
-});
-
+```js
+//--... código anterior del servidor
+//------ COMUNICACION POR WEBSOCKETS
 //-- Evento: Nueva conexion recibida
 //-- Un nuevo cliente se ha conectado!
 io.on('connection', function(socket){
-  console.log('--> Usuario conectado!');
 
-  //-- Detectar si el usuario se ha desconectado
+  //-- Usuario conectado. Imprimir el identificador de su socket
+  console.log('--> Usuario conectado!. Socket id: ' + socket.id);
+
+  //-- Usuario desconectado. Imprimir el identificador de su socket
   socket.on('disconnect', function(){
-    console.log('--> Usuario Desconectado');
+    console.log('--> Usuario Desconectado. Socket id: ' + socket.id);
   });
-  
 });
 ```
+
+El funcionamiento se muestra en esta **animación**. Nos conectamos al servidor desde dos navegadores, y luego nos desconectamos
+
+## TODO
+
+#### Detectando la desconexión del cliente---2
 
 Y en esta **animación** se muestra su funcionamiento. Al cerrar las pestañas se **detecta la desconexión**
 
