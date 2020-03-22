@@ -981,7 +981,13 @@ send.onclick = () => {
   msg.value="";
 }
 ```
+**Ejecutamos** el servidor y lo probamos. Ahora al **enviar un mensaje** desde cualquiera de los clientes conectados al servidor, **lo reciben todos los demás**
 
+![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L09/socketio-11.png)
+
+**¡¡¡Ya tenemos un primer chat operativo!!!** En esta **animación** lo vemos en funcionamiento
+
+![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L09/socketio-11.gif)
 
 ## TODO
 
