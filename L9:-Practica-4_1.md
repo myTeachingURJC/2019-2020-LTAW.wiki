@@ -629,9 +629,13 @@ socket.on('hello', (msg) => {
   console.log("Mensaje del servidor: " + msg);
 });
 ```
-**Abrimos dos navegadores**, en los que se vea la consola, y nos conectamos a [localhost:8080](http://localhost:8080). Ahí veremos el mensaje de bienvenida proveniente del servidor
+**Abrimos dos navegadores**, en los que se vea la consola, y nos conectamos a [localhost:8080](http://localhost:8080). Ahí veremos el **mensaje de bienvenida** proveniente del servidor
 
-(animación)
+![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L09/socketio-08.png)
+
+En esta **animación** lo vemos en funcionamiento
+
+![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L09/socketio-08.gif)
 
 
 ## TODO
