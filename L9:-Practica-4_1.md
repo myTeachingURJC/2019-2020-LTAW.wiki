@@ -835,7 +835,7 @@ En esta **animación** lo vemos en funcionamiento
 
 ## Envío desde el servidor a todos los clientes
 
-Para tener un **primer borrador** del **chat necesitamos que el **servidor** envíe todos los mensajes recibidos en el evento 'msg' a **todos** los **clientes** que estén conectados
+Para tener un **primer borrador** del **chat** necesitamos que el **servidor** envíe todos los mensajes recibidos en el evento 'msg' a **todos** los **clientes** que estén conectados
 
 ## TODO
 
