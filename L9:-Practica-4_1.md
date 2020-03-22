@@ -700,6 +700,10 @@ En esta **animación** lo vemos en funcionamiento
 
 ![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L09/socketio-09.gif)
 
+### Mensaje del cliente al servidor
+
+Desde el **cliente** enviamos **mensajes al servidor** de la misma manera: con **socket.emit()**. Llamaremos a este evento 'msg'
+
 ## TODO
 
 #### Enviando mensajes al servidor
