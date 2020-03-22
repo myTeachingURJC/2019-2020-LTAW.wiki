@@ -22,7 +22,7 @@
 ## Práctica 4: Websockets
 
 [L9: P4-1. Chat](https://github.com/myTeachingURJC/2019-2020-LTAW/wiki/L9:-Practica-4_1)  
-[L10: Práctica 4-2](https://github.com/myTeachingURJC/2019-2020-LTAW/wiki/L10:-Practica-4_2)  
+[L10: P4-2. Chat](https://github.com/myTeachingURJC/2019-2020-LTAW/wiki/L10:-Practica-4_2)  
 
 ## Práctica 5: Electron
 
