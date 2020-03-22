@@ -989,11 +989,17 @@ send.onclick = () => {
 
 ![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L09/socketio-11.gif)
 
-## TODO
+## Ejercicios
 
-## Actividades NO guiadas
+Para practicar, pensar y asimilar los conceptos te proponemos los siguientes ejercicios:
 
-* Comenzar con la práctica 4
+* **Contador de usuario**: Cada vez que se conecta un usuario nuevo, el contador se incrementa. Al desconectarse se decrementa. El valor del contador se envía a cada nuevo usuario que se conecta, junto al mensaje: "Erer el usuario número xx"
+
+* Crea un nuevo **evento** llamado **'cmd'** para **transmitir comandos al servidor**. Los comandos se distinguen de los mensajes normales en que empiezan por el **carácter '/'**. Cuando el servidor recibe un comando, hacer que lo muestre en su **consola** y NO lo reenvía al resto de clientes
+
+* Implementar los **comandos** indicados en el enunciado de la práctica: /help, /date, /list y /hello
+
+* Dedicaremos esta sesión y la siguiente a que trabajes en tu chat. **No** introduciremos conceptos nuevos en la siguiente
 
 # Autores
 
