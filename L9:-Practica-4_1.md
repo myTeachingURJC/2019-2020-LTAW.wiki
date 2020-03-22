@@ -644,6 +644,9 @@ En el ejemplo anterior hemos mostrado el **mensaje de bienvenida** en la consola
 
 (TODO)
 
+![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L09/socketio-09.png)
+![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L09/socketio-09.gif)
+
 ## TODO
 
 #### Enviando mensajes al servidor
