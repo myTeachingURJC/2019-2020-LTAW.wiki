@@ -5,7 +5,7 @@
 * **Tiempo**: 2h
 * **Fecha**: Lunes, 23 de Marzo de 2020
 * **Objetivos de la sesión**: 
-  * Explicar el enunciado de la práctica 4 
+  * Enunciado de la práctica 4 
   * Utilizar express
   * Aprender a enviar mensajes entre cliente y servidor usando socket.io
 
