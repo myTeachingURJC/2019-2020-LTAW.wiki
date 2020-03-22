@@ -19,7 +19,7 @@
 [L7: P3-1: Cookies y form.](https://github.com/myTeachingURJC/2019-2020-LTAW/wiki/L7:-Practica-3_1)  
 [L8: P3-2: AJAX](https://github.com/myTeachingURJC/2019-2020-LTAW/wiki/L8:-Practica-3_2)   
 
-## Práctica 4: Websockets
+## P4: Websockets
 
 [L9: P4-1. Chat](https://github.com/myTeachingURJC/2019-2020-LTAW/wiki/L9:-Practica-4_1)  
 [L10: P4-2. Chat](https://github.com/myTeachingURJC/2019-2020-LTAW/wiki/L10:-Practica-4_2)  
