@@ -517,7 +517,7 @@ Para emitir mensajes se utiliza el método  **socket.emit()**, al que se le pasa
 
 Cada vez que un **cliente se conecte** al chat, el servidor **enviará** un **mensaje de bienvenida**. Usaremos el **evento 'hello'** para transmitir estos mensajes de bienvenida, o cualquier otra información que se necesite enviar al cliente al conectarse inicialmente. Este **nombre de evento** lo hemos decidido **nosotros** como programadores. Ya estamos implementando nuestro chat, por lo que somos nosotros los que establecemos los nombres a usar
 
-El fichero HTML es el mismo, pero cargando la versión 5 del cliente javascript
+El **fichero HTML** es el mismo, pero cargando la versión 5 del cliente javascript
 
 * Fichero **chat-5.html**: 
 
