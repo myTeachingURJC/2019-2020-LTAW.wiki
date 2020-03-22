@@ -703,7 +703,7 @@ En esta **animación** lo vemos en funcionamiento
 
 ### Mensaje del cliente al servidor
 
-Desde el **cliente** enviamos **mensajes al servidor** de la misma manera: con **socket.emit()**. Llamaremos a este evento 'msg'
+Desde el **cliente** enviamos **mensajes al servidor** de la misma manera: con **socket.emit()**. Llamaremos a este evento **'msg'**. El servidor **imprimirá los mensajes recibidos** de los clientes en la **consola**, para comprobar que la comunicación funciona
 
 ## TODO
 
