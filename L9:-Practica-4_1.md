@@ -640,7 +640,9 @@ En esta **animación** lo vemos en funcionamiento
 
 ### Mostrando los mensajes en el cliente
 
+En el ejemplo anterior hemos mostrado el **mensaje de bienvenida** en la consola del navegador, para comprobar que todo funcionaba. Modificaremos el **cliente** para mostrarlos en la **página del chat**
 
+(TODO)
 
 ## TODO
 
