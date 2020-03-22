@@ -664,10 +664,40 @@ En el **HTML** tenemos definido un párrafo identificado como **display**. Es ah
   </body>
 </html>
 ```
+El **servidor** es el mismo del ejemplo anterior. Sólo se modifica para que devuelva la **versión 6** del cliente
 
-(TODO)
+Este es el **nuevo cliente**
+
+* Fichero **chat-6-client.js**:
+
+```js
+console.log("Ejecutando cliente JS...");
+
+//-- Obtener los elementos del DOM
+const display = document.getElementById("display");
+
+//-- Crear un websocket. Se establece la conexión con el servidor
+const socket = io();
+
+//-- Se ha recibido el evento 'hello':
+//-- Es el mensaje de bienvenida del servidor
+socket.on('hello', (msg) => {
+
+  //-- Mostrarlo en la consola del navegador, para
+  //-- depurar
+  console.log("Mensaje del servidor: " + msg);
+
+  //-- Ponerlo en el párrafo display
+  display.innerHTML = msg;
+});
+```
+
+Al **conectarnos** desde los navegadores, vemos cómo aparece el **mensaje de bienvenida** que se ha recibido del servidor
 
 ![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L09/socketio-09.png)
+
+En esta **animación** lo vemos en funcionamiento
+
 ![](https://github.com/myTeachingURJC/2019-2020-LTAW/raw/master/L09/socketio-09.gif)
 
 ## TODO
